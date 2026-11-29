@@ -357,7 +357,7 @@ def master(x, path, target=-14.0, tp_ceiling=-1.0):
 def render(edl, out_path):
     total = edl['duration']; nfr = int(round(total * FPS))
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
-                            '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p',
+                            '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
                             '-profile:v', 'high', '-movflags', '+faststart', out_path + '.video.mp4'], stdin=subprocess.PIPE)
     shots = sorted(edl['shots'], key=lambda s: s['at'])
     fi = 0

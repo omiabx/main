@@ -185,8 +185,8 @@ vo(K, 0.00, 39.76, [
     (0.00, dict(type='typed', title='THE STUDY · 2020', lines=['KIM, CAMPBELL, SHEPHERD & KAY', 'JOURNAL OF PERSONALITY AND SOCIAL PSYCHOLOGY',
                                                               '"UNDERSTANDING CONTEMPORARY FORMS', '    OF EXPLOITATION"'], size=(1560, 600), fs=40, lh=74, cps=42, type_t=0.3)),
     (12.43, S('strike', 100.6)), (14.30, S('chum', 450.0)), (17.00, S('fired', 1067.6)), (21.68, S('strike', 80.7, freeze=True, z=(1.0, 1.1))),
-    (25.82, dict(type='slips', texts=slips_txt, show=[2.82, 7.2], checks=[None, None]))],
-    [(0.3, 'typewriter'), (1.2, 'typewriter'), (25.82 + 2.82, 'pop'), (25.82 + 7.2, 'pop')])
+    (28.64, dict(type='slips', texts=slips_txt, show=[0.0, 4.38], checks=[None, None]))],
+    [(0.3, 'typewriter'), (1.2, 'typewriter'), (28.64, 'pop'), (28.64 + 4.38, 'pop')])
 clip('chum', 663.10, 665.20)
 card(dict(type='slips', texts=slips_txt, show=[-1, -1], checks=[0.15, None]), 1.3, [(0.15, 'stamp')])
 clip('strike', 76.55, 81.50)

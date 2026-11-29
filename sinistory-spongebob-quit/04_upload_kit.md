@@ -8,7 +8,14 @@ In 2002, Mr. Krabs lost SpongeBob in a card game, then got paid fifty dollars to
 
 So why doesn't he just quit? I went back through every episode where SpongeBob loses his job at the Krusty Krab: traded, sold for sixty-two cents, fired over a nickel, sent on a vacation his own union forced on him, passed over for manager. He goes back every time. A 2020 psychology study explains why that works out so well for his boss, and Squid on Strike answered the question back in 2001.
 
-CHAPTERS_PLACEHOLDER
+Chapters
+0:00 The card game
+1:38 May I take your order?
+2:22 The paycheck
+4:46 Every time the door opened
+8:28 SpongeBob makes the news
+9:02 The passion tax
+10:22 One eternity later
 
 Episodes referenced
 Help Wanted (1999)
