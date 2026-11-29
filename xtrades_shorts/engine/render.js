@@ -33,7 +33,7 @@ const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? proces
     const fps = +arg('--fps', 30), from = +arg('--from', 0), to = +arg('--to', info.total);
     const n = Math.round((to - from) * fps);
     const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-',
-      '-c:v', 'libx264', '-preset', arg('--preset', 'medium'), '-crf', arg('--crf', '17'), '-pix_fmt', 'yuv420p', '-r', String(fps), a3], { stdio: ['pipe', 'inherit', 'inherit'] });
+      '-c:v', 'libx264', '-preset', arg('--preset', 'medium'), '-crf', arg('--crf', '20'), '-maxrate', '10M', '-bufsize', '20M', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', String(fps), a3], { stdio: ['pipe', 'inherit', 'inherit'] });
     const t0 = Date.now();
     for (let f = 0; f < n; f++) {
       const buf = await grab(from + f / fps, f, 'image/jpeg');
