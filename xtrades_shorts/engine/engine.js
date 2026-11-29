@@ -34,7 +34,7 @@ function compile(spec, words) {
     }
     throw new Error(`trigger not found: "${phrase}" (after token ${from}) in ${ctxName}`);
   };
-  const total = spec.duration || (words[words.length - 1].end + 1.2);
+  const total = spec.duration || (words[words.length - 1].end + (spec.tail || 1.6));
   let cursor = 0;
   spec.scenes.forEach((sc, i) => {
     const idx = i === 0 ? 0 : find(sc.at, cursor, `scene ${i + 1}`);
@@ -475,20 +475,24 @@ function glitch(t, i, frame) {
 function render(t, frame = 0) {
   grid(t);
   const i = sceneAt(t), sc = S.scenes[i];
-  const sceneA = 1; // hard cuts with glitch
+  const dtc = t - sc.t;
+  if (i > 0 && dtc < 0.12) drawEls(S.scenes[i - 1], Math.min(t, sc.t - 0.001), 1 - dtc / 0.12, 18 * (1 - dtc / 0.12));
+  drawEls(sc, t, 1, 0);
+  header(t, i);
+  post(t, frame);
+  glitch(t, i, frame);
+}
+function drawEls(sc, t, sceneA, jx) {
   (sc.els || []).forEach(el => {
     if (t < el.t) return;
     let a = 1; if (el.tOut !== undefined) a = 1 - clamp((t - el.tOut) / 0.3); if (a <= 0) return;
     const fade = el.type === 'hero' || el.type === 'stamp' ? 1 : clamp((t - el.t) / 0.25);
     ctx.save();
     const dr = el.drift === 0 ? 0 : (el.drift || 1);
-    ctx.translate(Math.sin(t * 0.6 + el.ph) * 4 * dr, Math.cos(t * 0.47 + el.ph * 1.3) * 5 * dr);
+    ctx.translate(Math.sin(t * 0.6 + el.ph) * 4 * dr + jx, Math.cos(t * 0.47 + el.ph * 1.3) * 5 * dr);
     DRAW[el.type](el, t, a * fade * sceneA);
     ctx.restore();
   });
-  header(t, i);
-  post(t, frame);
-  glitch(t, i, frame);
 }
 
 // SFX events derived from the timeline
