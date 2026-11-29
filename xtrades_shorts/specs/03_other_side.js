@@ -40,7 +40,8 @@ module.exports = {
       { type: 'label', text: 'PFOF', y: 600, font: 'hero', size: 150, color: B, glow: 26, at: 'payment', typing: false },
     ]},
     { at: 'That fee is', hdr: { date: '9:30', step: 'STEP 3', label: 'THE FEE' }, els: [
-      { type: 'hero', text: '$0', color: G, y: 760, size: 330, at: 'zero', sub: 'PER TRADE' },
+      { type: 'icon', name: 'phone', x: 540, y: 1130, s: 1.5, color: G, button: 'BUY', delay: 0.1 },
+      { type: 'hero', text: '$0', color: G, y: 600, size: 300, at: 'zero', sub: 'PER TRADE' },
     ]},
     { at: 'By law,', hdr: { date: '9:30', step: 'STEP 3', label: 'THE RULE' }, els: [
       { type: 'hero', text: 'NBBO', color: B, y: 560, size: 170, at: 'best', sub: 'REG NMS', split: 4 },

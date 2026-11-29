@@ -16,14 +16,14 @@ module.exports = {
     ]},
     { at: 'In 2026,', hdr: { date: 'MAR 4', step: 'STEP 2', label: 'LONG-TERM' }, els: [
       { type: 'hero', text: '$49,450', color: G, y: 640, size: 170, count: true, at: '$49,450.', sub: 'REV. PROC. 2025-32' },
-      { type: 'icon', name: 'person', x: 540, y: 1110, s: 1.6, color: G, label: '0%', ly: 100, lsize: 56, at: 'single' },
+      { type: 'icon', name: 'person', x: 540, y: 1110, s: 1.6, color: G, label: '0%', ly: 100, lsize: 56, delay: 0.1 },
     ]},
     { at: 'Say you are', hdr: { date: 'MAR 4', step: 'STEP 3', label: 'EXAMPLE' }, els: [
-      { type: 'hero', text: '22%', color: B, y: 540, size: 170, at: '22%', split: 3 },
+      { type: 'hero', text: '22%', color: B, y: 540, size: 170, delay: 0.1, split: 3 },
       { type: 'icon', name: 'coin', x: 540, y: 1000, s: 1.6, stack: 6, color: G, label: '$10,000', ly: 110, lsize: 56, at: '$10,000' },
     ]},
     { at: 'If you sell too early,', hdr: { date: 'MAR 4', step: 'STEP 3', label: 'EXAMPLE' }, els: [
-      bar(400, 330, R, '$2,200', '$2,200', { w: 150, d: 150, label: '< 1 YR', lsize: 28 }),
+      bar(400, 330, R, '$2,200', undefined, { w: 150, d: 150, label: '< 1 YR', lsize: 28, delay: 0.1, dur: 2.8 }),
     ]},
     { at: 'If you hold past', hdr: { date: 'MAR 4', step: 'STEP 3', label: 'EXAMPLE' }, els: [
       bar(400, 330, R, '$2,200', undefined, { w: 150, d: 150, label: '< 1 YR', lsize: 28, delay: 0, grow: false }),
@@ -31,12 +31,12 @@ module.exports = {
       { type: 'hero', text: '+$700', color: G, y: 520, size: 170, at: '$700' },
     ]},
     { at: 'The trap is', hdr: { date: 'MAR 3', step: 'STEP 4', label: 'THE TRAP' }, els: [
-      { type: 'timeline', x1: 140, x2: 940, y: 1000, at: 'days', ticks: [{ f: 0, label: 'MAR 3' }, { f: 0.3, label: 'MAR 4' }, { f: 1, label: '+1 YR' }],
+      { type: 'timeline', x1: 140, x2: 940, y: 1000, delay: 0.1, ticks: [{ f: 0, label: 'MAR 3' }, { f: 0.3, label: 'MAR 4' }, { f: 1, label: '+1 YR' }],
         marks: [{ f: 0, kind: 'up', color: G, at: 'buy.' }] },
       { type: 'icon', name: 'clock', x: 380, y: 700, s: 1.3, color: B, spin: true, at: 'clock' },
     ]},
     { at: 'If you bought', hdr: { date: 'MAR 3', step: 'STEP 4', label: 'THE TRAP' }, els: [
-      { type: 'icon', name: 'calendar', x: 300, y: 820, s: 1.7, color: R, top: 'MAR', big: '3', label: '+1 YR', ly: 130, lsize: 36, at: 'selling' },
+      { type: 'icon', name: 'calendar', x: 300, y: 820, s: 1.7, color: R, top: 'MAR', big: '3', label: '+1 YR', ly: 130, lsize: 36, delay: 0.1 },
       { type: 'icon', name: 'cross', x: 300, y: 1200, s: 1.6, color: R, at: 'short-term,' },
     ]},
     { at: 'so you would', hdr: { date: 'MAR 4', step: 'STEP 4', label: 'THE FIX' }, els: [

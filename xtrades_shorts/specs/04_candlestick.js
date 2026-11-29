@@ -15,11 +15,11 @@ module.exports = {
       { type: 'bracket', vertical: true, x: 410, y1: 520 + (108 - 104) / 13 * 810, y2: 520 + (108 - 100) / 13 * 810, side: 'L', color: G, at: 'body,' },
     ]},
     { at: 'If the close is above', hdr: { date: '9:30', step: 'STEP 2', label: 'THE COLOR' }, els: [
-      { type: 'candle', x: 400, w: 170, ohlc: [99, 105, 98, 104], ...area, at: 'above' },
+      { type: 'candle', x: 400, w: 170, ohlc: [99, 105, 98, 104], ...area, delay: 0.1 },
       { type: 'icon', name: 'arrow-up', x: 780, y: 880, s: 2.2, color: G, at: 'buyers' },
     ]},
     { at: 'If the close is below', hdr: { date: '9:30', step: 'STEP 2', label: 'THE COLOR' }, els: [
-      { type: 'candle', x: 400, w: 170, ohlc: [104, 105, 98, 99], ...area, at: 'below' },
+      { type: 'candle', x: 400, w: 170, ohlc: [104, 105, 98, 99], ...area, delay: 0.1 },
       { type: 'icon', name: 'arrow-down', x: 780, y: 880, s: 2.2, color: R, at: 'sellers' },
     ]},
     { at: 'The thin lines', hdr: { date: '9:30', step: 'STEP 2', label: 'THE WICKS' }, els: [

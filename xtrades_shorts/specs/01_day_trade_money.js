@@ -28,7 +28,7 @@ module.exports = {
     ]},
     { at: 'You still need', hdr: { date: 'JUN 4', step: 'STEP 2', label: 'THE NEW RULE' }, els: [
       { type: 'hero', text: '$2,000', color: B, y: 620, size: 200, count: true, at: '$2,000', sub: 'MINIMUM EQUITY' },
-      { type: 'icon', name: 'building', x: 280, y: 1100, s: 1.5, color: B, label: 'BROKER', ly: 135, lsize: 28, at: 'broker' },
+      { type: 'icon', name: 'building', x: 280, y: 1100, s: 1.5, color: B, label: 'BROKER', ly: 135, lsize: 28, delay: 0.1 },
       { type: 'icon', name: 'person', x: 810, y: 1120, s: 1.7, color: G, label: 'YOU', ly: 100, lsize: 28, at: 'borrow' },
       { type: 'arrow', x1: 470, y1: 1100, x2: 690, y2: 1100, color: B, at: 'borrow', dt: 0.2 },
     ]},
@@ -42,7 +42,7 @@ module.exports = {
         marks: [{ f: 0.2, kind: 'up', color: G, at: 'buy' }, { f: 0.75, kind: 'down', color: R, at: 'sell' }] },
     ]},
     { at: 'If you buy again', hdr: { date: '9:30', step: 'STEP 2', label: 'EXAMPLE' }, els: [
-      { type: 'icon', name: 'hourglass', x: 310, y: 880, s: 2.2, color: N, label: 'T+1', ly: 100, lsize: 44, lcolor: 'dim', at: 'settles,' },
+      { type: 'icon', name: 'hourglass', x: 310, y: 880, s: 2.2, color: N, label: 'T+1', ly: 100, lsize: 44, lcolor: 'dim', delay: 0.1 },
       { type: 'icon', name: 'flag', x: 760, y: 880, s: 2.4, color: R, label: 'GFV', ly: 95, lsize: 56, at: 'mark' },
     ]},
     { at: 'The trap is', hdr: { date: 'OCT 20', step: 'STEP 3', label: 'THE CATCH' }, els: [

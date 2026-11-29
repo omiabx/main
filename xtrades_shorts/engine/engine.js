@@ -260,7 +260,7 @@ const DRAW = {
     const h = (el.h || 200) * g;
     prism(el.x, el.y, el.w || 120, el.d || 120, h, col(el.color || 'green'), { segs: el.segs, fill: el.fill, glow: el.glow });
     if (el.label) txt(el.label, el.x + (el.lx || 0), el.y + 50 + (el.ly || 0), { size: el.lsize || 24, align: 'center', color: el.lcolor || el.color || 'green', spacing: 5 });
-    if (el.top) txt(el.top, el.x + (el.tx || 0), el.y - h - 60 - (el.d || 120) * 0.3, { font: 'hero', size: el.tsize || 56, align: 'center', color: el.tcolor || el.color || 'green', glow: 24, split: 2 });
+    if (el.top) { ctx.save(); ctx.globalAlpha *= clamp((g - 0.85) / 0.15); txt(el.top, el.x + (el.tx || 0), el.y - h - 60 - (el.d || 120) * 0.3, { font: 'hero', size: el.tsize || 56, align: 'center', color: el.tcolor || el.color || 'green', glow: 24, split: 2 }); ctx.restore(); }
     ctx.restore();
   },
   icon(el, t, a) {
