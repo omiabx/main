@@ -59,12 +59,16 @@ def decode(src, t0, dur, out_w, out_h):
            '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-']
     p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
     n = out_w * out_h * 3; last = None
-    while True:
-        buf = p.stdout.read(n)
-        if len(buf) < n: break
-        last = np.frombuffer(buf, np.uint8).reshape(out_h, out_w, 3); yield last
-    p.wait()
-    while last is not None: yield last  # pad if source ran short
+    try:
+        while True:
+            buf = p.stdout.read(n)
+            if len(buf) < n: break
+            last = np.frombuffer(buf, np.uint8).reshape(out_h, out_w, 3); yield last
+        p.wait()
+        while last is not None: yield last  # pad if source ran short
+    finally:
+        if p.poll() is None: p.kill()
+        p.stdout.close(); p.wait()
 
 def src_aspect(src):
     g = geo(src); return g['dar'] / g['keep'] if g['keep'] < 1 else g['dar']
@@ -92,9 +96,18 @@ def shot_clip(s, nframes):
     if a >= W / H: bh = int(H * zmax); bw = int(round(bh * a))
     else: bw = int(W * zmax); bh = int(round(bw / a))
     bw += bw % 2; bh += bh % 2
-    gen = decode(src, s['in'], nframes / FPS, bw, bh)
+    gen = decode(src, s['in'], (0.1 if s.get('freeze') else nframes / FPS), bw, bh)
+    frz = next(gen).copy() if s.get('freeze') else None
+    if frz is not None: gen.close()
+    circ = s.get('circle')
     for i in range(nframes):
-        f = next(gen); p = i / max(1, nframes - 1); z = z0 + (z1 - z0) * p
+        f = frz.copy() if frz is not None else next(gen); p = i / max(1, nframes - 1); z = z0 + (z1 - z0) * p
+        for cc in (circ if isinstance(circ, list) else ([circ] if circ else [])):
+            if i / FPS < cc['t']: continue
+            q = ease((i / FPS - cc['t']) / 0.45)
+            c = (int(cc['cx'] * bw), int(cc['cy'] * bh)); ax = (int(cc['rx'] * bw), int(cc['ry'] * bh))
+            f = np.ascontiguousarray(f.copy())
+            cv2.ellipse(f, c, ax, cc.get('ang', -4), -200, -200 + 380 * q, (199, 35, 36), max(4, bw // 170), cv2.LINE_AA)
         cw = W * zmax / z; ch = H * zmax / z
         cw = min(cw, bw); ch = min(ch, bh)
         x = (bw - cw) * fx; y = (bh - ch) * fy
@@ -152,10 +165,11 @@ def text_img(text, f, fill, pad=4):
 def shot_contract(s, nframes):
     """Cream contract slip on navy; typed lines; red 'LOST' marker slam."""
     cw, chh = 1100, 560
-    lines = s['lines']; typed_at = s.get('type_t', 0.35); cps = s.get('cps', 26); stamp_t = s['stamp_t']
+    lines = s['lines']; typed_at = s.get('type_t', 0.35); cps = s.get('cps', 26); stamp_t = s.get('stamp_t', 1e9)
     head = text_img(s['title'], font('anton', 92), C['ink'] + (255,))
     ft = font('type', 44)
-    mark = text_img(s['stamp'], font('hand', 170), C['red'] + (255,)).rotate(-9, resample=Image.BICUBIC, expand=True)
+    mark = text_img(s['stamp'], font('hand', 170), C['red'] + (255,)).rotate(-9, resample=Image.BICUBIC, expand=True) if s.get('stamp') else None
+    cw, chh = s.get('size', (cw, chh)); ft = font('type', s.get('fs', 44)); lh = s.get('lh', 78)
     base0 = bg('navy')
     for i in range(nframes):
         t = i / FPS; fr = base0.copy()
@@ -164,15 +178,118 @@ def shot_contract(s, nframes):
         nch = int(max(0, t - typed_at) * cps); y = 220
         for ln in lines:
             shown = ln[:max(0, nch)]; nch -= len(ln) + 3
-            d.text((78, y), shown, font=ft, fill=(40, 36, 32, 255)); y += 78
-        rc = rotated_card(card, -2.0)
+            d.text((78, y), shown, font=ft, fill=(40, 36, 32, 255)); y += lh
+        rc = rotated_card(card, s.get('angle', -2.0))
         sc = 0.98 + 0.02 * ease(t / 0.3) + 0.02 * t / (nframes / FPS)
         paste_scaled(fr, rc, W / 2, H / 2 + 10, sc)
-        if t >= stamp_t:
+        if mark is not None and t >= stamp_t:
             p = ease((t - stamp_t) / 0.12); paste_scaled(fr, mark, W / 2 + 250, H / 2 + 150, 1.45 - 0.45 * p)
         fr += grain(i)[..., None]; yield np.clip(fr, 0, 255).astype(np.uint8)
 
-SHOTS = dict(clip=shot_clip, polaroid=shot_polaroid, contract=shot_contract)
+
+def card_canvas(w, h, color=None):
+    return Image.new('RGBA', (w, h), (color or C['card']) + (255,))
+
+def marker_line(d, x0, x1, y, prog, width=7, seed=0):
+    rng = np.random.default_rng(seed); n = 24
+    xs = np.linspace(x0, x0 + (x1 - x0) * prog, n); ys = y + np.cumsum(rng.normal(0, 0.7, n))
+    if prog > 0.01: d.line(list(zip(xs, ys)), fill=C['red'] + (255,), width=width, joint='curve')
+
+def finish(fr, i):
+    fr = fr + grain(i)[..., None]; return np.clip(fr, 0, 255).astype(np.uint8)
+
+def shot_partcard(s, nframes):
+    """Cream paper: 'PART N' typewriter + Anton headline + red marker underline (matches reference)."""
+    base = bg('cream'); top = text_img(s['label'], font('type', 54), C['grey'] + (255,))
+    fs = 150; head = text_img(s['title'], font('anton', fs), C['ink'] + (255,))
+    while head.width > W - 220: fs -= 8; head = text_img(s['title'], font('anton', fs), C['ink'] + (255,))
+    for i in range(nframes):
+        t = i / FPS; fr = base.copy(); sc = 1.035 - 0.035 * ease(t / 0.4) + 0.012 * t
+        paste_scaled(fr, top, W / 2, H / 2 - head.height / 2 - 70, sc)
+        paste_scaled(fr, head, W / 2, H / 2 + 10, sc)
+        ul = Image.new('RGBA', (W, 40), (0, 0, 0, 0)); d = ImageDraw.Draw(ul)
+        marker_line(d, (W - head.width) / 2 + 10, (W + head.width) / 2 - 10, 18, ease((t - 0.35) / 0.4), 9, 3)
+        paste_scaled(fr, ul, W / 2, H / 2 + head.height / 2 + 26, sc)
+        yield finish(fr, i)
+
+def tally_marks(d, x, y, n, f, color):
+    s = '|' * (n % 5); groups = n // 5
+    d.text((x, y), ('卌 ' * 0) + s if n else '', font=f, fill=color)
+
+def shot_tally(s, nframes):
+    """Lined notebook page: LEFT | CAME BACK with red marker numbers; newest value lands at t=0.3."""
+    pw, ph = 1100, 760; base = bg('navy')
+    def page(lv, rv, q):
+        im = card_canvas(pw, ph, (247, 244, 232)); d = ImageDraw.Draw(im)
+        for y in range(150, ph, 62): d.line([(0, y), (pw, y)], fill=(150, 185, 215, 255), width=2)
+        d.line([(90, 0), (90, ph)], fill=(220, 120, 120, 255), width=3)
+        d.line([(pw / 2 + 40, 110), (pw / 2 + 40, ph - 40)], fill=C['ink'] + (255,), width=4)
+        fh = font('anton', 72)
+        for txt, cx in (('LEFT', pw * 0.30), ('CAME BACK', pw * 0.76)):
+            bb = d.textbbox((0, 0), txt, font=fh); d.text((cx - bb[2] / 2, 40), txt, font=fh, fill=C['ink'] + (255,))
+        fm = ImageFont.truetype(os.path.join(HERE, 'fonts', 'CaveatBrush-Regular.ttf'), 300)
+        for val, cx, new in ((lv, pw * 0.30, s.get('new_left', True)), (rv, pw * 0.76, s.get('new_right', True))):
+            if val is None: continue
+            a = 255 if not new else int(255 * q)
+            bb = d.textbbox((0, 0), str(val), font=fm); d.text((cx - bb[2] / 2, 250), str(val), font=fm, fill=C['red'] + (a,))
+        return rotated_card(im, s.get('angle', -1.5))
+    old = page(s.get('prev_left'), s.get('prev_right'), 1.0) if 'prev_left' in s else None
+    for i in range(nframes):
+        t = i / FPS; fr = base.copy(); q = ease((t - 0.25) / 0.12)
+        pg = page(s['left'], s['right'], q) if q > 0 or old is None else old
+        paste_scaled(fr, pg, W / 2, H / 2 + 8, 1.0 + 0.02 * t)
+        yield finish(fr, i)
+
+def shot_tags(s, nframes):
+    """Price tags pinned to navy board, each appearing at its own time with a small drop."""
+    base = bg('navy'); built = []
+    for k, tg in enumerate(s['tags']):
+        im = card_canvas(620, 330); d = ImageDraw.Draw(im)
+        fa = font('anton', 120 if len(tg['big']) < 8 else 84)
+        bb = d.textbbox((0, 0), tg['big'], font=fa); d.text(((620 - bb[2]) / 2, 50), tg['big'], font=fa, fill=C['ink'] + (255,))
+        ft = font('type', 30); bb = d.textbbox((0, 0), tg['small'], font=ft); d.text(((620 - bb[2]) / 2, 250), tg['small'], font=ft, fill=(60, 55, 50, 255))
+        d.ellipse([290, 14, 330, 54], fill=(0, 0, 0, 0), outline=(150, 140, 120, 255), width=4)
+        pushpin(d, 310, 34, 15)
+        built.append(rotated_card(im, tg.get('angle', 0)))
+    pos = [(W * 0.28, H * 0.29), (W * 0.72, H * 0.29), (W * 0.28, H * 0.72), (W * 0.72, H * 0.72)]
+    for i in range(nframes):
+        t = i / FPS; fr = base.copy()
+        for k, tg in enumerate(s['tags']):
+            if t >= tg['t']:
+                q = ease((t - tg['t']) / 0.18); paste_scaled(fr, built[k], pos[k][0], pos[k][1] - 30 * (1 - q), 0.92 + 0.08 * q)
+        yield finish(fr, i)
+
+def shot_slips(s, nframes):
+    """Two typed slips on navy; optional red marker check marks landing at given times."""
+    base = bg('navy'); slips = []
+    for k, txt in enumerate(s['texts']):
+        im = card_canvas(1300, 190); d = ImageDraw.Draw(im); fa = font('anton', 92)
+        d.text((60, 40), f"{k + 1}.  {txt}", font=fa, fill=C['ink'] + (255,)); slips.append(rotated_card(im, (-1.2, 1.0)[k]))
+    chk = text_img('✓', ImageFont.truetype(os.path.join(HERE, 'fonts', 'PermanentMarker-Regular.ttf'), 10), C['red'] + (255,))
+    for i in range(nframes):
+        t = i / FPS; fr = base.copy()
+        for k in range(len(slips)):
+            at = s.get('show', [0, 0])[k]
+            if t >= at:
+                q = ease((t - at) / 0.2); paste_scaled(fr, slips[k], W / 2 - 60, H * (0.33, 0.67)[k] - 25 * (1 - q), 0.95 + 0.05 * q)
+            ct = s.get('checks', [None, None])[k]
+            if ct is not None and t >= ct:
+                q = ease((t - ct) / 0.25); ov = Image.new('RGBA', (260, 220), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+                pts = [(30, 120), (95, 190), (240, 20)]; n = q * 2
+                seg = [pts[0], (pts[0][0] + (pts[1][0] - pts[0][0]) * min(1, n), pts[0][1] + (pts[1][1] - pts[0][1]) * min(1, n))]
+                d.line(seg, fill=C['red'] + (255,), width=22, joint='curve')
+                if n > 1: d.line([pts[1], (pts[1][0] + (pts[2][0] - pts[1][0]) * (n - 1), pts[1][1] + (pts[2][1] - pts[1][1]) * (n - 1))], fill=C['red'] + (255,), width=22, joint='curve')
+                paste_scaled(fr, ov, W / 2 + 660, H * (0.33, 0.67)[k] - 10, 1.0)
+        yield finish(fr, i)
+
+def shot_black(s, nframes):
+    for i in range(nframes): yield np.zeros((H, W, 3), np.uint8)
+
+def shot_contract2(s, nframes):
+    """Typed card (generic): title + typed lines, optional stamp. Width adapts."""
+    return shot_contract(s, nframes)
+
+SHOTS = dict(clip=shot_clip, polaroid=shot_polaroid, contract=shot_contract, typed=shot_contract, partcard=shot_partcard, tally=shot_tally, tags=shot_tags, slips=shot_slips, black=shot_black)
 
 # ---------------------------------------------------------------- overlays
 def tag_overlay(fr, text, t_rel, dur):
@@ -250,6 +367,7 @@ def render(edl, out_path):
         gen = SHOTS[s['type']](s, n)
         for j in range(n):
             fr = next(gen); t = (fi) / FPS
+            if j == n - 1: gen.close()
             for o in edl.get('tags', []):
                 if o['at'] <= t < o['at'] + o['dur']: fr = tag_overlay(fr, o['text'], t - o['at'], o['dur'])
             enc.stdin.write(np.ascontiguousarray(fr).tobytes()); fi += 1
