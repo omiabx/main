@@ -89,7 +89,7 @@ def main(vo_path, ev_path, total, out, sfx_lu=9.0):
         g = -15.0 - meter.integrated_loudness(cur)
         sf.write(raw, (cur * 10 ** (g / 20)).astype(np.float32), SR)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af',
-                        f'aresample={SR*4},alimiter=limit=0.85:attack=1:release=60:level=disabled,aresample={SR}', '-ar', str(SR), out], check=True)
+                        f'aresample={SR*4},alimiter=limit=0.74:attack=1:release=60:level=disabled,aresample={SR}', '-ar', str(SR), out], check=True)
         cur = load(out)
         if abs(meter.integrated_loudness(cur) + 15.0) < 0.15: break
     final = load(out)
