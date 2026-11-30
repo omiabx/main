@@ -35,7 +35,7 @@ Only what the voice can't show: numbers, dates, names, direct quotes, and labels
 
 ## Audio
 - Voice: ElevenLabs, "Jeremy – Friendly Guy Next Door", stability 60, similarity 60, v4. Give one copy-paste chunk per Short with numbers written as words, acronyms spelled (S-E-C, I-R-S), and the file name (vo_<topic>.mp3).
-- KNOWN ISSUE: this voice blurs "X-trades server" into "X-Trade server" (the plural s merges into "server"; 4 of 5 reads failed). Ask for the CTA as a separate single generation in 2–3 spellings (X-tradez / Ex Trades / X-trades... server), pick the clean one, and splice it onto all five so every ending matches.
+- KNOWN ISSUE: this voice blurs "X-trades server" into "X-Trade server" (the plural s merges into the s of "server"; 4 of 5 reads failed). Fix it in post without regenerating: tools/fix_cta.py finds the s at the start of "server" and inserts an 85 ms copy of it plus a 30 ms gap, so the ear gets "trades | server". Verify with small.en and medium.en (no prompt): after the fix 10/10 transcripts read "X-trades server".
 - After the MP3s come back: transcribe with faster-whisper WITHOUT an initial prompt (a prompt containing "Xtrades" hides the exact misread you're checking for). The small model drops words ("2027", "mark it"), so re-check every suspect spot with medium.en on a clip before flagging it; for the X-trades check, also measure the sibilant length at the trades/server junction.
 - SFX: synthesized, tied to on-screen events (thump on cuts, ticks when text types, impact on hero numbers, whoosh on arrows, soft pop on objects). No music. ≥98% of SFX energy in 150 Hz–5 kHz. SFX bus 9 LU under the voice. Normalize by gain + 4×-oversampled limiter, iterating until within 0.15 LU of -15 LUFS (one-pass loudnorm landed at -15.8).
 
@@ -46,7 +46,7 @@ Only what the voice can't show: numbers, dates, names, direct quotes, and labels
 
 ## Assets I'll provide up front
 - 1–2 recent channel Shorts as MP4 (YouTube blocks downloads from cloud servers).
-- The free Xtrades server invite link for the descriptions.
+- The server invite lives in the channel bio: descriptions say "Join the free Xtrades server: link in bio." The spoken CTA stays word for word.
 - Nothing else. Fetch the logo from the URL above.
 
 ## Process: I approve every stage
