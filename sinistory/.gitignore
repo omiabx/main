@@ -7,3 +7,6 @@
 *.zip
 criminals/ref/grid/
 criminals/footage/
+*.mpeg
+*.mpg
+*.part

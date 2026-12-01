@@ -2,6 +2,7 @@
 {
 "season": 1,
 "ep": "1",
+"overall": "1",
 "title": "Help Wanted",
 "airdate": "1999-05-01",
 "file": "Help Wanted.txt"
@@ -9,6 +10,7 @@
 {
 "season": 1,
 "ep": "1",
+"overall": "1",
 "title": "Reef Blower",
 "airdate": "1999-05-01",
 "file": "Reef Blower.txt"
@@ -16,6 +18,7 @@
 {
 "season": 1,
 "ep": "1",
+"overall": "1",
 "title": "Tea at the Treedome",
 "airdate": "1999-05-01",
 "file": "Tea at the Treedome.txt"
@@ -23,6 +26,7 @@
 {
 "season": 1,
 "ep": "2",
+"overall": "2",
 "title": "Bubblestand",
 "airdate": "1999-07-17",
 "file": "Bubblestand.txt"
@@ -30,6 +34,7 @@
 {
 "season": 1,
 "ep": "2",
+"overall": "2",
 "title": "Ripped Pants",
 "airdate": "1999-07-17",
 "file": "Ripped Pants.txt"
@@ -37,6 +42,7 @@
 {
 "season": 1,
 "ep": "3",
+"overall": "3",
 "title": "Jellyfishing",
 "airdate": "1999-07-31",
 "file": "Jellyfishing.txt"
@@ -44,6 +50,7 @@
 {
 "season": 1,
 "ep": "3",
+"overall": "3",
 "title": "Plankton!",
 "airdate": "1999-07-31",
 "file": "Plankton!.txt"
@@ -51,6 +58,7 @@
 {
 "season": 1,
 "ep": "4",
+"overall": "4",
 "title": "Naughty Nautical Neighbors",
 "airdate": "1999-08-07",
 "file": "Naughty Nautical Neighbors.txt"
@@ -58,6 +66,7 @@
 {
 "season": 1,
 "ep": "4",
+"overall": "4",
 "title": "Boating School",
 "airdate": "1999-08-07",
 "file": "Boating School.txt"
@@ -65,6 +74,7 @@
 {
 "season": 1,
 "ep": "5",
+"overall": "5",
 "title": "Pizza Delivery",
 "airdate": "1999-08-14",
 "file": "Pizza Delivery.txt"
@@ -72,6 +82,7 @@
 {
 "season": 1,
 "ep": "5",
+"overall": "5",
 "title": "Home Sweet Pineapple",
 "airdate": "1999-08-14",
 "file": "Home Sweet Pineapple.txt"
@@ -79,6 +90,7 @@
 {
 "season": 1,
 "ep": "6",
+"overall": "6",
 "title": "Mermaid Man and Barnacle Boy",
 "airdate": "1999-08-21",
 "file": "Mermaid Man and Barnacle Boy.txt"
@@ -86,6 +98,7 @@
 {
 "season": 1,
 "ep": "6",
+"overall": "6",
 "title": "Pickles",
 "airdate": "1999-08-21",
 "file": "Pickles.txt"
@@ -93,6 +106,7 @@
 {
 "season": 1,
 "ep": "7",
+"overall": "7",
 "title": "Hall Monitor",
 "airdate": "1999-08-28",
 "file": "Hall Monitor.txt"
@@ -100,6 +114,7 @@
 {
 "season": 1,
 "ep": "7",
+"overall": "7",
 "title": "Jellyfish Jam",
 "airdate": "1999-08-28",
 "file": "Jellyfish Jam.txt"
@@ -107,6 +122,7 @@
 {
 "season": 1,
 "ep": "8",
+"overall": "8",
 "title": "Sandy's Rocket",
 "airdate": "1999-09-17",
 "file": "Sandy's Rocket.txt"
@@ -114,6 +130,7 @@
 {
 "season": 1,
 "ep": "8",
+"overall": "8",
 "title": "Squeaky Boots",
 "airdate": "1999-09-17",
 "file": "Squeaky Boots.txt"
@@ -121,6 +138,7 @@
 {
 "season": 1,
 "ep": "9",
+"overall": "9",
 "title": "Nature Pants",
 "airdate": "1999-09-11",
 "file": "Nature Pants.txt"
@@ -128,6 +146,7 @@
 {
 "season": 1,
 "ep": "9",
+"overall": "9",
 "title": "Opposite Day",
 "airdate": "1999-09-11",
 "file": "Opposite Day.txt"
@@ -135,6 +154,7 @@
 {
 "season": 1,
 "ep": "10",
+"overall": "10",
 "title": "Culture Shock",
 "airdate": "1999-09-18",
 "file": "Culture Shock.txt"
@@ -142,6 +162,7 @@
 {
 "season": 1,
 "ep": "10",
+"overall": "10",
 "title": "F.U.N.",
 "airdate": "1999-09-18",
 "file": "F.U.N..txt"
@@ -149,6 +170,7 @@
 {
 "season": 1,
 "ep": "11",
+"overall": "11",
 "title": "MuscleBob BuffPants",
 "airdate": "1999-10-02",
 "file": "MuscleBob BuffPants.txt"
@@ -156,6 +178,7 @@
 {
 "season": 1,
 "ep": "11",
+"overall": "11",
 "title": "Squidward the Unfriendly Ghost",
 "airdate": "1999-10-02",
 "file": "Squidward the Unfriendly Ghost.txt"
@@ -163,6 +186,7 @@
 {
 "season": 1,
 "ep": "12",
+"overall": "12",
 "title": "The Chaperone",
 "airdate": "2000-03-08",
 "file": "The Chaperone.txt"
@@ -170,6 +194,7 @@
 {
 "season": 1,
 "ep": "12",
+"overall": "12",
 "title": "Employee of the Month",
 "airdate": "2000-03-08",
 "file": "Employee of the Month.txt"
@@ -177,6 +202,7 @@
 {
 "season": 1,
 "ep": "13",
+"overall": "13",
 "title": "Scaredy Pants",
 "airdate": "1999-10-28",
 "file": "Scaredy Pants.txt"
@@ -184,6 +210,7 @@
 {
 "season": 1,
 "ep": "13",
+"overall": "13",
 "title": "I Was a Teenage Gary",
 "airdate": "1999-10-28",
 "file": "I Was a Teenage Gary.txt"
@@ -191,6 +218,7 @@
 {
 "season": 1,
 "ep": "14",
+"overall": "14",
 "title": "SB-129",
 "airdate": "1999-12-31",
 "file": "SB-129.txt"
@@ -198,6 +226,7 @@
 {
 "season": 1,
 "ep": "14",
+"overall": "14",
 "title": "Karate Choppers",
 "airdate": "1999-12-31",
 "file": "Karate Choppers.txt"
@@ -205,6 +234,7 @@
 {
 "season": 1,
 "ep": "15",
+"overall": "15",
 "title": "Sleepy Time",
 "airdate": "2000-01-17",
 "file": "Sleepy Time.txt"
@@ -212,6 +242,7 @@
 {
 "season": 1,
 "ep": "15",
+"overall": "15",
 "title": "Suds",
 "airdate": "2000-01-17",
 "file": "Suds.txt"
@@ -219,6 +250,7 @@
 {
 "season": 1,
 "ep": "16",
+"overall": "16",
 "title": "Valentine's Day",
 "airdate": "2000-02-14",
 "file": "Valentine's Day.txt"
@@ -226,6 +258,7 @@
 {
 "season": 1,
 "ep": "16",
+"overall": "16",
 "title": "The Paper",
 "airdate": "2000-02-14",
 "file": "The Paper.txt"
@@ -233,6 +266,7 @@
 {
 "season": 1,
 "ep": "17",
+"overall": "17",
 "title": "Arrgh!",
 "airdate": "2000-03-15",
 "file": "Arrgh!.txt"
@@ -240,6 +274,7 @@
 {
 "season": 1,
 "ep": "17",
+"overall": "17",
 "title": "Rock Bottom",
 "airdate": "2000-03-15",
 "file": "Rock Bottom.txt"
@@ -247,6 +282,7 @@
 {
 "season": 1,
 "ep": "18",
+"overall": "18",
 "title": "Texas",
 "airdate": "2000-03-22",
 "file": "Texas.txt"
@@ -254,6 +290,7 @@
 {
 "season": 1,
 "ep": "18",
+"overall": "18",
 "title": "Walking Small",
 "airdate": "2000-03-22",
 "file": "Walking Small.txt"
@@ -261,6 +298,7 @@
 {
 "season": 1,
 "ep": "19",
+"overall": "19",
 "title": "Fools in April",
 "airdate": "2000-04-01",
 "file": "Fools in April.txt"
@@ -268,6 +306,7 @@
 {
 "season": 1,
 "ep": "19",
+"overall": "19",
 "title": "Neptune's Spatula",
 "airdate": "2000-04-01",
 "file": "Neptune's Spatula.txt"
@@ -275,6 +314,7 @@
 {
 "season": 1,
 "ep": "20",
+"overall": "20",
 "title": "Hooky",
 "airdate": "2001-02-23",
 "file": "Hooky.txt"
@@ -282,6 +322,7 @@
 {
 "season": 1,
 "ep": "20",
+"overall": "20",
 "title": "Mermaid Man and Barnacle Boy II",
 "airdate": "2001-03-03",
 "file": "Mermaid Man and Barnacle Boy II.txt"
@@ -289,6 +330,7 @@
 {
 "season": 2,
 "ep": "1",
+"overall": "21",
 "title": "Your Shoe's Untied",
 "airdate": "2001-02-17",
 "file": "Your Shoe's Untied.txt"
@@ -296,6 +338,7 @@
 {
 "season": 2,
 "ep": "1",
+"overall": "21",
 "title": "Squid's Day Off",
 "airdate": "2001-02-17",
 "file": "Squid's Day Off.txt"
@@ -303,6 +346,7 @@
 {
 "season": 2,
 "ep": "2",
+"overall": "22",
 "title": "Something Smells",
 "airdate": "2000-10-20",
 "file": "Something Smells.txt"
@@ -310,6 +354,7 @@
 {
 "season": 2,
 "ep": "2",
+"overall": "22",
 "title": "Bossy Boots",
 "airdate": "2000-10-20",
 "file": "Bossy Boots.txt"
@@ -317,6 +362,7 @@
 {
 "season": 2,
 "ep": "3",
+"overall": "23",
 "title": "Big Pink Loser",
 "airdate": "2001-02-03",
 "file": "Big Pink Loser.txt"
@@ -324,6 +370,7 @@
 {
 "season": 2,
 "ep": "3",
+"overall": "23",
 "title": "Bubble Buddy",
 "airdate": "2001-02-03",
 "file": "Bubble Buddy.txt"
@@ -331,6 +378,7 @@
 {
 "season": 2,
 "ep": "4",
+"overall": "24",
 "title": "Dying for Pie",
 "airdate": "2001-01-27",
 "file": "Dying for Pie.txt"
@@ -338,6 +386,7 @@
 {
 "season": 2,
 "ep": "4",
+"overall": "24",
 "title": "Imitation Krabs",
 "airdate": "2001-01-27",
 "file": "Imitation Krabs.txt"
@@ -345,6 +394,7 @@
 {
 "season": 2,
 "ep": "5",
+"overall": "25",
 "title": "Wormy",
 "airdate": "2001-02-24",
 "file": "Wormy.txt"
@@ -352,6 +402,7 @@
 {
 "season": 2,
 "ep": "5",
+"overall": "25",
 "title": "Patty Hype",
 "airdate": "2001-02-24",
 "file": "Patty Hype.txt"
@@ -359,6 +410,7 @@
 {
 "season": 2,
 "ep": "6",
+"overall": "26",
 "title": "Grandma's Kisses",
 "airdate": "2001-04-28",
 "file": "Grandma's Kisses.txt"
@@ -366,6 +418,7 @@
 {
 "season": 2,
 "ep": "6",
+"overall": "26",
 "title": "Squidville",
 "airdate": "2001-04-28",
 "file": "Squidville.txt"
@@ -373,6 +426,7 @@
 {
 "season": 2,
 "ep": "7",
+"overall": "27",
 "title": "Prehibernation Week",
 "airdate": "2001-05-05",
 "file": "Prehibernation Week.txt"
@@ -380,6 +434,7 @@
 {
 "season": 2,
 "ep": "7",
+"overall": "27",
 "title": "Life of Crime",
 "airdate": "2001-05-05",
 "file": "Life of Crime.txt"
@@ -387,6 +442,7 @@
 {
 "season": 2,
 "ep": "8",
+"overall": "28",
 "title": "Christmas Who?",
 "airdate": "2000-12-07",
 "file": "Christmas Who?.txt"
@@ -394,6 +450,7 @@
 {
 "season": 2,
 "ep": "9",
+"overall": "29",
 "title": "Survival of the Idiots",
 "airdate": "2001-03-17",
 "file": "Survival of the Idiots.txt"
@@ -401,6 +458,7 @@
 {
 "season": 2,
 "ep": "9",
+"overall": "29",
 "title": "Dumped",
 "airdate": "2001-05-11",
 "file": "Dumped.txt"
@@ -408,6 +466,7 @@
 {
 "season": 2,
 "ep": "10",
+"overall": "30",
 "title": "No Free Rides",
 "airdate": "2001-04-14",
 "file": "No Free Rides.txt"
@@ -415,6 +474,7 @@
 {
 "season": 2,
 "ep": "10",
+"overall": "30",
 "title": "I'm Your Biggest Fanatic",
 "airdate": "2001-04-14",
 "file": "I'm Your Biggest Fanatic.txt"
@@ -422,6 +482,7 @@
 {
 "season": 2,
 "ep": "11",
+"overall": "31",
 "title": "Mermaid Man and Barnacle Boy III",
 "airdate": "2001-09-14",
 "file": "Mermaid Man and Barnacle Boy III.txt"
@@ -429,6 +490,7 @@
 {
 "season": 2,
 "ep": "11",
+"overall": "31",
 "title": "Squirrel Jokes",
 "airdate": "2001-09-14",
 "file": "Squirrel Jokes.txt"
@@ -436,6 +498,7 @@
 {
 "season": 2,
 "ep": "12",
+"overall": "32",
 "title": "Pressure",
 "airdate": "2001-05-12",
 "file": "Pressure.txt"
@@ -443,6 +506,7 @@
 {
 "season": 2,
 "ep": "12",
+"overall": "32",
 "title": "The Smoking Peanut",
 "airdate": "2001-05-12",
 "file": "The Smoking Peanut.txt"
@@ -450,6 +514,7 @@
 {
 "season": 2,
 "ep": "13",
+"overall": "33{{efn|\"Shanghaied\" was alternatively listed under the syndication number #999<ref name=\"logs\">{{#invoke:cite|web|url=https://archive.org/download/ytv-CRTC-Logs|title=YTV broadcast logs|publisher=[[Internet Archive]]|work=[[YTV (Canadian TV channel)|YTV]]|date=October 8, 2021}}</ref> when it originally aired as part of a half-hour special event.<ref name=\"DVDT1\">{{#invoke:cite|web|last=Bovberg|first=Jason|title=SpongeBob Squarepants: Sea Stories|url=https://www.dvdtalk.com/reviews/4968/spongebob-squarepants-sea-stories/|website=DVD Talk|access-date=August 31, 2020|date=November 15, 2002}}</ref>}}",
 "title": "Shanghaied",
 "airdate": "2001-03-09",
 "file": "Shanghaied.txt"
@@ -457,6 +522,7 @@
 {
 "season": 2,
 "ep": "13",
+"overall": "33{{efn|\"Shanghaied\" was alternatively listed under the syndication number #999<ref name=\"logs\">{{#invoke:cite|web|url=https://archive.org/download/ytv-CRTC-Logs|title=YTV broadcast logs|publisher=[[Internet Archive]]|work=[[YTV (Canadian TV channel)|YTV]]|date=October 8, 2021}}</ref> when it originally aired as part of a half-hour special event.<ref name=\"DVDT1\">{{#invoke:cite|web|last=Bovberg|first=Jason|title=SpongeBob Squarepants: Sea Stories|url=https://www.dvdtalk.com/reviews/4968/spongebob-squarepants-sea-stories/|website=DVD Talk|access-date=August 31, 2020|date=November 15, 2002}}</ref>}}",
 "title": "Gary Takes a Bath",
 "airdate": "2003-07-26",
 "file": "Gary Takes a Bath.txt"
@@ -464,6 +530,7 @@
 {
 "season": 2,
 "ep": "14",
+"overall": "34",
 "title": "Welcome to the Chum Bucket",
 "airdate": "2002-01-21",
 "file": "Welcome to the Chum Bucket.txt"
@@ -471,6 +538,7 @@
 {
 "season": 2,
 "ep": "14",
+"overall": "34",
 "title": "Frankendoodle",
 "airdate": "2002-01-21",
 "file": "Frankendoodle.txt"
@@ -478,6 +546,7 @@
 {
 "season": 2,
 "ep": "15",
+"overall": "35",
 "title": "The Secret Box",
 "airdate": "2001-09-07",
 "file": "The Secret Box.txt"
@@ -485,6 +554,7 @@
 {
 "season": 2,
 "ep": "15",
+"overall": "35",
 "title": "Band Geeks",
 "airdate": "2001-09-07",
 "file": "Band Geeks.txt"
@@ -492,6 +562,7 @@
 {
 "season": 2,
 "ep": "16",
+"overall": "36",
 "title": "Graveyard Shift",
 "airdate": "2002-09-06",
 "file": "Graveyard Shift.txt"
@@ -499,6 +570,7 @@
 {
 "season": 2,
 "ep": "16",
+"overall": "36",
 "title": "Krusty Love",
 "airdate": "2002-09-06",
 "file": "Krusty Love.txt"
@@ -506,6 +578,7 @@
 {
 "season": 2,
 "ep": "17",
+"overall": "37",
 "title": "Procrastination",
 "airdate": "2001-10-19",
 "file": "Procrastination.txt"
@@ -513,6 +586,7 @@
 {
 "season": 2,
 "ep": "17",
+"overall": "37",
 "title": "I'm with Stupid",
 "airdate": "2001-10-19",
 "file": "I'm with Stupid.txt"
@@ -520,6 +594,7 @@
 {
 "season": 2,
 "ep": "18",
+"overall": "38",
 "title": "Sailor Mouth",
 "airdate": "2001-09-21",
 "file": "Sailor Mouth.txt"
@@ -527,6 +602,7 @@
 {
 "season": 2,
 "ep": "18",
+"overall": "38",
 "title": "Artist Unknown",
 "airdate": "2001-09-21",
 "file": "Artist Unknown.txt"
@@ -534,6 +610,7 @@
 {
 "season": 2,
 "ep": "19",
+"overall": "39",
 "title": "Jellyfish Hunter",
 "airdate": "2001-09-28",
 "file": "Jellyfish Hunter.txt"
@@ -541,6 +618,7 @@
 {
 "season": 2,
 "ep": "19",
+"overall": "39",
 "title": "The Fry Cook Games",
 "airdate": "2001-09-28",
 "file": "The Fry Cook Games.txt"
@@ -548,6 +626,7 @@
 {
 "season": 2,
 "ep": "20",
+"overall": "40",
 "title": "Squid on Strike",
 "airdate": "2001-10-12",
 "file": "Squid on Strike.txt"
@@ -555,6 +634,7 @@
 {
 "season": 2,
 "ep": "20",
+"overall": "40",
 "title": "Sandy, SpongeBob, and the Worm",
 "airdate": "2001-10-12",
 "file": "Sandy, SpongeBob, and the Worm.txt"
@@ -562,6 +642,7 @@
 {
 "season": 3,
 "ep": "1",
+"overall": "41",
 "title": "The Algae's Always Greener",
 "airdate": "2002-03-22",
 "file": "The Algae's Always Greener.txt"
@@ -569,6 +650,7 @@
 {
 "season": 3,
 "ep": "1",
+"overall": "41",
 "title": "SpongeGuard on Duty",
 "airdate": "2002-03-22",
 "file": "SpongeGuard on Duty.txt"
@@ -576,6 +658,7 @@
 {
 "season": 3,
 "ep": "2",
+"overall": "42",
 "title": "Club SpongeBob",
 "airdate": "2002-07-12",
 "file": "Club SpongeBob.txt"
@@ -583,6 +666,7 @@
 {
 "season": 3,
 "ep": "2",
+"overall": "42",
 "title": "My Pretty Seahorse",
 "airdate": "2002-07-12",
 "file": "My Pretty Seahorse.txt"
@@ -590,6 +674,7 @@
 {
 "season": 3,
 "ep": "3",
+"overall": "43",
 "title": "Just One Bite",
 "airdate": "2001-10-05",
 "file": "Just One Bite.txt"
@@ -597,6 +682,7 @@
 {
 "season": 3,
 "ep": "3",
+"overall": "43",
 "title": "The Bully",
 "airdate": "2001-10-05",
 "file": "The Bully.txt"
@@ -604,6 +690,7 @@
 {
 "season": 3,
 "ep": "4",
+"overall": "44",
 "title": "Nasty Patty",
 "airdate": "2002-03-01",
 "file": "Nasty Patty.txt"
@@ -611,6 +698,7 @@
 {
 "season": 3,
 "ep": "4",
+"overall": "44",
 "title": "Idiot Box",
 "airdate": "2002-03-01",
 "file": "Idiot Box.txt"
@@ -618,6 +706,7 @@
 {
 "season": 3,
 "ep": "5",
+"overall": "45",
 "title": "Mermaid Man and Barnacle Boy IV",
 "airdate": "2002-01-21",
 "file": "Mermaid Man and Barnacle Boy IV.txt"
@@ -625,6 +714,7 @@
 {
 "season": 3,
 "ep": "5",
+"overall": "45",
 "title": "Doing Time",
 "airdate": "2002-01-21",
 "file": "Doing Time.txt"
@@ -632,6 +722,7 @@
 {
 "season": 3,
 "ep": "6",
+"overall": "46",
 "title": "Snowball Effect",
 "airdate": "2002-02-22",
 "file": "Snowball Effect.txt"
@@ -639,6 +730,7 @@
 {
 "season": 3,
 "ep": "6",
+"overall": "46",
 "title": "One Krabs Trash",
 "airdate": "2002-02-22",
 "file": "One Krabs Trash.txt"
@@ -646,6 +738,7 @@
 {
 "season": 3,
 "ep": "7",
+"overall": "47",
 "title": "As Seen on TV",
 "airdate": "2002-03-08",
 "file": "As Seen on TV.txt"
@@ -653,6 +746,7 @@
 {
 "season": 3,
 "ep": "7",
+"overall": "47",
 "title": "Can You Spare a Dime?",
 "airdate": "2002-03-08",
 "file": "Can You Spare a Dime?.txt"
@@ -660,6 +754,7 @@
 {
 "season": 3,
 "ep": "8",
+"overall": "48",
 "title": "No Weenies Allowed",
 "airdate": "2002-03-15",
 "file": "No Weenies Allowed.txt"
@@ -667,6 +762,7 @@
 {
 "season": 3,
 "ep": "8",
+"overall": "48",
 "title": "Squilliam Returns",
 "airdate": "2002-03-15",
 "file": "Squilliam Returns.txt"
@@ -674,6 +770,7 @@
 {
 "season": 3,
 "ep": "9",
+"overall": "49",
 "title": "Krab Borg",
 "airdate": "2002-03-29",
 "file": "Krab Borg.txt"
@@ -681,6 +778,7 @@
 {
 "season": 3,
 "ep": "9",
+"overall": "49",
 "title": "Rock-a-Bye Bivalve",
 "airdate": "2002-03-29",
 "file": "Rock-a-Bye Bivalve.txt"
@@ -688,6 +786,7 @@
 {
 "season": 3,
 "ep": "10",
+"overall": "50",
 "title": "Wet Painters",
 "airdate": "2002-05-10",
 "file": "Wet Painters.txt"
@@ -695,6 +794,7 @@
 {
 "season": 3,
 "ep": "10",
+"overall": "50",
 "title": "Krusty Krab Training Video",
 "airdate": "2002-05-10",
 "file": "Krusty Krab Training Video.txt"
@@ -702,6 +802,7 @@
 {
 "season": 3,
 "ep": "11",
+"overall": "51",
 "title": "Party Pooper Pants",
 "airdate": "2002-05-17",
 "file": "Party Pooper Pants.txt"
@@ -709,6 +810,7 @@
 {
 "season": 3,
 "ep": "12",
+"overall": "52",
 "title": "Chocolate with Nuts",
 "airdate": "2002-06-01",
 "file": "Chocolate with Nuts.txt"
@@ -716,6 +818,7 @@
 {
 "season": 3,
 "ep": "12",
+"overall": "52",
 "title": "Mermaid Man and Barnacle Boy V",
 "airdate": "2002-06-01",
 "file": "Mermaid Man and Barnacle Boy V.txt"
@@ -723,6 +826,7 @@
 {
 "season": 3,
 "ep": "13",
+"overall": "53",
 "title": "New Student Starfish",
 "airdate": "2002-09-20",
 "file": "New Student Starfish.txt"
@@ -730,6 +834,7 @@
 {
 "season": 3,
 "ep": "13",
+"overall": "53",
 "title": "Clams",
 "airdate": "2002-09-20",
 "file": "Clams.txt"
@@ -737,6 +842,7 @@
 {
 "season": 3,
 "ep": "14",
+"overall": "54",
 "title": "Ugh",
 "airdate": "2004-03-05",
 "file": "Ugh.txt"
@@ -744,6 +850,7 @@
 {
 "season": 3,
 "ep": "15",
+"overall": "55",
 "title": "The Great Snail Race",
 "airdate": "2003-01-24",
 "file": "The Great Snail Race.txt"
@@ -751,6 +858,7 @@
 {
 "season": 3,
 "ep": "15",
+"overall": "55",
 "title": "Mid-Life Crustacean",
 "airdate": "2003-01-24",
 "file": "Mid-Life Crustacean.txt"
@@ -758,6 +866,7 @@
 {
 "season": 3,
 "ep": "16",
+"overall": "56",
 "title": "Born Again Krabs",
 "airdate": "2003-10-04",
 "file": "Born Again Krabs.txt"
@@ -765,6 +874,7 @@
 {
 "season": 3,
 "ep": "16",
+"overall": "56",
 "title": "I Had an Accident",
 "airdate": "2003-10-04",
 "file": "I Had an Accident.txt"
@@ -772,6 +882,7 @@
 {
 "season": 3,
 "ep": "17",
+"overall": "57",
 "title": "Krabby Land",
 "airdate": "2004-04-03",
 "file": "Krabby Land.txt"
@@ -779,6 +890,7 @@
 {
 "season": 3,
 "ep": "17",
+"overall": "57",
 "title": "The Camping Episode",
 "airdate": "2004-04-03",
 "file": "The Camping Episode.txt"
@@ -786,6 +898,7 @@
 {
 "season": 3,
 "ep": "18",
+"overall": "58",
 "title": "Missing Identity",
 "airdate": "2004-01-19",
 "file": "Missing Identity.txt"
@@ -793,6 +906,7 @@
 {
 "season": 3,
 "ep": "18",
+"overall": "58",
 "title": "Plankton's Army",
 "airdate": "2004-01-19",
 "file": "Plankton's Army.txt"
@@ -800,6 +914,7 @@
 {
 "season": 3,
 "ep": "19",
+"overall": "59",
 "title": "The Sponge Who Could Fly",
 "airdate": "2003-03-21",
 "file": "The Sponge Who Could Fly.txt"
@@ -807,6 +922,7 @@
 {
 "season": 3,
 "ep": "20",
+"overall": "60",
 "title": "SpongeBob Meets the Strangler",
 "airdate": "2004-10-11",
 "file": "SpongeBob Meets the Strangler.txt"
@@ -814,6 +930,7 @@
 {
 "season": 3,
 "ep": "20",
+"overall": "60",
 "title": "Pranks a Lot",
 "airdate": "2004-10-11",
 "file": "Pranks a Lot.txt"
@@ -821,6 +938,7 @@
 {
 "season": 4,
 "ep": "1",
+"overall": "61",
 "title": "Fear of a Krabby Patty",
 "airdate": "2005-05-06",
 "file": "Fear of a Krabby Patty.txt"
@@ -828,6 +946,7 @@
 {
 "season": 4,
 "ep": "1",
+"overall": "61",
 "title": "Shell of a Man",
 "airdate": "2005-05-06",
 "file": "Shell of a Man.txt"
@@ -835,6 +954,7 @@
 {
 "season": 4,
 "ep": "2",
+"overall": "62",
 "title": "The Lost Mattress",
 "airdate": "2005-05-13",
 "file": "The Lost Mattress.txt"
@@ -842,6 +962,7 @@
 {
 "season": 4,
 "ep": "2",
+"overall": "62",
 "title": "Krabs vs. Plankton",
 "airdate": "2005-05-13",
 "file": "Krabs vs. Plankton.txt"
@@ -849,6 +970,7 @@
 {
 "season": 4,
 "ep": "3",
+"overall": "63",
 "title": "Have You Seen This Snail?",
 "airdate": "2005-11-11",
 "file": "Have You Seen This Snail?.txt"
@@ -856,6 +978,7 @@
 {
 "season": 4,
 "ep": "4",
+"overall": "64",
 "title": "Skill Crane",
 "airdate": "2005-05-20",
 "file": "Skill Crane.txt"
@@ -863,6 +986,7 @@
 {
 "season": 4,
 "ep": "4",
+"overall": "64",
 "title": "Good Neighbors",
 "airdate": "2005-05-20",
 "file": "Good Neighbors.txt"
@@ -870,6 +994,7 @@
 {
 "season": 4,
 "ep": "5",
+"overall": "65",
 "title": "Selling Out",
 "airdate": "2005-09-23",
 "file": "Selling Out.txt"
@@ -877,6 +1002,7 @@
 {
 "season": 4,
 "ep": "5",
+"overall": "65",
 "title": "Funny Pants",
 "airdate": "2005-09-30",
 "file": "Funny Pants.txt"
@@ -884,6 +1010,7 @@
 {
 "season": 4,
 "ep": "6",
+"overall": "66",
 "title": "Dunces and Dragons",
 "airdate": "2006-02-20",
 "file": "Dunces and Dragons.txt"
@@ -891,6 +1018,7 @@
 {
 "season": 4,
 "ep": "7",
+"overall": "67",
 "title": "Enemy In-Law",
 "airdate": "2005-10-14",
 "file": "Enemy In-Law.txt"
@@ -898,6 +1026,7 @@
 {
 "season": 4,
 "ep": "7",
+"overall": "67",
 "title": "Mermaid Man and Barnacle Boy VI: The Motion Picture",
 "airdate": "2005-10-07",
 "file": "Mermaid Man & Barnacle Boy VI: The Motion Picture.txt"
@@ -905,6 +1034,7 @@
 {
 "season": 4,
 "ep": "8",
+"overall": "68",
 "title": "Patrick SmartPants",
 "airdate": "2005-10-21",
 "file": "Patrick SmartPants.txt"
@@ -912,6 +1042,7 @@
 {
 "season": 4,
 "ep": "8",
+"overall": "68",
 "title": "SquidBob TentaclePants",
 "airdate": "2005-11-04",
 "file": "SquidBob TentaclePants.txt"
@@ -919,6 +1050,7 @@
 {
 "season": 4,
 "ep": "9",
+"overall": "69",
 "title": "Krusty Towers",
 "airdate": "2006-04-01",
 "file": "Krusty Towers.txt"
@@ -926,6 +1058,7 @@
 {
 "season": 4,
 "ep": "9",
+"overall": "69",
 "title": "Mrs. Puff, You're Fired",
 "airdate": "2006-04-01",
 "file": "Mrs. Puff, You're Fired.txt"
@@ -933,6 +1066,7 @@
 {
 "season": 4,
 "ep": "10",
+"overall": "70",
 "title": "Chimps Ahoy",
 "airdate": "2006-05-05",
 "file": "Chimps Ahoy.txt"
@@ -940,6 +1074,7 @@
 {
 "season": 4,
 "ep": "10",
+"overall": "70",
 "title": "Ghost Host",
 "airdate": "2006-05-05",
 "file": "Ghost Host.txt"
@@ -947,6 +1082,7 @@
 {
 "season": 4,
 "ep": "11",
+"overall": "71",
 "title": "Whale of a Birthday",
 "airdate": "2006-05-12",
 "file": "Whale of a Birthday.txt"
@@ -954,6 +1090,7 @@
 {
 "season": 4,
 "ep": "11",
+"overall": "71",
 "title": "Karate Island",
 "airdate": "2006-05-12",
 "file": "Karate Island.txt"
@@ -961,6 +1098,7 @@
 {
 "season": 4,
 "ep": "12",
+"overall": "72",
 "title": "All That Glitters",
 "airdate": "2006-06-02",
 "file": "All That Glitters.txt"
@@ -968,6 +1106,7 @@
 {
 "season": 4,
 "ep": "12",
+"overall": "72",
 "title": "Wishing You Well",
 "airdate": "2006-06-02",
 "file": "Wishing You Well.txt"
@@ -975,6 +1114,7 @@
 {
 "season": 4,
 "ep": "13",
+"overall": "73",
 "title": "New Leaf",
 "airdate": "2006-09-22",
 "file": "New Leaf.txt"
@@ -982,6 +1122,7 @@
 {
 "season": 4,
 "ep": "13",
+"overall": "73",
 "title": "Once Bitten",
 "airdate": "2006-09-29",
 "file": "Once Bitten.txt"
@@ -989,6 +1130,7 @@
 {
 "season": 4,
 "ep": "14",
+"overall": "74",
 "title": "Bummer Vacation",
 "airdate": "2006-10-13",
 "file": "Bummer Vacation.txt"
@@ -996,6 +1138,7 @@
 {
 "season": 4,
 "ep": "14",
+"overall": "74",
 "title": "Wigstruck",
 "airdate": "2006-11-17",
 "file": "Wigstruck.txt"
@@ -1003,6 +1146,7 @@
 {
 "season": 4,
 "ep": "15",
+"overall": "75",
 "title": "Squidtastic Voyage",
 "airdate": "2006-10-06",
 "file": "Squidtastic Voyage.txt"
@@ -1010,6 +1154,7 @@
 {
 "season": 4,
 "ep": "15",
+"overall": "75",
 "title": "That's No Lady",
 "airdate": "2006-11-25",
 "file": "That's No Lady.txt"
@@ -1017,6 +1162,7 @@
 {
 "season": 4,
 "ep": "16",
+"overall": "76",
 "title": "The Thing",
 "airdate": "2007-01-15",
 "file": "The Thing.txt"
@@ -1024,6 +1170,7 @@
 {
 "season": 4,
 "ep": "16",
+"overall": "76",
 "title": "Hocus Pocus",
 "airdate": "2007-01-15",
 "file": "Hocus Pocus.txt"
@@ -1031,6 +1178,7 @@
 {
 "season": 4,
 "ep": "17",
+"overall": "77",
 "title": "Driven to Tears",
 "airdate": "2007-02-19",
 "file": "Driven to Tears.txt"
@@ -1038,6 +1186,7 @@
 {
 "season": 4,
 "ep": "17",
+"overall": "77",
 "title": "Rule of Dumb",
 "airdate": "2007-02-19",
 "file": "Rule of Dumb.txt"
@@ -1045,6 +1194,7 @@
 {
 "season": 4,
 "ep": "18",
+"overall": "78",
 "title": "Born to Be Wild",
 "airdate": "2007-03-31",
 "file": "Born to Be Wild.txt"
@@ -1052,6 +1202,7 @@
 {
 "season": 4,
 "ep": "18",
+"overall": "78",
 "title": "Best Frenemies",
 "airdate": "2007-03-31",
 "file": "Best Frenemies.txt"
@@ -1059,6 +1210,7 @@
 {
 "season": 4,
 "ep": "19",
+"overall": "79",
 "title": "The Pink Purloiner",
 "airdate": "2007-02-19",
 "file": "The Pink Purloiner.txt"
@@ -1066,6 +1218,7 @@
 {
 "season": 4,
 "ep": "19",
+"overall": "79",
 "title": "Squid Wood",
 "airdate": "2007-07-24",
 "file": "Squid Wood.txt"
@@ -1073,6 +1226,7 @@
 {
 "season": 4,
 "ep": "20",
+"overall": "80",
 "title": "Best Day Ever",
 "airdate": "2006-11-10",
 "file": "Best Day Ever.txt"
@@ -1080,6 +1234,7 @@
 {
 "season": 4,
 "ep": "20",
+"overall": "80",
 "title": "The Gift of Gum",
 "airdate": "2007-02-19",
 "file": "The Gift of Gum.txt"
@@ -1087,6 +1242,7 @@
 {
 "season": 5,
 "ep": "1",
+"overall": "81",
 "title": "Friend or Foe",
 "airdate": "2007-04-13",
 "file": "Friend or Foe.txt"
@@ -1094,6 +1250,7 @@
 {
 "season": 5,
 "ep": "2",
+"overall": "82",
 "title": "The Original Fry Cook",
 "airdate": "2007-07-30",
 "file": "The Original Fry Cook.txt"
@@ -1101,6 +1258,7 @@
 {
 "season": 5,
 "ep": "2",
+"overall": "82",
 "title": "Night Light",
 "airdate": "2007-07-30",
 "file": "Night Light.txt"
@@ -1108,6 +1266,7 @@
 {
 "season": 5,
 "ep": "3",
+"overall": "83",
 "title": "Rise and Shine",
 "airdate": "2007-02-19",
 "file": "Rise and Shine.txt"
@@ -1115,6 +1274,7 @@
 {
 "season": 5,
 "ep": "3",
+"overall": "83",
 "title": "Waiting",
 "airdate": "2007-02-19",
 "file": "Waiting.txt"
@@ -1122,6 +1282,7 @@
 {
 "season": 5,
 "ep": "3",
+"overall": "83",
 "title": "Fungus Among Us",
 "airdate": "2007-09-29",
 "file": "Fungus Among Us.txt"
@@ -1129,6 +1290,7 @@
 {
 "season": 5,
 "ep": "4",
+"overall": "84",
 "title": "Spy Buddies",
 "airdate": "2007-07-23",
 "file": "Spy Buddies.txt"
@@ -1136,6 +1298,7 @@
 {
 "season": 5,
 "ep": "4",
+"overall": "84",
 "title": "Boat Smarts",
 "airdate": "2007-07-23",
 "file": "Boat Smarts.txt"
@@ -1143,6 +1306,7 @@
 {
 "season": 5,
 "ep": "4",
+"overall": "84",
 "title": "Good Ol' Whatshisname",
 "airdate": "2007-07-23",
 "file": "Good Ol' Whatshisname.txt"
@@ -1150,6 +1314,7 @@
 {
 "season": 5,
 "ep": "5",
+"overall": "85",
 "title": "New Digs",
 "airdate": "2007-07-25",
 "file": "New Digs.txt"
@@ -1157,6 +1322,7 @@
 {
 "season": 5,
 "ep": "5",
+"overall": "85",
 "title": "Krabs \u00e0 la Mode",
 "airdate": "2007-07-25",
 "file": "Krabs \u00e0 la Mode.txt"
@@ -1164,6 +1330,7 @@
 {
 "season": 5,
 "ep": "6",
+"overall": "86",
 "title": "Roller Cowards",
 "airdate": "2007-07-27",
 "file": "Roller Cowards.txt"
@@ -1171,6 +1338,7 @@
 {
 "season": 5,
 "ep": "6",
+"overall": "86",
 "title": "Bucket Sweet Bucket",
 "airdate": "2007-07-27",
 "file": "Bucket Sweet Bucket.txt"
@@ -1178,6 +1346,7 @@
 {
 "season": 5,
 "ep": "7",
+"overall": "87",
 "title": "To Love a Patty",
 "airdate": "2007-07-26",
 "file": "To Love a Patty.txt"
@@ -1185,6 +1354,7 @@
 {
 "season": 5,
 "ep": "7",
+"overall": "87",
 "title": "Breath of Fresh Squidward",
 "airdate": "2007-07-26",
 "file": "Breath of Fresh Squidward.txt"
@@ -1192,6 +1362,7 @@
 {
 "season": 5,
 "ep": "8",
+"overall": "88",
 "title": "Money Talks",
 "airdate": "2007-07-31",
 "file": "Money Talks.txt"
@@ -1199,6 +1370,7 @@
 {
 "season": 5,
 "ep": "8",
+"overall": "88",
 "title": "SpongeBob vs. The Patty Gadget",
 "airdate": "2007-07-31",
 "file": "SpongeBob vs. The Patty Gadget.txt"
@@ -1206,6 +1378,7 @@
 {
 "season": 5,
 "ep": "8",
+"overall": "88",
 "title": "Slimy Dancing",
 "airdate": "2007-07-31",
 "file": "Slimy Dancing.txt"
@@ -1213,6 +1386,7 @@
 {
 "season": 5,
 "ep": "9",
+"overall": "89",
 "title": "The Krusty Sponge",
 "airdate": "2007-07-24",
 "file": "The Krusty Sponge.txt"
@@ -1220,6 +1394,7 @@
 {
 "season": 5,
 "ep": "9",
+"overall": "89",
 "title": "Sing a Song of Patrick",
 "airdate": "2007-02-19",
 "file": "Sing a Song of Patrick.txt"
@@ -1227,6 +1402,7 @@
 {
 "season": 5,
 "ep": "10",
+"overall": "90",
 "title": "A Flea in Her Dome",
 "airdate": "2007-08-01",
 "file": "A Flea in Her Dome.txt"
@@ -1234,6 +1410,7 @@
 {
 "season": 5,
 "ep": "10",
+"overall": "90",
 "title": "The Donut of Shame",
 "airdate": "2007-08-01",
 "file": "The Donut of Shame.txt"
@@ -1241,6 +1418,7 @@
 {
 "season": 5,
 "ep": "10",
+"overall": "90",
 "title": "The Krusty Plate",
 "airdate": "2007-08-01",
 "file": "The Krusty Plate.txt"
@@ -1248,6 +1426,7 @@
 {
 "season": 5,
 "ep": "11",
+"overall": "91",
 "title": "Goo Goo Gas",
 "airdate": "2009-07-19",
 "file": "Goo Goo Gas.txt"
@@ -1255,6 +1434,7 @@
 {
 "season": 5,
 "ep": "11",
+"overall": "91",
 "title": "Le Big Switch",
 "airdate": "2007-09-29",
 "file": "Le Big Switch.txt"
@@ -1262,6 +1442,7 @@
 {
 "season": 5,
 "ep": "12",
+"overall": "92{{efn|Alternatively listed under the syndication number #998.<ref name=\"logs\">{{#invoke:cite|web|url=https://archive.org/download/ytv-CRTC-Logs|title=YTV broadcast logs|publisher=[[Internet Archive]]|work=[[YTV (Canadian TV channel)|YTV]]|date=October 8, 2021}}</ref>}}",
 "title": "Atlantis SquarePantis",
 "airdate": "2007-11-12",
 "file": "Atlantis SquarePantis.txt"
@@ -1269,6 +1450,7 @@
 {
 "season": 5,
 "ep": "13",
+"overall": "93",
 "title": "Picture Day",
 "airdate": "2007-08-02",
 "file": "Picture Day.txt"
@@ -1276,6 +1458,7 @@
 {
 "season": 5,
 "ep": "13",
+"overall": "93",
 "title": "Pat No Pay",
 "airdate": "2007-08-02",
 "file": "Pat No Pay.txt"
@@ -1283,6 +1466,7 @@
 {
 "season": 5,
 "ep": "13",
+"overall": "93",
 "title": "BlackJack",
 "airdate": "2007-08-02",
 "file": "BlackJack.txt"
@@ -1290,6 +1474,7 @@
 {
 "season": 5,
 "ep": "14",
+"overall": "94",
 "title": "Blackened Sponge",
 "airdate": "2007-08-03",
 "file": "Blackened Sponge.txt"
@@ -1297,6 +1482,7 @@
 {
 "season": 5,
 "ep": "14",
+"overall": "94",
 "title": "Mermaid Man vs. SpongeBob",
 "airdate": "2007-08-03",
 "file": "Mermaid Man vs. SpongeBob.txt"
@@ -1304,6 +1490,7 @@
 {
 "season": 5,
 "ep": "15",
+"overall": "95",
 "title": "The Inmates of Summer",
 "airdate": "2007-11-23",
 "file": "The Inmates of Summer.txt"
@@ -1311,6 +1498,7 @@
 {
 "season": 5,
 "ep": "15",
+"overall": "95",
 "title": "To Save a Squirrel",
 "airdate": "2007-11-23",
 "file": "To Save a Squirrel.txt"
@@ -1318,6 +1506,7 @@
 {
 "season": 5,
 "ep": "16",
+"overall": "96",
 "title": "Pest of the West",
 "airdate": "2008-04-11",
 "file": "Pest of the West.txt"
@@ -1325,6 +1514,7 @@
 {
 "season": 5,
 "ep": "17",
+"overall": "97",
 "title": "20,000 Patties Under the Sea",
 "airdate": "2007-11-23",
 "file": "20,000 Patties Under the Sea.txt"
@@ -1332,6 +1522,7 @@
 {
 "season": 5,
 "ep": "17",
+"overall": "97",
 "title": "The Battle of Bikini Bottom",
 "airdate": "2007-11-23",
 "file": "The Battle of Bikini Bottom.txt"
@@ -1339,6 +1530,7 @@
 {
 "season": 5,
 "ep": "18",
+"overall": "98",
 "title": "What Ever Happened to SpongeBob?",
 "airdate": "2008-10-13",
 "file": "What Ever Happened to SpongeBob?.txt"
@@ -1346,6 +1538,7 @@
 {
 "season": 5,
 "ep": "19",
+"overall": "99",
 "title": "The Two Faces of Squidward",
 "airdate": "2007-11-23",
 "file": "The Two Faces of Squidward.txt"
@@ -1353,6 +1546,7 @@
 {
 "season": 5,
 "ep": "19",
+"overall": "99",
 "title": "SpongeHenge",
 "airdate": "2007-11-23",
 "file": "SpongeHenge.txt"
@@ -1360,6 +1554,7 @@
 {
 "season": 5,
 "ep": "20",
+"overall": "100",
 "title": "Banned in Bikini Bottom",
 "airdate": "2007-11-23",
 "file": "Banned in Bikini Bottom.txt"
@@ -1367,6 +1562,7 @@
 {
 "season": 5,
 "ep": "20",
+"overall": "100",
 "title": "Stanley S. SquarePants",
 "airdate": "2007-11-23",
 "file": "Stanley S. SquarePants.txt"
@@ -1374,6 +1570,7 @@
 {
 "season": 6,
 "ep": "1",
+"overall": "101",
 "title": "House Fancy",
 "airdate": "2008-06-06",
 "file": "House Fancy.txt"
@@ -1381,6 +1578,7 @@
 {
 "season": 6,
 "ep": "1",
+"overall": "101",
 "title": "Krabby Road",
 "airdate": "2008-03-03",
 "file": "Krabby Road.txt"
@@ -1388,6 +1586,7 @@
 {
 "season": 6,
 "ep": "2",
+"overall": "102",
 "title": "Penny Foolish",
 "airdate": "2008-03-07",
 "file": "Penny Foolish.txt"
@@ -1395,6 +1594,7 @@
 {
 "season": 6,
 "ep": "2",
+"overall": "102",
 "title": "Nautical Novice",
 "airdate": "2008-03-29",
 "file": "Nautical Novice.txt"
@@ -1402,6 +1602,7 @@
 {
 "season": 6,
 "ep": "3",
+"overall": "103",
 "title": "Spongicus",
 "airdate": "2008-03-29",
 "file": "Spongicus.txt"
@@ -1409,6 +1610,7 @@
 {
 "season": 6,
 "ep": "3",
+"overall": "103",
 "title": "Suction Cup Symphony",
 "airdate": "2008-03-06",
 "file": "Suction Cup Symphony.txt"
@@ -1416,6 +1618,7 @@
 {
 "season": 6,
 "ep": "4",
+"overall": "104",
 "title": "Not Normal",
 "airdate": "2008-03-04",
 "file": "Not Normal.txt"
@@ -1423,6 +1626,7 @@
 {
 "season": 6,
 "ep": "4",
+"overall": "104",
 "title": "Gone",
 "airdate": "2008-03-05",
 "file": "Gone.txt"
@@ -1430,6 +1634,7 @@
 {
 "season": 6,
 "ep": "5",
+"overall": "105",
 "title": "The Splinter",
 "airdate": "2008-06-02",
 "file": "The Splinter.txt"
@@ -1437,6 +1642,7 @@
 {
 "season": 6,
 "ep": "5",
+"overall": "105",
 "title": "Slide Whistle Stooges",
 "airdate": "2009-02-16",
 "file": "Slide Whistle Stooges.txt"
@@ -1444,6 +1650,7 @@
 {
 "season": 6,
 "ep": "6",
+"overall": "106",
 "title": "A Life in a Day",
 "airdate": "2008-06-04",
 "file": "A Life in a Day.txt"
@@ -1451,6 +1658,7 @@
 {
 "season": 6,
 "ep": "6",
+"overall": "106",
 "title": "Sun Bleached",
 "airdate": "2008-06-05",
 "file": "Sun Bleached.txt"
@@ -1458,6 +1666,7 @@
 {
 "season": 6,
 "ep": "7",
+"overall": "107",
 "title": "Giant Squidward",
 "airdate": "2008-06-03",
 "file": "Giant Squidward.txt"
@@ -1465,6 +1674,7 @@
 {
 "season": 6,
 "ep": "7",
+"overall": "107",
 "title": "No Nose Knows",
 "airdate": "2008-08-04",
 "file": "No Nose Knows.txt"
@@ -1472,6 +1682,7 @@
 {
 "season": 6,
 "ep": "8",
+"overall": "108",
 "title": "Patty Caper",
 "airdate": "2008-08-05",
 "file": "Patty Caper.txt"
@@ -1479,6 +1690,7 @@
 {
 "season": 6,
 "ep": "8",
+"overall": "108",
 "title": "Plankton's Regular",
 "airdate": "2008-08-06",
 "file": "Plankton's Regular.txt"
@@ -1486,6 +1698,7 @@
 {
 "season": 6,
 "ep": "9",
+"overall": "109",
 "title": "Boating Buddies",
 "airdate": "2008-08-07",
 "file": "Boating Buddies.txt"
@@ -1493,6 +1706,7 @@
 {
 "season": 6,
 "ep": "9",
+"overall": "109",
 "title": "The Krabby Kronicle",
 "airdate": "2008-08-08",
 "file": "The Krabby Kronicle.txt"
@@ -1500,6 +1714,7 @@
 {
 "season": 6,
 "ep": "10",
+"overall": "110",
 "title": "The Slumber Party",
 "airdate": "2008-11-28",
 "file": "The Slumber Party.txt"
@@ -1507,6 +1722,7 @@
 {
 "season": 6,
 "ep": "10",
+"overall": "110",
 "title": "Grooming Gary",
 "airdate": "2008-11-28",
 "file": "Grooming Gary.txt"
@@ -1514,6 +1730,7 @@
 {
 "season": 6,
 "ep": "11",
+"overall": "111",
 "title": "SpongeBob SquarePants vs. The Big One",
 "airdate": "2009-04-17",
 "file": "SpongeBob SquarePants vs. The Big One.txt"
@@ -1521,6 +1738,7 @@
 {
 "season": 6,
 "ep": "12",
+"overall": "112",
 "title": "Porous Pockets",
 "airdate": "2008-11-28",
 "file": "Porous Pockets.txt"
@@ -1528,6 +1746,7 @@
 {
 "season": 6,
 "ep": "12",
+"overall": "112",
 "title": "Choir Boys",
 "airdate": "2009-03-20",
 "file": "Choir Boys.txt"
@@ -1535,6 +1754,7 @@
 {
 "season": 6,
 "ep": "13",
+"overall": "113",
 "title": "Krusty Krushers",
 "airdate": "2008-11-28",
 "file": "Krusty Krushers.txt"
@@ -1542,6 +1762,7 @@
 {
 "season": 6,
 "ep": "13",
+"overall": "113",
 "title": "The Card",
 "airdate": "2008-11-28",
 "file": "The Card.txt"
@@ -1549,6 +1770,7 @@
 {
 "season": 6,
 "ep": "14",
+"overall": "114",
 "title": "Dear Vikings",
 "airdate": "2008-11-28",
 "file": "Dear Vikings.txt"
@@ -1556,6 +1778,7 @@
 {
 "season": 6,
 "ep": "14",
+"overall": "114",
 "title": "Ditchin'",
 "airdate": "2008-11-28",
 "file": "Ditchin'.txt"
@@ -1563,6 +1786,7 @@
 {
 "season": 6,
 "ep": "15",
+"overall": "115",
 "title": "Grandpappy the Pirate",
 "airdate": "2009-02-18",
 "file": "Grandpappy the Pirate.txt"
@@ -1570,6 +1794,7 @@
 {
 "season": 6,
 "ep": "15",
+"overall": "115",
 "title": "Cephalopod Lodge",
 "airdate": "2009-02-17",
 "file": "Cephalopod Lodge.txt"
@@ -1577,6 +1802,7 @@
 {
 "season": 6,
 "ep": "16",
+"overall": "116",
 "title": "Squid's Visit",
 "airdate": "2009-06-04",
 "file": "Squid's Visit.txt"
@@ -1584,6 +1810,7 @@
 {
 "season": 6,
 "ep": "16",
+"overall": "116",
 "title": "To SquarePants or Not to SquarePants",
 "airdate": "2009-07-17",
 "file": "To SquarePants or Not to SquarePants.txt"
@@ -1591,6 +1818,7 @@
 {
 "season": 6,
 "ep": "17",
+"overall": "117",
 "title": "Shuffleboarding",
 "airdate": "2009-02-16",
 "file": "Shuffleboarding.txt"
@@ -1598,6 +1826,7 @@
 {
 "season": 6,
 "ep": "17",
+"overall": "117",
 "title": "Professor Squidward",
 "airdate": "2009-02-19",
 "file": "Professor Squidward.txt"
@@ -1605,6 +1834,7 @@
 {
 "season": 6,
 "ep": "18",
+"overall": "118",
 "title": "Pet or Pests",
 "airdate": "2009-03-18",
 "file": "Pet or Pests.txt"
@@ -1612,6 +1842,7 @@
 {
 "season": 6,
 "ep": "18",
+"overall": "118",
 "title": "Komputer Overload",
 "airdate": "2009-03-19",
 "file": "Komputer Overload.txt"
@@ -1619,6 +1850,7 @@
 {
 "season": 6,
 "ep": "19",
+"overall": "119",
 "title": "Gullible Pants",
 "airdate": "2009-06-05",
 "file": "Gullible Pants.txt"
@@ -1626,6 +1858,7 @@
 {
 "season": 6,
 "ep": "19",
+"overall": "119",
 "title": "Overbooked",
 "airdate": "2009-07-19",
 "file": "Overbooked.txt"
@@ -1633,6 +1866,7 @@
 {
 "season": 6,
 "ep": "20",
+"overall": "120",
 "title": "No Hat for Pat",
 "airdate": "2009-07-19",
 "file": "No Hat for Pat.txt"
@@ -1640,6 +1874,7 @@
 {
 "season": 6,
 "ep": "20",
+"overall": "120",
 "title": "Toy Store of Doom",
 "airdate": "2009-03-17",
 "file": "Toy Store of Doom.txt"
@@ -1647,6 +1882,7 @@
 {
 "season": 6,
 "ep": "21",
+"overall": "121",
 "title": "Sand Castles in the Sand",
 "airdate": "2009-03-16",
 "file": "Sand Castles in the Sand.txt"
@@ -1654,6 +1890,7 @@
 {
 "season": 6,
 "ep": "21",
+"overall": "121",
 "title": "Shell Shocked",
 "airdate": "2009-06-01",
 "file": "Shell Shocked.txt"
@@ -1661,6 +1898,7 @@
 {
 "season": 6,
 "ep": "22",
+"overall": "122",
 "title": "Chum Bucket Supreme",
 "airdate": "2009-07-19",
 "file": "Chum Bucket Supreme.txt"
@@ -1668,6 +1906,7 @@
 {
 "season": 6,
 "ep": "22",
+"overall": "122",
 "title": "Single Cell Anniversary",
 "airdate": "2009-06-03",
 "file": "Single Cell Anniversary.txt"
@@ -1675,6 +1914,7 @@
 {
 "season": 6,
 "ep": "22",
+"overall": "122",
 "title": "Truth or Square",
 "airdate": "",
 "file": "Truth or Square.txt"
@@ -1682,6 +1922,7 @@
 {
 "season": 6,
 "ep": null,
+"overall": null,
 "title": "Truth or Square",
 "airdate": "2009-11-06",
 "file": "Truth or Square.txt"
@@ -1689,6 +1930,7 @@
 {
 "season": 6,
 "ep": "25",
+"overall": "125",
 "title": "Pineapple Fever",
 "airdate": "2009-06-02",
 "file": "Pineapple Fever.txt"
@@ -1696,6 +1938,7 @@
 {
 "season": 6,
 "ep": "25",
+"overall": "125",
 "title": "Chum Caverns",
 "airdate": "2009-07-18",
 "file": "Chum Caverns.txt"
@@ -1703,6 +1946,7 @@
 {
 "season": 6,
 "ep": "26",
+"overall": "126",
 "title": "The Clash of Triton",
 "airdate": "2010-07-05",
 "file": "The Clash of Triton.txt"
@@ -1710,6 +1954,7 @@
 {
 "season": 7,
 "ep": "1",
+"overall": "127",
 "title": "Tentacle-Vision",
 "airdate": "2009-07-19",
 "file": "Tentacle-Vision.txt"
@@ -1717,6 +1962,7 @@
 {
 "season": 7,
 "ep": "1",
+"overall": "127",
 "title": "I \u2665 Dancing",
 "airdate": "2009-07-19",
 "file": "I \u2665 Dancing.txt"
@@ -1724,6 +1970,7 @@
 {
 "season": 7,
 "ep": "2",
+"overall": "128",
 "title": "Growth Spout",
 "airdate": "2009-07-19",
 "file": "Growth Spout.txt"
@@ -1731,6 +1978,7 @@
 {
 "season": 7,
 "ep": "2",
+"overall": "128",
 "title": "Stuck in the Wringer",
 "airdate": "2009-07-19",
 "file": "Stuck in the Wringer.txt"
@@ -1738,6 +1986,7 @@
 {
 "season": 7,
 "ep": "3",
+"overall": "129",
 "title": "Someone's in the Kitchen with Sandy",
 "airdate": "2009-07-19",
 "file": "Someone's in the Kitchen with Sandy.txt"
@@ -1745,6 +1994,7 @@
 {
 "season": 7,
 "ep": "3",
+"overall": "129",
 "title": "The Inside Job",
 "airdate": "2009-07-19",
 "file": "The Inside Job.txt"
@@ -1752,6 +2002,7 @@
 {
 "season": 7,
 "ep": "4",
+"overall": "130",
 "title": "Greasy Buffoons",
 "airdate": "2009-11-27",
 "file": "Greasy Buffoons.txt"
@@ -1759,6 +2010,7 @@
 {
 "season": 7,
 "ep": "4",
+"overall": "130",
 "title": "Model Sponge",
 "airdate": "2009-11-27",
 "file": "Model Sponge.txt"
@@ -1766,6 +2018,7 @@
 {
 "season": 7,
 "ep": "5",
+"overall": "131",
 "title": "Keep Bikini Bottom Beautiful",
 "airdate": "2010-01-02",
 "file": "Keep Bikini Bottom Beautiful.txt"
@@ -1773,6 +2026,7 @@
 {
 "season": 7,
 "ep": "5",
+"overall": "131",
 "title": "A Pal for Gary",
 "airdate": "2010-01-02",
 "file": "A Pal for Gary.txt"
@@ -1780,6 +2034,7 @@
 {
 "season": 7,
 "ep": "6",
+"overall": "132",
 "title": "Yours, Mine, and Mine",
 "airdate": "2010-09-11",
 "file": "Yours, Mine and Mine.txt"
@@ -1787,6 +2042,7 @@
 {
 "season": 7,
 "ep": "6",
+"overall": "132",
 "title": "Kracked Krabs",
 "airdate": "2010-09-11",
 "file": "Kracked Krabs.txt"
@@ -1794,6 +2050,7 @@
 {
 "season": 7,
 "ep": "7",
+"overall": "133",
 "title": "The Curse of Bikini Bottom",
 "airdate": "2009-10-24",
 "file": "The Curse of Bikini Bottom.txt"
@@ -1801,6 +2058,7 @@
 {
 "season": 7,
 "ep": "7",
+"overall": "133",
 "title": "Squidward in Clarinetland",
 "airdate": "2010-03-24",
 "file": "Squidward in Clarinetland.txt"
@@ -1808,6 +2066,7 @@
 {
 "season": 7,
 "ep": "8",
+"overall": "134",
 "title": "SpongeBob's Last Stand",
 "airdate": "2010-04-22",
 "file": "SpongeBob's Last Stand.txt"
@@ -1815,6 +2074,7 @@
 {
 "season": 7,
 "ep": "9",
+"overall": "135",
 "title": "Back to the Past",
 "airdate": "2010-02-15",
 "file": "Back to the Past.txt"
@@ -1822,6 +2082,7 @@
 {
 "season": 7,
 "ep": "9",
+"overall": "135",
 "title": "The Bad Guy Club for Villains",
 "airdate": "2010-02-15",
 "file": "The Bad Guy Club for Villains.txt"
@@ -1829,6 +2090,7 @@
 {
 "season": 7,
 "ep": "10",
+"overall": "136",
 "title": "A Day Without Tears",
 "airdate": "2010-03-22",
 "file": "A Day Without Tears.txt"
@@ -1836,6 +2098,7 @@
 {
 "season": 7,
 "ep": "10",
+"overall": "136",
 "title": "Summer Job",
 "airdate": "2010-03-23",
 "file": "Summer Job.txt"
@@ -1843,6 +2106,7 @@
 {
 "season": 7,
 "ep": "11",
+"overall": "137",
 "title": "One Coarse Meal",
 "airdate": "2010-03-25",
 "file": "One Coarse Meal.txt"
@@ -1850,6 +2114,7 @@
 {
 "season": 7,
 "ep": "11",
+"overall": "137",
 "title": "Gary in Love",
 "airdate": "2010-02-06",
 "file": "Gary in Love.txt"
@@ -1857,6 +2122,7 @@
 {
 "season": 7,
 "ep": "12",
+"overall": "138",
 "title": "The Play's the Thing",
 "airdate": "2010-03-26",
 "file": "The Play's the Thing.txt"
@@ -1864,6 +2130,7 @@
 {
 "season": 7,
 "ep": "12",
+"overall": "138",
 "title": "Rodeo Daze",
 "airdate": "2010-02-06",
 "file": "Rodeo Daze.txt"
@@ -1871,6 +2138,7 @@
 {
 "season": 7,
 "ep": "13",
+"overall": "139",
 "title": "Gramma's Secret Recipe",
 "airdate": "2010-07-06",
 "file": "Gramma's Secret Recipe.txt"
@@ -1878,6 +2146,7 @@
 {
 "season": 7,
 "ep": "13",
+"overall": "139",
 "title": "The Cent of Money",
 "airdate": "2010-07-07",
 "file": "The Cent of Money.txt"
@@ -1885,6 +2154,7 @@
 {
 "season": 7,
 "ep": "14",
+"overall": "140",
 "title": "The Monster Who Came to Bikini Bottom",
 "airdate": "2011-01-28",
 "file": "The Monster Who Came to Bikini Bottom.txt"
@@ -1892,6 +2162,7 @@
 {
 "season": 7,
 "ep": "14",
+"overall": "140",
 "title": "Welcome to the Bikini Bottom Triangle",
 "airdate": "2011-01-28",
 "file": "Welcome to the Bikini Bottom Triangle.txt"
@@ -1899,6 +2170,7 @@
 {
 "season": 7,
 "ep": "15",
+"overall": "141",
 "title": "The Curse of the Hex",
 "airdate": "2011-06-11",
 "file": "The Curse of the Hex.txt"
@@ -1906,6 +2178,7 @@
 {
 "season": 7,
 "ep": "15",
+"overall": "141",
 "title": "The Main Drain",
 "airdate": "2011-01-28",
 "file": "The Main Drain.txt"
@@ -1913,6 +2186,7 @@
 {
 "season": 7,
 "ep": "16",
+"overall": "142",
 "title": "Trenchbillies",
 "airdate": "2011-01-27",
 "file": "Trenchbillies.txt"
@@ -1920,6 +2194,7 @@
 {
 "season": 7,
 "ep": "16",
+"overall": "142",
 "title": "Sponge-Cano!",
 "airdate": "2011-01-28",
 "file": "Sponge-Cano!.txt"
@@ -1927,6 +2202,7 @@
 {
 "season": 7,
 "ep": "17",
+"overall": "143",
 "title": "The Great Patty Caper",
 "airdate": "2010-11-11",
 "file": "The Great Patty Caper.txt"
@@ -1934,6 +2210,7 @@
 {
 "season": 7,
 "ep": "18",
+"overall": "144",
 "title": "That Sinking Feeling",
 "airdate": "2010-07-08",
 "file": "That Sinking Feeling.txt"
@@ -1941,6 +2218,7 @@
 {
 "season": 7,
 "ep": "18",
+"overall": "144",
 "title": "Karate Star",
 "airdate": "2010-07-09",
 "file": "Karate Star.txt"
@@ -1948,6 +2226,7 @@
 {
 "season": 7,
 "ep": "19",
+"overall": "145",
 "title": "Buried in Time",
 "airdate": "2010-09-18",
 "file": "Buried in Time.txt"
@@ -1955,6 +2234,7 @@
 {
 "season": 7,
 "ep": "19",
+"overall": "145",
 "title": "Enchanted Tiki Dreams",
 "airdate": "2010-06-19",
 "file": "Enchanted Tiki Dreams.txt"
@@ -1962,6 +2242,7 @@
 {
 "season": 7,
 "ep": "20",
+"overall": "146",
 "title": "The Abrasive Side",
 "airdate": "2010-11-27",
 "file": "The Abrasive Side.txt"
@@ -1969,6 +2250,7 @@
 {
 "season": 7,
 "ep": "20",
+"overall": "146",
 "title": "Earworm",
 "airdate": "2010-11-27",
 "file": "Earworm.txt"
@@ -1976,6 +2258,7 @@
 {
 "season": 7,
 "ep": "21",
+"overall": "147",
 "title": "Hide and Then What Happens?",
 "airdate": "2010-08-09",
 "file": "Hide and Then What Happens?.txt"
@@ -1983,6 +2266,7 @@
 {
 "season": 7,
 "ep": "21",
+"overall": "147",
 "title": "Shellback Shenanigans",
 "airdate": "2010-09-18",
 "file": "Shellback Shenanigans.txt"
@@ -1990,6 +2274,7 @@
 {
 "season": 7,
 "ep": "22",
+"overall": "148",
 "title": "The Masterpiece",
 "airdate": "2010-10-02",
 "file": "The Masterpiece.txt"
@@ -1997,6 +2282,7 @@
 {
 "season": 7,
 "ep": "22",
+"overall": "148",
 "title": "Whelk Attack",
 "airdate": "2010-10-02",
 "file": "Whelk Attack.txt"
@@ -2004,6 +2290,7 @@
 {
 "season": 7,
 "ep": "23",
+"overall": "149",
 "title": "You Don't Know Sponge",
 "airdate": "2010-08-09",
 "file": "You Don't Know Sponge.txt"
@@ -2011,6 +2298,7 @@
 {
 "season": 7,
 "ep": "23",
+"overall": "149",
 "title": "Tunnel of Glove",
 "airdate": "2011-02-12",
 "file": "Tunnel of Glove.txt"
@@ -2018,6 +2306,7 @@
 {
 "season": 7,
 "ep": "24",
+"overall": "150",
 "title": "Krusty Dogs",
 "airdate": "2010-10-09",
 "file": "Krusty Dogs.txt"
@@ -2025,6 +2314,7 @@
 {
 "season": 7,
 "ep": "24",
+"overall": "150",
 "title": "The Wreck of the Mauna Loa",
 "airdate": "2010-10-09",
 "file": "The Wreck of the Mauna Loa.txt"
@@ -2032,6 +2322,7 @@
 {
 "season": 7,
 "ep": "25",
+"overall": "151",
 "title": "New Fish in Town",
 "airdate": "2011-01-15",
 "file": "New Fish in Town.txt"
@@ -2039,6 +2330,7 @@
 {
 "season": 7,
 "ep": "25",
+"overall": "151",
 "title": "Love That Squid",
 "airdate": "2011-02-12",
 "file": "Love That Squid.txt"
@@ -2046,6 +2338,7 @@
 {
 "season": 7,
 "ep": "26",
+"overall": "152",
 "title": "Big Sister Sam",
 "airdate": "2011-01-15",
 "file": "Big Sister Sam.txt"
@@ -2053,6 +2346,7 @@
 {
 "season": 7,
 "ep": "26",
+"overall": "152",
 "title": "Perfect Chemistry",
 "airdate": "2011-02-26",
 "file": "Perfect Chemistry.txt"
@@ -2060,6 +2354,7 @@
 {
 "season": 8,
 "ep": "1",
+"overall": "153",
 "title": "Accidents Will Happen",
 "airdate": "2011-07-18",
 "file": "Accidents Will Happen.txt"
@@ -2067,6 +2362,7 @@
 {
 "season": 8,
 "ep": "1",
+"overall": "153",
 "title": "The Other Patty",
 "airdate": "2011-06-25",
 "file": "The Other Patty.txt"
@@ -2074,6 +2370,7 @@
 {
 "season": 8,
 "ep": "2",
+"overall": "154",
 "title": "Drive Thru",
 "airdate": "2011-07-19",
 "file": "Drive Thru.txt"
@@ -2081,6 +2378,7 @@
 {
 "season": 8,
 "ep": "2",
+"overall": "154",
 "title": "The Hot Shot",
 "airdate": "2011-06-18",
 "file": "The Hot Shot.txt"
@@ -2088,6 +2386,7 @@
 {
 "season": 8,
 "ep": "3",
+"overall": "155",
 "title": "A Friendly Game",
 "airdate": "2011-03-26",
 "file": "A Friendly Game.txt"
@@ -2095,6 +2394,7 @@
 {
 "season": 8,
 "ep": "3",
+"overall": "155",
 "title": "Sentimental Sponge",
 "airdate": "2011-04-02",
 "file": "Sentimental Sponge.txt"
@@ -2102,6 +2402,7 @@
 {
 "season": 8,
 "ep": "4",
+"overall": "156",
 "title": "Frozen Face-Off",
 "airdate": "2011-07-15",
 "file": "Frozen Face-Off.txt"
@@ -2109,6 +2410,7 @@
 {
 "season": 8,
 "ep": "5",
+"overall": "157",
 "title": "Squidward's School for Grown-Ups",
 "airdate": "2011-06-04",
 "file": "Squidward's School for Grown-Ups.txt"
@@ -2116,6 +2418,7 @@
 {
 "season": 8,
 "ep": "5",
+"overall": "157",
 "title": "Oral Report",
 "airdate": "2011-03-26",
 "file": "Oral Report.txt"
@@ -2123,6 +2426,7 @@
 {
 "season": 8,
 "ep": "6",
+"overall": "158",
 "title": "Sweet and Sour Squid",
 "airdate": "2011-07-20",
 "file": "Sweet and Sour Squid.txt"
@@ -2130,6 +2434,7 @@
 {
 "season": 8,
 "ep": "6",
+"overall": "158",
 "title": "The Googly Artiste",
 "airdate": "2011-07-21",
 "file": "The Googly Artiste.txt"
@@ -2137,6 +2442,7 @@
 {
 "season": 8,
 "ep": "7",
+"overall": "159",
 "title": "A SquarePants Family Vacation",
 "airdate": "2011-11-11",
 "file": "A SquarePants Family Vacation.txt"
@@ -2144,6 +2450,7 @@
 {
 "season": 8,
 "ep": "8",
+"overall": "160",
 "title": "Patrick's Staycation",
 "airdate": "2011-11-08",
 "file": "Patrick's Staycation.txt"
@@ -2151,6 +2458,7 @@
 {
 "season": 8,
 "ep": "8",
+"overall": "160",
 "title": "Walking the Plankton",
 "airdate": "2011-11-07",
 "file": "Walking the Plankton.txt"
@@ -2158,6 +2466,7 @@
 {
 "season": 8,
 "ep": "9",
+"overall": "161",
 "title": "Mooncation",
 "airdate": "2011-11-10",
 "file": "Mooncation.txt"
@@ -2165,6 +2474,7 @@
 {
 "season": 8,
 "ep": "9",
+"overall": "161",
 "title": "Mr. Krabs Takes a Vacation",
 "airdate": "2011-11-09",
 "file": "Mr. Krabs Takes a Vacation.txt"
@@ -2172,6 +2482,7 @@
 {
 "season": 8,
 "ep": "10",
+"overall": "162",
 "title": "Ghoul Fools",
 "airdate": "2011-10-21",
 "file": "Ghoul Fools.txt"
@@ -2179,6 +2490,7 @@
 {
 "season": 8,
 "ep": "11",
+"overall": "163",
 "title": "Mermaid Man Begins",
 "airdate": "2011-09-23",
 "file": "Mermaid Man Begins.txt"
@@ -2186,6 +2498,7 @@
 {
 "season": 8,
 "ep": "11",
+"overall": "163",
 "title": "Plankton's Good Eye",
 "airdate": "2011-09-23",
 "file": "Plankton's Good Eye.txt"
@@ -2193,6 +2506,7 @@
 {
 "season": 8,
 "ep": "12",
+"overall": "164",
 "title": "Barnacle Face",
 "airdate": "2011-09-16",
 "file": "Barnacle Face.txt"
@@ -2200,6 +2514,7 @@
 {
 "season": 8,
 "ep": "12",
+"overall": "164",
 "title": "Pet Sitter Pat",
 "airdate": "2011-09-16",
 "file": "Pet Sitter Pat.txt"
@@ -2207,6 +2522,7 @@
 {
 "season": 8,
 "ep": "13",
+"overall": "165",
 "title": "House Sittin' for Sandy",
 "airdate": "2011-09-30",
 "file": "House Sittin' for Sandy.txt"
@@ -2214,6 +2530,7 @@
 {
 "season": 8,
 "ep": "13",
+"overall": "165",
 "title": "Smoothe Jazz at Bikini Bottom",
 "airdate": "2011-09-30",
 "file": "Smoothe Jazz at Bikini Bottom.txt"
@@ -2221,6 +2538,7 @@
 {
 "season": 8,
 "ep": "14",
+"overall": "166",
 "title": "Bubble Troubles",
 "airdate": "2011-11-25",
 "file": "Bubble Troubles.txt"
@@ -2228,6 +2546,7 @@
 {
 "season": 8,
 "ep": "14",
+"overall": "166",
 "title": "The Way of the Sponge",
 "airdate": "2011-11-25",
 "file": "The Way of the Sponge.txt"
@@ -2235,6 +2554,7 @@
 {
 "season": 8,
 "ep": "15",
+"overall": "167",
 "title": "The Krabby Patty That Ate Bikini Bottom",
 "airdate": "2011-11-25",
 "file": "The Krabby Patty That Ate Bikini Bottom.txt"
@@ -2242,6 +2562,7 @@
 {
 "season": 8,
 "ep": "15",
+"overall": "167",
 "title": "Bubble Buddy Returns",
 "airdate": "2011-11-25",
 "file": "Bubble Buddy Returns.txt"
@@ -2249,6 +2570,7 @@
 {
 "season": 8,
 "ep": "16",
+"overall": "168",
 "title": "Restraining SpongeBob",
 "airdate": "2012-04-02",
 "file": "Restraining SpongeBob.txt"
@@ -2256,6 +2578,7 @@
 {
 "season": 8,
 "ep": "16",
+"overall": "168",
 "title": "Fiasco!",
 "airdate": "2012-04-05",
 "file": "Fiasco!.txt"
@@ -2263,6 +2586,7 @@
 {
 "season": 8,
 "ep": "17",
+"overall": "169",
 "title": "Are You Happy Now?",
 "airdate": "2012-03-31",
 "file": "Are You Happy Now?.txt"
@@ -2270,6 +2594,7 @@
 {
 "season": 8,
 "ep": "17",
+"overall": "169",
 "title": "Planet of the Jellyfish",
 "airdate": "2012-03-31",
 "file": "Planet of the Jellyfish.txt"
@@ -2277,6 +2602,7 @@
 {
 "season": 8,
 "ep": "18",
+"overall": "170",
 "title": "Free Samples",
 "airdate": "2012-04-06",
 "file": "Free Samples.txt"
@@ -2284,6 +2610,7 @@
 {
 "season": 8,
 "ep": "18",
+"overall": "170",
 "title": "Home Sweet Rubble",
 "airdate": "2012-04-04",
 "file": "Home Sweet Rubble.txt"
@@ -2291,6 +2618,7 @@
 {
 "season": 8,
 "ep": "19",
+"overall": "171",
 "title": "Karen 2.0",
 "airdate": "2012-04-13",
 "file": "Karen 2.0.txt"
@@ -2298,6 +2626,7 @@
 {
 "season": 8,
 "ep": "19",
+"overall": "171",
 "title": "InSPONGEiac",
 "airdate": "2012-04-09",
 "file": "InSPONGEiac.txt"
@@ -2305,6 +2634,7 @@
 {
 "season": 8,
 "ep": "20",
+"overall": "172",
 "title": "Face Freeze!",
 "airdate": "2012-07-21",
 "file": "Face Freeze!.txt"
@@ -2312,6 +2642,7 @@
 {
 "season": 8,
 "ep": "20",
+"overall": "172",
 "title": "Glove World R.I.P.",
 "airdate": "2012-04-03",
 "file": "Glove World R.I.P..txt"
@@ -2319,6 +2650,7 @@
 {
 "season": 8,
 "ep": "21",
+"overall": "173",
 "title": "Squiditis",
 "airdate": "2012-04-11",
 "file": "Squiditis.txt"
@@ -2326,6 +2658,7 @@
 {
 "season": 8,
 "ep": "21",
+"overall": "173",
 "title": "Demolition Doofus",
 "airdate": "2012-07-21",
 "file": "Demolition Doofus.txt"
@@ -2333,6 +2666,7 @@
 {
 "season": 8,
 "ep": "22",
+"overall": "174",
 "title": "Treats!",
 "airdate": "2012-04-10",
 "file": "Treats!.txt"
@@ -2340,6 +2674,7 @@
 {
 "season": 8,
 "ep": "22",
+"overall": "174",
 "title": "For Here or to Go",
 "airdate": "2012-04-12",
 "file": "For Here or to Go.txt"
@@ -2347,6 +2682,7 @@
 {
 "season": 8,
 "ep": "23",
+"overall": "175",
 "title": "It's a SpongeBob Christmas!",
 "airdate": "2012-11-23",
 "file": "It's a SpongeBob Christmas!.txt"
@@ -2354,6 +2690,7 @@
 {
 "season": 8,
 "ep": "24",
+"overall": "176",
 "title": "Super Evil Aquatic Villain Team Up is Go!",
 "airdate": "2012-10-14",
 "file": "Super Evil Aquatic Villain Team Up is Go!.txt"
@@ -2361,6 +2698,7 @@
 {
 "season": 8,
 "ep": "24",
+"overall": "176",
 "title": "Chum Fricassee",
 "airdate": "2012-10-21",
 "file": "Chum Fricassee.txt"
@@ -2368,6 +2706,7 @@
 {
 "season": 8,
 "ep": "25",
+"overall": "177",
 "title": "The Good Krabby Name",
 "airdate": "2012-09-03",
 "file": "The Good Krabby Name.txt"
@@ -2375,6 +2714,7 @@
 {
 "season": 8,
 "ep": "25",
+"overall": "177",
 "title": "Move It or Lose It",
 "airdate": "2012-10-21",
 "file": "Move It or Lose It.txt"
@@ -2382,6 +2722,7 @@
 {
 "season": 8,
 "ep": "26",
+"overall": "178",
 "title": "Hello Bikini Bottom!",
 "airdate": "2012-10-08",
 "file": "Hello Bikini Bottom!.txt"
@@ -2389,6 +2730,7 @@
 {
 "season": 9,
 "ep": "1",
+"overall": "179",
 "title": "Extreme Spots",
 "airdate": "2012-07-21",
 "file": "Extreme Spots.txt"
@@ -2396,6 +2738,7 @@
 {
 "season": 9,
 "ep": "1",
+"overall": "179",
 "title": "Squirrel Record",
 "airdate": "2012-07-21",
 "file": "Squirrel Record.txt"
@@ -2403,6 +2746,7 @@
 {
 "season": 9,
 "ep": "2",
+"overall": "180",
 "title": "Patrick-Man!",
 "airdate": "2012-10-27",
 "file": "Patrick-Man!.txt"
@@ -2410,6 +2754,7 @@
 {
 "season": 9,
 "ep": "2",
+"overall": "180",
 "title": "Gary's New Toy",
 "airdate": "2012-10-14",
 "file": "Gary's New Toy.txt"
@@ -2417,6 +2762,7 @@
 {
 "season": 9,
 "ep": "3",
+"overall": "181",
 "title": "License to Milkshake",
 "airdate": "2012-09-07",
 "file": "License to Milkshake.txt"
@@ -2424,6 +2770,7 @@
 {
 "season": 9,
 "ep": "3",
+"overall": "181",
 "title": "Squid Baby",
 "airdate": "2012-09-03",
 "file": "Squid Baby.txt"
@@ -2431,6 +2778,7 @@
 {
 "season": 9,
 "ep": "4",
+"overall": "182",
 "title": "Little Yellow Book",
 "airdate": "2013-03-02",
 "file": "Little Yellow Book.txt"
@@ -2438,6 +2786,7 @@
 {
 "season": 9,
 "ep": "4",
+"overall": "182",
 "title": "Bumper to Bumper",
 "airdate": "2012-11-17",
 "file": "Bumper to Bumper.txt"
@@ -2445,6 +2794,7 @@
 {
 "season": 9,
 "ep": "5",
+"overall": "183",
 "title": "Eek, an Urchin!",
 "airdate": "2012-10-27",
 "file": "Eek, an Urchin!.txt"
@@ -2452,6 +2802,7 @@
 {
 "season": 9,
 "ep": "5",
+"overall": "183",
 "title": "Squid Defense",
 "airdate": "2013-01-01",
 "file": "Squid Defense.txt"
@@ -2459,6 +2810,7 @@
 {
 "season": 9,
 "ep": "6",
+"overall": "184",
 "title": "Jailbreak!",
 "airdate": "2013-03-16",
 "file": "Jailbreak!.txt"
@@ -2466,6 +2818,7 @@
 {
 "season": 9,
 "ep": "6",
+"overall": "184",
 "title": "Evil Spatula",
 "airdate": "2013-03-09",
 "file": "Evil Spatula.txt"
@@ -2473,6 +2826,7 @@
 {
 "season": 9,
 "ep": "7",
+"overall": "185",
 "title": "It Came from Goo Lagoon",
 "airdate": "2014-02-17",
 "file": "It Came from Goo Lagoon.txt"
@@ -2480,6 +2834,7 @@
 {
 "season": 9,
 "ep": "8",
+"overall": "186",
 "title": "Safe Deposit Krabs",
 "airdate": "2013-05-25",
 "file": "Safe Deposit Krabs.txt"
@@ -2487,6 +2842,7 @@
 {
 "season": 9,
 "ep": "8",
+"overall": "186",
 "title": "Plankton's Pet",
 "airdate": "2013-01-19",
 "file": "Plankton's Pet.txt"
@@ -2494,6 +2850,7 @@
 {
 "season": 9,
 "ep": "9",
+"overall": "187",
 "title": "Don't Look Now",
 "airdate": "2013-10-14",
 "file": "Don't Look Now.txt"
@@ -2501,6 +2858,7 @@
 {
 "season": 9,
 "ep": "9",
+"overall": "187",
 "title": "S\u00e9ance Shm\u00e9ance",
 "airdate": "2013-10-14",
 "file": "S\u00e9ance Shm\u00e9ance.txt"
@@ -2508,6 +2866,7 @@
 {
 "season": 9,
 "ep": "10",
+"overall": "188",
 "title": "Kenny the Cat",
 "airdate": "2014-03-29",
 "file": "Kenny the Cat.txt"
@@ -2515,6 +2874,7 @@
 {
 "season": 9,
 "ep": "10",
+"overall": "188",
 "title": "Yeti Krabs",
 "airdate": "2015-03-29",
 "file": "Yeti Krabs.txt"
@@ -2522,6 +2882,7 @@
 {
 "season": 9,
 "ep": "11",
+"overall": "189",
 "title": "SpongeBob, You're Fired",
 "airdate": "2013-11-11",
 "file": "SpongeBob You're Fired.txt"
@@ -2529,6 +2890,7 @@
 {
 "season": 9,
 "ep": "12",
+"overall": "190",
 "title": "Lost in Bikini Bottom",
 "airdate": "2015-07-16",
 "file": "Lost in Bikini Bottom.txt"
@@ -2536,6 +2898,7 @@
 {
 "season": 9,
 "ep": "12",
+"overall": "190",
 "title": "Tutor Sauce",
 "airdate": "2015-07-16",
 "file": "Tutor Sauce.txt"
@@ -2543,6 +2906,7 @@
 {
 "season": 9,
 "ep": "13",
+"overall": "191",
 "title": "Squid Plus One",
 "airdate": "2015-09-07",
 "file": "Squid Plus One.txt"
@@ -2550,6 +2914,7 @@
 {
 "season": 9,
 "ep": "13",
+"overall": "191",
 "title": "The Executive Treatment",
 "airdate": "2015-09-07",
 "file": "The Executive Treatment.txt"
@@ -2557,6 +2922,7 @@
 {
 "season": 9,
 "ep": "14",
+"overall": "192",
 "title": "Company Picnic",
 "airdate": "2015-09-25",
 "file": "Company Picnic.txt"
@@ -2564,6 +2930,7 @@
 {
 "season": 9,
 "ep": "14",
+"overall": "192",
 "title": "Pull Up a Barrel",
 "airdate": "2015-09-18",
 "file": "Pull Up a Barrel.txt"
@@ -2571,6 +2938,7 @@
 {
 "season": 9,
 "ep": "15",
+"overall": "193",
 "title": "Sanctuary!",
 "airdate": "2015-10-16",
 "file": "Sanctuary!.txt"
@@ -2578,6 +2946,7 @@
 {
 "season": 9,
 "ep": "15",
+"overall": "193",
 "title": "What's Eating Patrick?",
 "airdate": "2015-10-02",
 "file": "What's Eating Patrick?.txt"
@@ -2585,6 +2954,7 @@
 {
 "season": 9,
 "ep": "16",
+"overall": "194",
 "title": "Patrick! The Game",
 "airdate": "2015-11-11",
 "file": "Patrick! The Game.txt"
@@ -2592,6 +2962,7 @@
 {
 "season": 9,
 "ep": "16",
+"overall": "194",
 "title": "The Sewers of Bikini Bottom",
 "airdate": "2015-11-11",
 "file": "The Sewers of Bikini Bottom.txt"
@@ -2599,6 +2970,7 @@
 {
 "season": 9,
 "ep": "17",
+"overall": "195",
 "title": "SpongeBob LongPants",
 "airdate": "2016-02-15",
 "file": "SpongeBob LongPants.txt"
@@ -2606,6 +2978,7 @@
 {
 "season": 9,
 "ep": "17",
+"overall": "195",
 "title": "Larry's Gym",
 "airdate": "2016-02-15",
 "file": "Larry's Gym.txt"
@@ -2613,6 +2986,7 @@
 {
 "season": 9,
 "ep": "18",
+"overall": "196",
 "title": "The Fish Bowl",
 "airdate": "2016-05-02",
 "file": "The Fish Bowl.txt"
@@ -2620,6 +2994,7 @@
 {
 "season": 9,
 "ep": "18",
+"overall": "196",
 "title": "Married to Money",
 "airdate": "2016-05-03",
 "file": "Married to Money.txt"
@@ -2627,6 +3002,7 @@
 {
 "season": 9,
 "ep": "19",
+"overall": "197",
 "title": "Mall Girl Pearl",
 "airdate": "2016-03-12",
 "file": "Mall Girl Pearl.txt"
@@ -2634,6 +3010,7 @@
 {
 "season": 9,
 "ep": "19",
+"overall": "197",
 "title": "Two Thumbs Down",
 "airdate": "2016-03-12",
 "file": "Two Thumbs Down.txt"
@@ -2641,6 +3018,7 @@
 {
 "season": 9,
 "ep": "20",
+"overall": "198",
 "title": "Sharks vs. Pods",
 "airdate": "2016-05-04",
 "file": "Sharks vs. Pods.txt"
@@ -2648,6 +3026,7 @@
 {
 "season": 9,
 "ep": "20",
+"overall": "198",
 "title": "CopyBob DittoPants",
 "airdate": "2016-05-05",
 "file": "CopyBob DittoPants.txt"
@@ -2655,6 +3034,7 @@
 {
 "season": 9,
 "ep": "21",
+"overall": "199",
 "title": "Sold!",
 "airdate": "2016-05-06",
 "file": "Sold!.txt"
@@ -2662,6 +3042,7 @@
 {
 "season": 9,
 "ep": "21",
+"overall": "199",
 "title": "Lame and Fortune",
 "airdate": "2016-07-11",
 "file": "Lame and Fortune.txt"
@@ -2669,6 +3050,7 @@
 {
 "season": 9,
 "ep": "22",
+"overall": "200",
 "title": "Goodbye, Krabby Patty?",
 "airdate": "2017-02-20",
 "file": "Goodbye, Krabby Patty?.txt"
@@ -2676,6 +3058,7 @@
 {
 "season": 9,
 "ep": "23",
+"overall": "201",
 "title": "Sandy's Nutmare",
 "airdate": "2016-07-12",
 "file": "Sandy's Nutmare.txt"
@@ -2683,6 +3066,7 @@
 {
 "season": 9,
 "ep": "23",
+"overall": "201",
 "title": "Bulletin Board",
 "airdate": "2016-10-01",
 "file": "Bulletin Board.txt"
@@ -2690,6 +3074,7 @@
 {
 "season": 9,
 "ep": "24",
+"overall": "202",
 "title": "Food Con Castaways",
 "airdate": "2016-07-13",
 "file": "Food Con Castaways.txt"
@@ -2697,6 +3082,7 @@
 {
 "season": 9,
 "ep": "24",
+"overall": "202",
 "title": "Snail Mail",
 "airdate": "2016-10-22",
 "file": "Snail Mail.txt"
@@ -2704,6 +3090,7 @@
 {
 "season": 9,
 "ep": "25",
+"overall": "203",
 "title": "Pineapple Invasion",
 "airdate": "2016-07-14",
 "file": "Pineapple Invasion.txt"
@@ -2711,6 +3098,7 @@
 {
 "season": 9,
 "ep": "25",
+"overall": "203",
 "title": "Salsa Imbecilicus",
 "airdate": "2016-07-15",
 "file": "Salsa Imbecilicus.txt"
@@ -2718,6 +3106,7 @@
 {
 "season": 9,
 "ep": "26",
+"overall": "204",
 "title": "Mutiny on the Krusty",
 "airdate": "2016-10-08",
 "file": "Mutiny on the Krusty.txt"
@@ -2725,6 +3114,7 @@
 {
 "season": 9,
 "ep": "26",
+"overall": "204",
 "title": "The Whole Tooth",
 "airdate": "2016-12-03",
 "file": "The Whole Tooth.txt"
@@ -2732,6 +3122,7 @@
 {
 "season": 10,
 "ep": "1",
+"overall": "205",
 "title": "Whirly Brains",
 "airdate": "2016-10-15",
 "file": "Whirly Brains.txt"
@@ -2739,6 +3130,7 @@
 {
 "season": 10,
 "ep": "1",
+"overall": "205",
 "title": "Mermaid Pants",
 "airdate": "2016-10-29",
 "file": "Mermaid Pants.txt"
@@ -2746,6 +3138,7 @@
 {
 "season": 10,
 "ep": "2",
+"overall": "206",
 "title": "Unreal Estate",
 "airdate": "2017-06-03",
 "file": "Unreal Estate.txt"
@@ -2753,6 +3146,7 @@
 {
 "season": 10,
 "ep": "2",
+"overall": "206",
 "title": "Code Yellow",
 "airdate": "2017-06-03",
 "file": "Code Yellow.txt"
@@ -2760,6 +3154,7 @@
 {
 "season": 10,
 "ep": "3",
+"overall": "207",
 "title": "Mimic Madness",
 "airdate": "2017-02-25",
 "file": "Mimic Madness.txt"
@@ -2767,6 +3162,7 @@
 {
 "season": 10,
 "ep": "3",
+"overall": "207",
 "title": "House Worming",
 "airdate": "2017-02-25",
 "file": "House Worming.txt"
@@ -2774,6 +3170,7 @@
 {
 "season": 10,
 "ep": "4",
+"overall": "208",
 "title": "Snooze You Lose",
 "airdate": "2017-03-04",
 "file": "Snooze You Lose.txt"
@@ -2781,6 +3178,7 @@
 {
 "season": 10,
 "ep": "4",
+"overall": "208",
 "title": "Krusty Katering",
 "airdate": "2017-03-04",
 "file": "Krusty Katering.txt"
@@ -2788,6 +3186,7 @@
 {
 "season": 10,
 "ep": "5",
+"overall": "209",
 "title": "SpongeBob's Place",
 "airdate": "2017-03-11",
 "file": "SpongeBob's Place.txt"
@@ -2795,6 +3194,7 @@
 {
 "season": 10,
 "ep": "5",
+"overall": "209",
 "title": "Plankton Gets the Boot",
 "airdate": "2017-03-11",
 "file": "Plankton Gets the Boot.txt"
@@ -2802,6 +3202,7 @@
 {
 "season": 10,
 "ep": "6",
+"overall": "210",
 "title": "Life Insurance",
 "airdate": "2017-03-18",
 "file": "Life Insurance.txt"
@@ -2809,6 +3210,7 @@
 {
 "season": 10,
 "ep": "6",
+"overall": "210",
 "title": "Burst Your Bubble",
 "airdate": "2017-03-18",
 "file": "Burst Your Bubble.txt"
@@ -2816,6 +3218,7 @@
 {
 "season": 10,
 "ep": "7",
+"overall": "211",
 "title": "Plankton Retires",
 "airdate": "2017-03-25",
 "file": "Plankton Retires.txt"
@@ -2823,6 +3226,7 @@
 {
 "season": 10,
 "ep": "7",
+"overall": "211",
 "title": "Trident Trouble",
 "airdate": "2017-03-25",
 "file": "Trident Trouble.txt"
@@ -2830,6 +3234,7 @@
 {
 "season": 10,
 "ep": "8",
+"overall": "212",
 "title": "The Incredible Shrinking Sponge",
 "airdate": "2017-12-02",
 "file": "The Incredible Shrinking Sponge.txt"
@@ -2837,6 +3242,7 @@
 {
 "season": 10,
 "ep": "8",
+"overall": "212",
 "title": "Sportz?",
 "airdate": "2017-07-16",
 "file": "Sportz?.txt"
@@ -2844,6 +3250,7 @@
 {
 "season": 10,
 "ep": "9",
+"overall": "213",
 "title": "The Getaway",
 "airdate": "2017-06-10",
 "file": "The Getaway.txt"
@@ -2851,6 +3258,7 @@
 {
 "season": 10,
 "ep": "9",
+"overall": "213",
 "title": "Lost and Found",
 "airdate": "2017-06-10",
 "file": "Lost and Found.txt"
@@ -2858,6 +3266,7 @@
 {
 "season": 10,
 "ep": "10",
+"overall": "214",
 "title": "Patrick's Coupon",
 "airdate": "2017-06-17",
 "file": "Patrick's Coupon.txt"
@@ -2865,6 +3274,7 @@
 {
 "season": 10,
 "ep": "10",
+"overall": "214",
 "title": "Out of the Picture",
 "airdate": "2017-06-17",
 "file": "Out of the Picture.txt"
@@ -2872,6 +3282,7 @@
 {
 "season": 10,
 "ep": "11",
+"overall": "215",
 "title": "Feral Friends",
 "airdate": "2017-10-07",
 "file": "Feral Friends.txt"
@@ -2879,6 +3290,7 @@
 {
 "season": 10,
 "ep": "11",
+"overall": "215",
 "title": "Don't Wake Patrick",
 "airdate": "2017-10-07",
 "file": "Don't Wake Patrick.txt"
@@ -2886,6 +3298,7 @@
 {
 "season": 11,
 "ep": "1",
+"overall": "216",
 "title": "Cave Dwelling Sponge",
 "airdate": "2017-09-23",
 "file": "Cave Dwelling Sponge.txt"
@@ -2893,6 +3306,7 @@
 {
 "season": 11,
 "ep": "1",
+"overall": "216",
 "title": "The Clam Whisperer",
 "airdate": "2017-09-23",
 "file": "The Clam Whisperer.txt"
@@ -2900,6 +3314,7 @@
 {
 "season": 11,
 "ep": "2",
+"overall": "217",
 "title": "Spot Returns",
 "airdate": "2017-06-24",
 "file": "Spot Returns.txt"
@@ -2907,6 +3322,7 @@
 {
 "season": 11,
 "ep": "2",
+"overall": "217",
 "title": "The Check-Up",
 "airdate": "2017-06-24",
 "file": "The Check-Up.txt"
@@ -2914,6 +3330,7 @@
 {
 "season": 11,
 "ep": "3",
+"overall": "218",
 "title": "Spin the Bottle",
 "airdate": "2017-07-16",
 "file": "Spin the Bottle.txt"
@@ -2921,6 +3338,7 @@
 {
 "season": 11,
 "ep": "3",
+"overall": "218",
 "title": "There's a Sponge in My Soup",
 "airdate": "2017-11-07",
 "file": "There's a Sponge in My Soup.txt"
@@ -2928,6 +3346,7 @@
 {
 "season": 11,
 "ep": "4",
+"overall": "219",
 "title": "Man Ray Returns",
 "airdate": "2017-09-30",
 "file": "Man Ray Returns.txt"
@@ -2935,6 +3354,7 @@
 {
 "season": 11,
 "ep": "4",
+"overall": "219",
 "title": "Larry the Floor Manager",
 "airdate": "2017-09-30",
 "file": "Larry the Floor Manager.txt"
@@ -2942,6 +3362,7 @@
 {
 "season": 11,
 "ep": "5",
+"overall": "220",
 "title": "The Legend of Boo-Kini Bottom",
 "airdate": "2017-10-13",
 "file": "The Legend of Boo-Kini Bottom.txt"
@@ -2949,6 +3370,7 @@
 {
 "season": 11,
 "ep": "6",
+"overall": "221",
 "title": "No Pictures Please",
 "airdate": "2017-11-06",
 "file": "No Pictures Please.txt"
@@ -2956,6 +3378,7 @@
 {
 "season": 11,
 "ep": "6",
+"overall": "221",
 "title": "Stuck on the Roof",
 "airdate": "2017-11-06",
 "file": "Stuck on the Roof.txt"
@@ -2963,6 +3386,7 @@
 {
 "season": 11,
 "ep": "7",
+"overall": "222",
 "title": "Krabby Patty Creature Feature",
 "airdate": "2017-10-21",
 "file": "Krabby Patty Creature Feature.txt"
@@ -2970,6 +3394,7 @@
 {
 "season": 11,
 "ep": "7",
+"overall": "222",
 "title": "Teacher's Pests",
 "airdate": "2017-10-21",
 "file": "Teacher's Pests.txt"
@@ -2977,6 +3402,7 @@
 {
 "season": 11,
 "ep": "8",
+"overall": "223",
 "title": "Sanitation Insanity",
 "airdate": "2018-05-07",
 "file": "Sanitation Insanity.txt"
@@ -2984,6 +3410,7 @@
 {
 "season": 11,
 "ep": "8",
+"overall": "223",
 "title": "Bunny Hunt",
 "airdate": "2018-03-30",
 "file": "Bunny Hunt.txt"
@@ -2991,6 +3418,7 @@
 {
 "season": 11,
 "ep": "9",
+"overall": "224",
 "title": "Squid Noir",
 "airdate": "2017-11-10",
 "file": "Squid Noir.txt"
@@ -2998,6 +3426,7 @@
 {
 "season": 11,
 "ep": "9",
+"overall": "224",
 "title": "Scavenger Pants",
 "airdate": "2017-11-09",
 "file": "Scavenger Pants.txt"
@@ -3005,6 +3434,7 @@
 {
 "season": 11,
 "ep": "10",
+"overall": "225",
 "title": "Cuddle E. Hugs",
 "airdate": "2017-11-08",
 "file": "Cuddle E. Hugs.txt"
@@ -3012,6 +3442,7 @@
 {
 "season": 11,
 "ep": "10",
+"overall": "225",
 "title": "Pat the Horse",
 "airdate": "2017-12-02",
 "file": "Pat the Horse.txt"
@@ -3019,6 +3450,7 @@
 {
 "season": 11,
 "ep": "11",
+"overall": "226",
 "title": "Chatterbox Gary",
 "airdate": "2018-02-12",
 "file": "Chatterbox Gary.txt"
@@ -3026,6 +3458,7 @@
 {
 "season": 11,
 "ep": "11",
+"overall": "226",
 "title": "Don't Feed the Clowns",
 "airdate": "2018-02-12",
 "file": "Don't Feed the Clowns.txt"
@@ -3033,6 +3466,7 @@
 {
 "season": 11,
 "ep": "12",
+"overall": "227",
 "title": "Drive Happy",
 "airdate": "2018-02-13",
 "file": "Drive Happy.txt"
@@ -3040,6 +3474,7 @@
 {
 "season": 11,
 "ep": "12",
+"overall": "227",
 "title": "Old Man Patrick",
 "airdate": "2018-02-14",
 "file": "Old Man Patrick.txt"
@@ -3047,6 +3482,7 @@
 {
 "season": 11,
 "ep": "13",
+"overall": "228",
 "title": "Fun-Sized Friends",
 "airdate": "2018-02-15",
 "file": "Fun-Sized Friends.txt"
@@ -3054,6 +3490,7 @@
 {
 "season": 11,
 "ep": "13",
+"overall": "228",
 "title": "Grandmum's the Word",
 "airdate": "2018-02-16",
 "file": "Grandmum's the Word.txt"
@@ -3061,6 +3498,7 @@
 {
 "season": 11,
 "ep": "14",
+"overall": "229",
 "title": "Doodle Dimension",
 "airdate": "2018-03-09",
 "file": "Doodle Dimension.txt"
@@ -3068,6 +3506,7 @@
 {
 "season": 11,
 "ep": "14",
+"overall": "229",
 "title": "Moving Bubble Bass",
 "airdate": "2018-03-16",
 "file": "Moving Bubble Bass.txt"
@@ -3075,6 +3514,7 @@
 {
 "season": 11,
 "ep": "15",
+"overall": "230",
 "title": "High Sea Diving",
 "airdate": "2018-04-06",
 "file": "High Sea Diving.txt"
@@ -3082,6 +3522,7 @@
 {
 "season": 11,
 "ep": "15",
+"overall": "230",
 "title": "Bottle Burglars",
 "airdate": "2018-04-13",
 "file": "Bottle Burglars.txt"
@@ -3089,6 +3530,7 @@
 {
 "season": 11,
 "ep": "16",
+"overall": "231",
 "title": "My Leg!",
 "airdate": "2018-05-08",
 "file": "My Leg!.txt"
@@ -3096,6 +3538,7 @@
 {
 "season": 11,
 "ep": "16",
+"overall": "231",
 "title": "Ink Lemonade",
 "airdate": "2018-05-09",
 "file": "Ink Lemonade.txt"
@@ -3103,6 +3546,7 @@
 {
 "season": 11,
 "ep": "17",
+"overall": "232",
 "title": "Mustard O' Mine",
 "airdate": "2018-05-10",
 "file": "Mustard O' Mine.txt"
@@ -3110,6 +3554,7 @@
 {
 "season": 11,
 "ep": "17",
+"overall": "232",
 "title": "Shopping List",
 "airdate": "2018-09-24",
 "file": "Shopping List.txt"
@@ -3117,6 +3562,7 @@
 {
 "season": 11,
 "ep": "18",
+"overall": "233",
 "title": "Whale Watching",
 "airdate": "2018-08-06",
 "file": "Whale Watching.txt"
@@ -3124,6 +3570,7 @@
 {
 "season": 11,
 "ep": "18",
+"overall": "233",
 "title": "Krusty Kleaners",
 "airdate": "2018-08-07",
 "file": "Krusty Kleaners.txt"
@@ -3131,6 +3578,7 @@
 {
 "season": 11,
 "ep": "19",
+"overall": "234",
 "title": "Patnocchio",
 "airdate": "2018-08-08",
 "file": "Patnocchio.txt"
@@ -3138,6 +3586,7 @@
 {
 "season": 11,
 "ep": "19",
+"overall": "234",
 "title": "ChefBob",
 "airdate": "2018-08-09",
 "file": "ChefBob.txt"
@@ -3145,6 +3594,7 @@
 {
 "season": 11,
 "ep": "20",
+"overall": "235",
 "title": "Plankton Paranoia",
 "airdate": "2018-09-26",
 "file": "Plankton Paranoia.txt"
@@ -3152,6 +3602,7 @@
 {
 "season": 11,
 "ep": "20",
+"overall": "235",
 "title": "Library Cards",
 "airdate": "2018-09-25",
 "file": "Library Cards.txt"
@@ -3159,6 +3610,7 @@
 {
 "season": 11,
 "ep": "21",
+"overall": "236",
 "title": "Call the Cops",
 "airdate": "2018-09-27",
 "file": "Call the Cops.txt"
@@ -3166,6 +3618,7 @@
 {
 "season": 11,
 "ep": "21",
+"overall": "236",
 "title": "Surf N' Turf",
 "airdate": "2018-11-11",
 "file": "Surf N' Turf.txt"
@@ -3173,6 +3626,7 @@
 {
 "season": 11,
 "ep": "22",
+"overall": "237",
 "title": "Goons on the Moon",
 "airdate": "2018-11-25",
 "file": "Goons on the Moon.txt"
@@ -3180,6 +3634,7 @@
 {
 "season": 11,
 "ep": "23",
+"overall": "238",
 "title": "Appointment TV",
 "airdate": "2018-10-28",
 "file": "Appointment TV.txt"
@@ -3187,6 +3642,7 @@
 {
 "season": 11,
 "ep": "23",
+"overall": "238",
 "title": "Karen's Virus",
 "airdate": "2018-11-04",
 "file": "Karen's Virus.txt"
@@ -3194,6 +3650,7 @@
 {
 "season": 11,
 "ep": "24",
+"overall": "239",
 "title": "The Grill is Gone",
 "airdate": "2018-10-21",
 "file": "The Grill is Gone.txt"
@@ -3201,6 +3658,7 @@
 {
 "season": 11,
 "ep": "24",
+"overall": "239",
 "title": "The Night Patty",
 "airdate": "2018-10-21",
 "file": "The Night Patty.txt"
@@ -3208,6 +3666,7 @@
 {
 "season": 11,
 "ep": "25",
+"overall": "240",
 "title": "Bubbletown",
 "airdate": "2018-10-28",
 "file": "Bubbletown.txt"
@@ -3215,6 +3674,7 @@
 {
 "season": 11,
 "ep": "25",
+"overall": "240",
 "title": "Girls' Night Out",
 "airdate": "2018-11-04",
 "file": "Girls' Night Out.txt"
@@ -3222,6 +3682,7 @@
 {
 "season": 11,
 "ep": "26",
+"overall": "241",
 "title": "Squirrel Jelly",
 "airdate": "2018-11-18",
 "file": "Squirrel Jelly.txt"
@@ -3229,6 +3690,7 @@
 {
 "season": 11,
 "ep": "26",
+"overall": "241",
 "title": "The String",
 "airdate": "2018-11-18",
 "file": "The String.txt"
@@ -3236,6 +3698,7 @@
 {
 "season": 12,
 "ep": "1",
+"overall": "242",
 "title": "FarmerBob",
 "airdate": "2018-11-11",
 "file": "FarmerBob.txt"
@@ -3243,6 +3706,7 @@
 {
 "season": 12,
 "ep": "1",
+"overall": "242",
 "title": "Gary & Spot",
 "airdate": "2019-07-27",
 "file": "Gary & Spot.txt"
@@ -3250,6 +3714,7 @@
 {
 "season": 12,
 "ep": "2",
+"overall": "243",
 "title": "The Nitwitting",
 "airdate": "2019-01-13",
 "file": "The Nitwitting.txt"
@@ -3257,6 +3722,7 @@
 {
 "season": 12,
 "ep": "2",
+"overall": "243",
 "title": "The Ballad of Filthy Muck",
 "airdate": "2019-01-20",
 "file": "The Ballad of Filthy Muck.txt"
@@ -3264,6 +3730,7 @@
 {
 "season": 12,
 "ep": "3",
+"overall": "244",
 "title": "The Krusty Slammer",
 "airdate": "2019-01-27",
 "file": "The Krusty Slammer.txt"
@@ -3271,6 +3738,7 @@
 {
 "season": 12,
 "ep": "3",
+"overall": "244",
 "title": "Pineapple RV",
 "airdate": "2020-07-17",
 "file": "Pineapple RV.txt"
@@ -3278,6 +3746,7 @@
 {
 "season": 12,
 "ep": "4",
+"overall": "245",
 "title": "Gary's Got Legs",
 "airdate": "2019-07-27",
 "file": "Gary's Got Legs.txt"
@@ -3285,6 +3754,7 @@
 {
 "season": 12,
 "ep": "4",
+"overall": "245",
 "title": "King Plankton",
 "airdate": "2019-06-22",
 "file": "King Plankton.txt"
@@ -3292,6 +3762,7 @@
 {
 "season": 12,
 "ep": "5",
+"overall": "246",
 "title": "Plankton's Old Chum",
 "airdate": "2019-11-30",
 "file": "Plankton's Old Chum.txt"
@@ -3299,6 +3770,7 @@
 {
 "season": 12,
 "ep": "5",
+"overall": "246",
 "title": "Stormy Weather",
 "airdate": "2019-06-22",
 "file": "Stormy Weather.txt"
@@ -3306,6 +3778,7 @@
 {
 "season": 12,
 "ep": "6",
+"overall": "247",
 "title": "Swamp Mates",
 "airdate": "2020-04-11",
 "file": "Swamp Mates.txt"
@@ -3313,6 +3786,7 @@
 {
 "season": 12,
 "ep": "6",
+"overall": "247",
 "title": "One Trick Sponge",
 "airdate": "2020-04-11",
 "file": "One Trick Sponge.txt"
@@ -3320,6 +3794,7 @@
 {
 "season": 12,
 "ep": "7",
+"overall": "248",
 "title": "The Krusty Bucket",
 "airdate": "2019-08-10",
 "file": "The Krusty Bucket.txt"
@@ -3327,6 +3802,7 @@
 {
 "season": 12,
 "ep": "7",
+"overall": "248",
 "title": "Squid's on a Bus",
 "airdate": "2019-09-28",
 "file": "Squid's on a Bus.txt"
@@ -3334,6 +3810,7 @@
 {
 "season": 12,
 "ep": "8",
+"overall": "249",
 "title": "Sandy's Nutty Nieces",
 "airdate": "2019-06-29",
 "file": "Sandy's Nutty Nieces.txt"
@@ -3341,6 +3818,7 @@
 {
 "season": 12,
 "ep": "8",
+"overall": "249",
 "title": "Insecurity Guards",
 "airdate": "2019-06-29",
 "file": "Insecurity Guards.txt"
@@ -3348,6 +3826,7 @@
 {
 "season": 12,
 "ep": "9",
+"overall": "250",
 "title": "Broken Alarm",
 "airdate": "2019-07-06",
 "file": "Broken Alarm.txt"
@@ -3355,6 +3834,7 @@
 {
 "season": 12,
 "ep": "9",
+"overall": "250",
 "title": "Karen's Baby",
 "airdate": "2019-08-10",
 "file": "Karen's Baby.txt"
@@ -3362,6 +3842,7 @@
 {
 "season": 12,
 "ep": "10",
+"overall": "251",
 "title": "Shell Games",
 "airdate": "2020-03-07",
 "file": "Shell Games.txt"
@@ -3369,6 +3850,7 @@
 {
 "season": 12,
 "ep": "10",
+"overall": "251",
 "title": "Senior Discount",
 "airdate": "2019-07-06",
 "file": "Senior Discount.txt"
@@ -3376,6 +3858,7 @@
 {
 "season": 12,
 "ep": "11",
+"overall": "252",
 "title": "Mind the Gap",
 "airdate": "2019-09-14",
 "file": "Mind the Gap.txt"
@@ -3383,6 +3866,7 @@
 {
 "season": 12,
 "ep": "11",
+"overall": "252",
 "title": "Dirty Bubble Returns",
 "airdate": "2019-11-23",
 "file": "Dirty Bubble Returns.txt"
@@ -3390,6 +3874,7 @@
 {
 "season": 12,
 "ep": "12",
+"overall": "253",
 "title": "Jolly Lodgers",
 "airdate": "2020-03-07",
 "file": "Jolly Lodgers.txt"
@@ -3397,6 +3882,7 @@
 {
 "season": 12,
 "ep": "12",
+"overall": "253",
 "title": "Biddy Sitting",
 "airdate": "2020-02-08",
 "file": "Biddy Sitting.txt"
@@ -3404,6 +3890,7 @@
 {
 "season": 12,
 "ep": null,
+"overall": null,
 "title": "SpongeBob's Big Birthday Blowout",
 "airdate": "2019-07-12",
 "file": "SpongeBob's Big Birthday Blowout.txt"
@@ -3411,6 +3898,7 @@
 {
 "season": 12,
 "ep": "15",
+"overall": "256",
 "title": "SpongeBob in RandomLand",
 "airdate": "2019-09-21",
 "file": "SpongeBob in RandomLand.txt"
@@ -3418,6 +3906,7 @@
 {
 "season": 12,
 "ep": "15",
+"overall": "256",
 "title": "SpongeBob's Bad Habit",
 "airdate": "2019-09-21",
 "file": "SpongeBob's Bad Habit.txt"
@@ -3425,6 +3914,7 @@
 {
 "season": 12,
 "ep": "16",
+"overall": "257",
 "title": "Handemonium",
 "airdate": "2019-11-23",
 "file": "Handemonium.txt"
@@ -3432,6 +3922,7 @@
 {
 "season": 12,
 "ep": "16",
+"overall": "257",
 "title": "Breakin'",
 "airdate": "2019-09-14",
 "file": "Breakin'.txt"
@@ -3439,6 +3930,7 @@
 {
 "season": 12,
 "ep": "17",
+"overall": "258",
 "title": "Boss for a Day",
 "airdate": "2020-07-17",
 "file": "Boss for a Day.txt"
@@ -3446,6 +3938,7 @@
 {
 "season": 12,
 "ep": "17",
+"overall": "258",
 "title": "The Goofy Newbie",
 "airdate": "2019-09-28",
 "file": "The Goofy Newbie.txt"
@@ -3453,6 +3946,7 @@
 {
 "season": 12,
 "ep": "18",
+"overall": "259",
 "title": "The Ghost of Plankton",
 "airdate": "2019-10-12",
 "file": "The Ghost of Plankton.txt"
@@ -3460,6 +3954,7 @@
 {
 "season": 12,
 "ep": "18",
+"overall": "259",
 "title": "My Two Krabses",
 "airdate": "2021-01-18",
 "file": "My Two Krabses.txt"
@@ -3467,6 +3962,7 @@
 {
 "season": 12,
 "ep": "19",
+"overall": "260",
 "title": "Knock Knock, Who's There?",
 "airdate": "2021-04-23",
 "file": "Knock Knock, Who's There?.txt"
@@ -3474,6 +3970,7 @@
 {
 "season": 12,
 "ep": "19",
+"overall": "260",
 "title": "Pat Hearts Squid",
 "airdate": "2021-07-09",
 "file": "Pat Hearts Squid.txt"
@@ -3481,6 +3978,7 @@
 {
 "season": 12,
 "ep": "20",
+"overall": "261",
 "title": "Lighthouse Louie",
 "airdate": "2021-01-18",
 "file": "Lighthouse Louie.txt"
@@ -3488,6 +3986,7 @@
 {
 "season": 12,
 "ep": "20",
+"overall": "261",
 "title": "Hiccup Plague",
 "airdate": "2022-04-22",
 "file": "Hiccup Plague.txt"
@@ -3495,6 +3994,7 @@
 {
 "season": 12,
 "ep": "21",
+"overall": "262",
 "title": "A Cabin in the Kelp",
 "airdate": "2019-10-12",
 "file": "A Cabin in the Kelp.txt"
@@ -3502,6 +4002,7 @@
 {
 "season": 12,
 "ep": "21",
+"overall": "262",
 "title": "The Hankering",
 "airdate": "2019-11-30",
 "file": "The Hankering.txt"
@@ -3509,6 +4010,7 @@
 {
 "season": 12,
 "ep": "22",
+"overall": "263",
 "title": "Who R Zoo?",
 "airdate": "2020-02-08",
 "file": "Who R Zoo?.txt"
@@ -3516,6 +4018,7 @@
 {
 "season": 12,
 "ep": "22",
+"overall": "263",
 "title": "Kwarantined Krab",
 "airdate": "2022-04-29",
 "file": "Kwarantined Krab.txt"
@@ -3523,6 +4026,7 @@
 {
 "season": 12,
 "ep": "23",
+"overall": "264",
 "title": "Plankton's Intern",
 "airdate": "2021-04-30",
 "file": "Plankton's Intern.txt"
@@ -3530,6 +4034,7 @@
 {
 "season": 12,
 "ep": "23",
+"overall": "264",
 "title": "Patrick's Tantrum",
 "airdate": "2022-02-25",
 "file": "Patrick's Tantrum.txt"
@@ -3537,6 +4042,7 @@
 {
 "season": 12,
 "ep": "24",
+"overall": "265",
 "title": "Bubble Bass's Tab",
 "airdate": "2021-04-09",
 "file": "Bubble Bass's Tab.txt"
@@ -3544,6 +4050,7 @@
 {
 "season": 12,
 "ep": "24",
+"overall": "265",
 "title": "Kooky Cooks",
 "airdate": "2021-04-09",
 "file": "Kooky Cooks.txt"
@@ -3551,6 +4058,7 @@
 {
 "season": 12,
 "ep": "25",
+"overall": "266",
 "title": "Escape from Beneath Glove World",
 "airdate": "2020-01-18",
 "file": "Escape from Beneath Glove World.txt"
@@ -3558,6 +4066,7 @@
 {
 "season": 12,
 "ep": "26",
+"overall": "267",
 "title": "Krusty Koncessionaires",
 "airdate": "2020-11-07",
 "file": "Krusty Koncessionaires.txt"
@@ -3565,6 +4074,7 @@
 {
 "season": 12,
 "ep": "26",
+"overall": "267",
 "title": "Dream Hoppers",
 "airdate": "2020-11-07",
 "file": "Dream Hoppers.txt"
@@ -3572,6 +4082,7 @@
 {
 "season": 12,
 "ep": null,
+"overall": null,
 "title": "Patchy's Playlist",
 "airdate": "2019-11-30",
 "file": "Patchy's Playlist.txt"
@@ -3579,6 +4090,7 @@
 {
 "season": 12,
 "ep": null,
+"overall": null,
 "title": "SpongeBob's Spookiest Scenes Countdown Special",
 "airdate": "2020-10-02",
 "file": "SpongeBob's Spookiest Scenes Countdown Special.txt"
@@ -3586,6 +4098,7 @@
 {
 "season": 13,
 "ep": "1",
+"overall": "268",
 "title": "A Place for Pets",
 "airdate": "2020-10-22",
 "file": "A Place for Pets.txt"
@@ -3593,6 +4106,7 @@
 {
 "season": 13,
 "ep": "1",
+"overall": "268",
 "title": "Lockdown for Love",
 "airdate": "2020-10-22",
 "file": "Lockdown for Love.txt"
@@ -3600,6 +4114,7 @@
 {
 "season": 13,
 "ep": "2",
+"overall": "269",
 "title": "Under the Small Top",
 "airdate": "2021-04-16",
 "file": "Under the Small Top.txt"
@@ -3607,6 +4122,7 @@
 {
 "season": 13,
 "ep": "2",
+"overall": "269",
 "title": "Squidward's Sick Daze",
 "airdate": "2021-04-16",
 "file": "Squidward's Sick Daze.txt"
@@ -3614,6 +4130,7 @@
 {
 "season": 13,
 "ep": "3",
+"overall": "270",
 "title": "Goofy Scoopers",
 "airdate": "2022-02-25",
 "file": "Goofy Scoopers.txt"
@@ -3621,6 +4138,7 @@
 {
 "season": 13,
 "ep": "3",
+"overall": "270",
 "title": "Pat the Dog",
 "airdate": "2021-07-09",
 "file": "Pat the Dog.txt"
@@ -3628,6 +4146,7 @@
 {
 "season": 13,
 "ep": "4",
+"overall": "271",
 "title": "Something Narwhal This Way Comes",
 "airdate": "2021-11-19",
 "file": "Something Narwhal This Way Comes.txt"
@@ -3635,6 +4154,7 @@
 {
 "season": 13,
 "ep": "4",
+"overall": "271",
 "title": "C.H.U.M.S",
 "airdate": "2021-11-19",
 "file": "C.H.U.M.S.txt"
@@ -3642,6 +4162,7 @@
 {
 "season": 13,
 "ep": "5",
+"overall": "272",
 "title": "SpongeBob's Road to Christmas",
 "airdate": "2021-12-10",
 "file": "SpongeBob's Road to Christmas.txt"
@@ -3649,6 +4170,7 @@
 {
 "season": 13,
 "ep": "6",
+"overall": "273",
 "title": "Potato Puff",
 "airdate": "2022-04-22",
 "file": "Potato Puff.txt"
@@ -3656,6 +4178,7 @@
 {
 "season": 13,
 "ep": "6",
+"overall": "273",
 "title": "There Will Be Grease",
 "airdate": "2022-04-29",
 "file": "There Will Be Grease.txt"
@@ -3663,6 +4186,7 @@
 {
 "season": 13,
 "ep": "7",
+"overall": "274",
 "title": "The Big Bad Bubble Bass",
 "airdate": "2022-05-06",
 "file": "The Big Bad Bubble Bass.txt"
@@ -3670,6 +4194,7 @@
 {
 "season": 13,
 "ep": "7",
+"overall": "274",
 "title": "Sea-Man Sponge Haters Club",
 "airdate": "2022-05-06",
 "file": "Sea-Man Sponge Haters Club.txt"
@@ -3677,6 +4202,7 @@
 {
 "season": 13,
 "ep": "8",
+"overall": "275",
 "title": "Food PBFFT! Truck",
 "airdate": "2022-05-13",
 "file": "Food PBFFT! Truck.txt"
@@ -3684,6 +4210,7 @@
 {
 "season": 13,
 "ep": "8",
+"overall": "275",
 "title": "Upturn Girls",
 "airdate": "2022-05-13",
 "file": "Upturn Girls.txt"
@@ -3691,6 +4218,7 @@
 {
 "season": 13,
 "ep": "9",
+"overall": "276",
 "title": "Say Awww!",
 "airdate": "2022-05-20",
 "file": "Say Awww!.txt"
@@ -3698,6 +4226,7 @@
 {
 "season": 13,
 "ep": "9",
+"overall": "276",
 "title": "Patrick the Mailman",
 "airdate": "2022-05-20",
 "file": "Patrick the Mailman.txt"
@@ -3705,6 +4234,7 @@
 {
 "season": 13,
 "ep": "10",
+"overall": "277",
 "title": "Captain Pipsqueak",
 "airdate": "2022-07-22",
 "file": "Captain Pipsqueak.txt"
@@ -3712,6 +4242,7 @@
 {
 "season": 13,
 "ep": "10",
+"overall": "277",
 "title": "Plane to Sea",
 "airdate": "2022-07-22",
 "file": "Plane to Sea.txt"
@@ -3719,6 +4250,7 @@
 {
 "season": 13,
 "ep": "11",
+"overall": "278",
 "title": "Squidferatu",
 "airdate": "2022-10-14",
 "file": "Squidferatu.txt"
@@ -3726,6 +4258,7 @@
 {
 "season": 13,
 "ep": "11",
+"overall": "278",
 "title": "Slappy Daze",
 "airdate": "2022-10-14",
 "file": "Slappy Daze.txt"
@@ -3733,6 +4266,7 @@
 {
 "season": 13,
 "ep": "12",
+"overall": "279",
 "title": "Welcome to Binary Bottom",
 "airdate": "2023-01-13",
 "file": "Welcome to Binary Bottom.txt"
@@ -3740,6 +4274,7 @@
 {
 "season": 13,
 "ep": "12",
+"overall": "279",
 "title": "You're Going to Pay... Phone",
 "airdate": "2023-01-13",
 "file": "You're Going to Pay...Phone.txt"
@@ -3747,6 +4282,7 @@
 {
 "season": 13,
 "ep": "12",
+"overall": "279",
 "title": "A Skin Wrinkle in Time",
 "airdate": "2023-01-13",
 "file": "A Skin Wrinkle in Time.txt"
@@ -3754,6 +4290,7 @@
 {
 "season": 13,
 "ep": "13",
+"overall": "280",
 "title": "Abandon Twits",
 "airdate": "2023-01-20",
 "file": "Abandon Twits.txt"
@@ -3761,6 +4298,7 @@
 {
 "season": 13,
 "ep": "13",
+"overall": "280",
 "title": "Wallhalla",
 "airdate": "2023-01-20",
 "file": "Wallhalla.txt"
@@ -3768,6 +4306,7 @@
 {
 "season": 13,
 "ep": "14",
+"overall": "281",
 "title": "Salty Sponge",
 "airdate": "2023-01-27",
 "file": "Salty Sponge.txt"
@@ -3775,6 +4314,7 @@
 {
 "season": 13,
 "ep": "14",
+"overall": "281",
 "title": "Karen for Spot",
 "airdate": "2023-02-03",
 "file": "Karen for Spot.txt"
@@ -3782,6 +4322,7 @@
 {
 "season": 13,
 "ep": "15",
+"overall": "282",
 "title": "Arbor Day Disarray",
 "airdate": "2023-06-27",
 "file": "Arbor Day Disarray.txt"
@@ -3789,6 +4330,7 @@
 {
 "season": 13,
 "ep": "15",
+"overall": "282",
 "title": "Ain't That the Tooth",
 "airdate": "2023-06-28",
 "file": "Ain't That the Tooth.txt"
@@ -3796,6 +4338,7 @@
 {
 "season": 13,
 "ep": "16",
+"overall": "283",
 "title": "Ma and Pa's Big Hurrah",
 "airdate": "2023-03-10",
 "file": "Ma and Pa's Big Hurrah.txt"
@@ -3803,6 +4346,7 @@
 {
 "season": 13,
 "ep": "16",
+"overall": "283",
 "title": "Yellow Pavement",
 "airdate": "2023-03-17",
 "file": "Yellow Pavement.txt"
@@ -3810,6 +4354,7 @@
 {
 "season": 13,
 "ep": "17",
+"overall": "284",
 "title": "The Flower Plot",
 "airdate": "2023-03-24",
 "file": "The Flower Plot.txt"
@@ -3817,6 +4362,7 @@
 {
 "season": 13,
 "ep": "17",
+"overall": "284",
 "title": "SpongeBob on Parade",
 "airdate": "2023-03-31",
 "file": "SpongeBob on Parade.txt"
@@ -3824,6 +4370,7 @@
 {
 "season": 13,
 "ep": "18",
+"overall": "285",
 "title": "Delivery to Monster Island",
 "airdate": "2023-04-07",
 "file": "Delivery to Monster Island.txt"
@@ -3831,6 +4378,7 @@
 {
 "season": 13,
 "ep": "18",
+"overall": "285",
 "title": "Ride Patrick Ride",
 "airdate": "2023-06-19",
 "file": "Ride Patrick Ride.txt"
@@ -3838,6 +4386,7 @@
 {
 "season": 13,
 "ep": "19",
+"overall": "286",
 "title": "Hot Crossed Nuts",
 "airdate": "2023-06-20",
 "file": "Hot Crossed Nuts.txt"
@@ -3845,6 +4394,7 @@
 {
 "season": 13,
 "ep": "19",
+"overall": "286",
 "title": "Sir Urchin and Snail Fail",
 "airdate": "2023-06-21",
 "file": "Sir Urchin and Snail Fail.txt"
@@ -3852,6 +4402,7 @@
 {
 "season": 13,
 "ep": "20",
+"overall": "287",
 "title": "Friendiversary",
 "airdate": "2023-06-22",
 "file": "Friendiversary.txt"
@@ -3859,6 +4410,7 @@
 {
 "season": 13,
 "ep": "20",
+"overall": "287",
 "title": "Mandatory Music",
 "airdate": "2023-06-26",
 "file": "Mandatory Music.txt"
@@ -3866,6 +4418,7 @@
 {
 "season": 13,
 "ep": "21",
+"overall": "288",
 "title": "Dopey Dick",
 "airdate": "2023-06-29",
 "file": "Dopey Dick.txt"
@@ -3873,6 +4426,7 @@
 {
 "season": 13,
 "ep": "21",
+"overall": "288",
 "title": "Plankton and the Beanstalk",
 "airdate": "2023-07-17",
 "file": "Plankton and the Beanstalk.txt"
@@ -3880,6 +4434,7 @@
 {
 "season": 13,
 "ep": "22",
+"overall": "289",
 "title": "My Friend Patty",
 "airdate": "2023-07-18",
 "file": "My Friend Patty.txt"
@@ -3887,6 +4442,7 @@
 {
 "season": 13,
 "ep": "22",
+"overall": "289",
 "title": "FUN-Believable",
 "airdate": "2023-07-19",
 "file": "FUN-Believable.txt"
@@ -3894,6 +4450,7 @@
 {
 "season": 13,
 "ep": "23",
+"overall": "290",
 "title": "Spatula of the Heavens",
 "airdate": "2023-07-20",
 "file": "Spatula of the Heavens.txt"
@@ -3901,6 +4458,7 @@
 {
 "season": 13,
 "ep": "23",
+"overall": "290",
 "title": "Gary's Playhouse",
 "airdate": "2023-08-07",
 "file": "Gary's Playhouse.txt"
@@ -3908,6 +4466,7 @@
 {
 "season": 13,
 "ep": "24",
+"overall": "291",
 "title": "Swimming Fools",
 "airdate": "2023-08-08",
 "file": "Swimming Fools.txt"
@@ -3915,6 +4474,7 @@
 {
 "season": 13,
 "ep": "24",
+"overall": "291",
 "title": "The Goobfather",
 "airdate": "2023-08-09",
 "file": "The Goobfather.txt"
@@ -3922,6 +4482,7 @@
 {
 "season": 13,
 "ep": "25",
+"overall": "292",
 "title": "SquidBird",
 "airdate": "2023-08-10",
 "file": "SquidBird.txt"
@@ -3929,6 +4490,7 @@
 {
 "season": 13,
 "ep": "25",
+"overall": "292",
 "title": "Allergy Attack!",
 "airdate": "2023-10-30",
 "file": "Allergy Attack!.txt"
@@ -3936,6 +4498,7 @@
 {
 "season": 13,
 "ep": "26",
+"overall": "293",
 "title": "Big Top Flop",
 "airdate": "2023-10-31",
 "file": "Big Top Flop.txt"
@@ -3943,6 +4506,7 @@
 {
 "season": 13,
 "ep": "26",
+"overall": "293",
 "title": "Sandy, Help Us!",
 "airdate": "2023-11-01",
 "file": "Sandy, Help Us!.txt"
@@ -3950,6 +4514,7 @@
 {
 "season": 13,
 "ep": null,
+"overall": null,
 "title": "Twas the Night Before Spongemas",
 "airdate": "2022-12-22",
 "file": "Twas the Night Before Spongemas.txt"
@@ -3957,6 +4522,7 @@
 {
 "season": 14,
 "ep": "1",
+"overall": "294",
 "title": "Single-Celled Defense",
 "airdate": "2023-11-02",
 "file": "Single-Celled Defense.txt"
@@ -3964,6 +4530,7 @@
 {
 "season": 14,
 "ep": "1",
+"overall": "294",
 "title": "Buff for Puff",
 "airdate": "2023-11-20",
 "file": "Buff for Puff.txt"
@@ -3971,6 +4538,7 @@
 {
 "season": 14,
 "ep": "2",
+"overall": "295",
 "title": "SpongeChovy",
 "airdate": "2023-11-22",
 "file": "SpongeChovy.txt"
@@ -3978,6 +4546,7 @@
 {
 "season": 14,
 "ep": "3",
+"overall": "296",
 "title": "BassWard",
 "airdate": "2023-11-23",
 "file": "BassWard.txt"
@@ -3985,6 +4554,7 @@
 {
 "season": 14,
 "ep": "3",
+"overall": "296",
 "title": "Squidiot Box",
 "airdate": "2024-02-12",
 "file": "Squidiot Box.txt"
@@ -3992,6 +4562,7 @@
 {
 "season": 14,
 "ep": "4",
+"overall": "297",
 "title": "Blood is Thicker Than Grease",
 "airdate": "2024-07-15",
 "file": "Blood is Thicker Than Grease.txt"
@@ -3999,6 +4570,7 @@
 {
 "season": 14,
 "ep": "4",
+"overall": "297",
 "title": "Don't Make Me Laugh",
 "airdate": "2024-02-12",
 "file": "Don't Make Me Laugh.txt"
@@ -4006,6 +4578,7 @@
 {
 "season": 14,
 "ep": "5",
+"overall": "298",
 "title": "Momageddon",
 "airdate": "2024-02-14",
 "file": "Momageddon.txt"
@@ -4013,6 +4586,7 @@
 {
 "season": 14,
 "ep": "5",
+"overall": "298",
 "title": "Pet the Rock",
 "airdate": "2024-02-14",
 "file": "Pet the Rock.txt"
@@ -4020,6 +4594,7 @@
 {
 "season": 14,
 "ep": "6",
+"overall": "299",
 "title": "Tango Tangle",
 "airdate": "2024-02-20",
 "file": "Tango Tangle.txt"
@@ -4027,6 +4602,7 @@
 {
 "season": 14,
 "ep": "6",
+"overall": "299",
 "title": "Necro-Nom-Nom-Nom-I-Con",
 "airdate": "2024-02-26",
 "file": "Necro-Nom-Nom-Nom-I-Con.txt"
@@ -4034,6 +4610,7 @@
 {
 "season": 14,
 "ep": "7",
+"overall": "300",
 "title": "PL-1413",
 "airdate": "2024-07-15",
 "file": "PL-1413.txt"
@@ -4041,6 +4618,7 @@
 {
 "season": 14,
 "ep": "7",
+"overall": "300",
 "title": "In the Mood to Feud",
 "airdate": "2024-07-16",
 "file": "In the Mood to Feud.txt"
@@ -4048,6 +4626,7 @@
 {
 "season": 14,
 "ep": "8",
+"overall": "301",
 "title": "Mooned!",
 "airdate": "2024-07-17",
 "file": "Mooned!.txt"
@@ -4055,6 +4634,7 @@
 {
 "season": 14,
 "ep": "8",
+"overall": "301",
 "title": "Hysterical History",
 "airdate": "2024-07-18",
 "file": "Hysterical History.txt"
@@ -4062,6 +4642,7 @@
 {
 "season": 14,
 "ep": null,
+"overall": null,
 "title": "Kreepaway Kamp",
 "airdate": "2024-10-10",
 "file": "Kreepaway Kamp.txt"
@@ -4069,6 +4650,7 @@
 {
 "season": 14,
 "ep": "11",
+"overall": "304",
 "title": "Snow Yellow",
 "airdate": "2024-11-11",
 "file": "Snow Yellow.txt"
@@ -4076,6 +4658,7 @@
 {
 "season": 14,
 "ep": "12",
+"overall": "305",
 "title": "The Dirty Bubble Bass",
 "airdate": "2024-07-22",
 "file": "The Dirty Bubble Bass.txt"
@@ -4083,6 +4666,7 @@
 {
 "season": 14,
 "ep": "12",
+"overall": "305",
 "title": "Sheldon SquarePants",
 "airdate": "2024-07-23",
 "file": "Sheldon SquarePants.txt"
@@ -4090,6 +4674,7 @@
 {
 "season": 14,
 "ep": "13",
+"overall": "306",
 "title": "Sandy's Country Christmas",
 "airdate": "2024-12-02",
 "file": "Sandy's Country Christmas.txt"
@@ -4097,6 +4682,7 @@
 {
 "season": 14,
 "ep": null,
+"overall": null,
 "title": "SpongeBob's Super Bowl Party",
 "airdate": "2024-02-05",
 "file": "SpongeBob's Super Bowl Party.txt"
@@ -4104,6 +4690,7 @@
 {
 "season": 15,
 "ep": "1",
+"overall": "307",
 "title": "Sammy Suckerfish",
 "airdate": "2024-07-24",
 "file": "Sammy Suckerfish.txt"
@@ -4111,6 +4698,7 @@
 {
 "season": 15,
 "ep": "1",
+"overall": "307",
 "title": "Big League Bob",
 "airdate": "2024-07-25",
 "file": "Big League Bob.txt"
@@ -4118,6 +4706,7 @@
 {
 "season": 15,
 "ep": "2",
+"overall": "308",
 "title": "UpWard",
 "airdate": "2024-12-03",
 "file": "UpWard.txt"
@@ -4125,6 +4714,7 @@
 {
 "season": 15,
 "ep": "2",
+"overall": "308",
 "title": "Unidentified Flailing Octopus",
 "airdate": "2024-12-05",
 "file": "Unidentified Flailing Octopus.txt"
@@ -4132,6 +4722,7 @@
 {
 "season": 15,
 "ep": "3",
+"overall": "309",
 "title": "Bad Luck Bob",
 "airdate": "2024-12-09",
 "file": "Bad Luck Bob.txt"
@@ -4139,6 +4730,7 @@
 {
 "season": 15,
 "ep": "3",
+"overall": "309",
 "title": "The Sandman Cometh",
 "airdate": "2024-12-11",
 "file": "The Sandman Cometh.txt"
@@ -4146,6 +4738,7 @@
 {
 "season": 15,
 "ep": "4",
+"overall": "310",
 "title": "Biscuit Ballyhoo",
 "airdate": "2024-12-13",
 "file": "Biscuit Ballyhoo.txt"
@@ -4153,6 +4746,7 @@
 {
 "season": 15,
 "ep": "4",
+"overall": "310",
 "title": "Student Driver Survivor",
 "airdate": "2024-12-17",
 "file": "Student Driver Survivor.txt"
@@ -4160,6 +4754,7 @@
 {
 "season": 15,
 "ep": "5",
+"overall": "311",
 "title": "Wiener Takes All",
 "airdate": "2024-12-19",
 "file": "Wiener Takes All.txt"
@@ -4167,6 +4762,7 @@
 {
 "season": 15,
 "ep": "5",
+"overall": "311",
 "title": "Stuck in an Elevator",
 "airdate": "2024-12-24",
 "file": "Stuck in an Elevator.txt"
@@ -4174,6 +4770,7 @@
 {
 "season": 15,
 "ep": "6",
+"overall": "312",
 "title": "Squidness Protection",
 "airdate": "2025-02-14",
 "file": "Squidness Protection.txt"
@@ -4181,6 +4778,7 @@
 {
 "season": 15,
 "ep": "6",
+"overall": "312",
 "title": "Dome Alone",
 "airdate": "2025-02-14",
 "file": "Dome Alone.txt"
@@ -4188,6 +4786,7 @@
 {
 "season": 15,
 "ep": "7",
+"overall": "313",
 "title": "Wary Gary",
 "airdate": "2025-02-21",
 "file": "Wary Gary.txt"
@@ -4195,6 +4794,7 @@
 {
 "season": 15,
 "ep": "7",
+"overall": "313",
 "title": "Pinned",
 "airdate": "2025-02-21",
 "file": "Pinned.txt"
@@ -4202,6 +4802,7 @@
 {
 "season": 15,
 "ep": "8",
+"overall": "314",
 "title": "Jeffy T's Prankwell Emporium",
 "airdate": "2025-02-28",
 "file": "Jeffy T's Prankwell Emporium.txt"
@@ -4209,6 +4810,7 @@
 {
 "season": 15,
 "ep": "8",
+"overall": "314",
 "title": "A Taste of Plankton",
 "airdate": "2025-02-28",
 "file": "A Taste of Plankton.txt"
@@ -4216,6 +4818,7 @@
 {
 "season": 15,
 "ep": "9",
+"overall": "315",
 "title": "Smartificial Intelligence",
 "airdate": "2025-03-07",
 "file": "Smartificial Intelligence.txt"
@@ -4223,6 +4826,7 @@
 {
 "season": 15,
 "ep": "9",
+"overall": "315",
 "title": "Firehouse Bob",
 "airdate": "2025-03-07",
 "file": "Firehouse Bob.txt"
@@ -4230,6 +4834,7 @@
 {
 "season": 15,
 "ep": "10",
+"overall": "316",
 "title": "Pablum Plankton",
 "airdate": "2025-03-14",
 "file": "Pablum Plankton.txt"
@@ -4237,6 +4842,7 @@
 {
 "season": 15,
 "ep": "10",
+"overall": "316",
 "title": "MuseBob ModelPants",
 "airdate": "2025-03-14",
 "file": "MuseBob ModelPants.txt"
@@ -4244,6 +4850,7 @@
 {
 "season": 15,
 "ep": "11",
+"overall": "317",
 "title": "Delivery of Doom",
 "airdate": "2025-06-06",
 "file": "Delivery of Doom.txt"
@@ -4251,6 +4858,7 @@
 {
 "season": 15,
 "ep": "11",
+"overall": "317",
 "title": "My Father the Boat",
 "airdate": "2025-06-06",
 "file": "My Father the Boat.txt"
@@ -4258,6 +4866,7 @@
 {
 "season": 15,
 "ep": "12",
+"overall": "318",
 "title": "Who's Afraid of Mr. Snippers?",
 "airdate": "2025-06-13",
 "file": "Who's Afraid of Mr. Snippers?.txt"
@@ -4265,6 +4874,7 @@
 {
 "season": 15,
 "ep": "12",
+"overall": "318",
 "title": "A Fish Called Sandy",
 "airdate": "2025-06-13",
 "file": "A Fish Called Sandy.txt"
@@ -4272,6 +4882,7 @@
 {
 "season": 15,
 "ep": "13",
+"overall": "319",
 "title": "Making Waves",
 "airdate": "2025-06-20",
 "file": "Making Waves.txt"
@@ -4279,6 +4890,7 @@
 {
 "season": 15,
 "ep": "13",
+"overall": "319",
 "title": "Captain Quasar: The Next Iteration",
 "airdate": "2025-06-20",
 "file": "Captain Quasar: The Next Iteration.txt"
@@ -4286,6 +4898,7 @@
 {
 "season": 16,
 "ep": "1",
+"overall": "320<ref name=\"sb320\"/>",
 "title": "Bizarro Bottom",
 "airdate": "2025-09-12",
 "file": "Bizarro Bottom.txt"
@@ -4293,6 +4906,7 @@
 {
 "season": 16,
 "ep": "1",
+"overall": "320<ref name=\"sb320\"/>",
 "title": "Squidward's Tough Break",
 "airdate": "2025-09-12",
 "file": "Squidward's Tough Break.txt"
@@ -4300,6 +4914,7 @@
 {
 "season": 16,
 "ep": "2",
+"overall": "321<ref name=\"sb321\"/>",
 "title": "Curse of the WereDoodle",
 "airdate": "2025-09-19",
 "file": "Curse of the WereDoodle.txt"
@@ -4307,6 +4922,7 @@
 {
 "season": 16,
 "ep": "2",
+"overall": "321<ref name=\"sb321\"/>",
 "title": "Gorilla Suit Day",
 "airdate": "2025-09-19",
 "file": "Gorilla Suit Day.txt"
@@ -4314,6 +4930,7 @@
 {
 "season": 16,
 "ep": "3",
+"overall": "322<ref name=\"sb322\"/>",
 "title": "Exchange Student Driver",
 "airdate": "2025-09-26",
 "file": "Exchange Student Driver.txt"
@@ -4321,6 +4938,7 @@
 {
 "season": 16,
 "ep": "3",
+"overall": "322<ref name=\"sb322\"/>",
 "title": "The Kreepy Krab",
 "airdate": "2025-09-26",
 "file": "The Kreepy Krab.txt"
@@ -4328,6 +4946,7 @@
 {
 "season": 16,
 "ep": null,
+"overall": null,
 "title": "SpongeBob and Patrick's Timeline Twist-Up",
 "airdate": "2025-06-27",
 "file": "SpongeBob and Patrick's Timeline Twist-Up.txt"
@@ -4335,6 +4954,7 @@
 {
 "season": 16,
 "ep": "6",
+"overall": "325<ref name=\"sb325a\"/><ref name=\"sb325b\"/>",
 "title": "Laundro-Madness",
 "airdate": "2025-10-10",
 "file": "Laundro-Madness.txt"
@@ -4342,6 +4962,7 @@
 {
 "season": 16,
 "ep": "6",
+"overall": "325<ref name=\"sb325a\"/><ref name=\"sb325b\"/>",
 "title": "Hog Huntin'",
 "airdate": "2025-10-17",
 "file": "Hog Huntin'.txt"
@@ -4349,6 +4970,7 @@
 {
 "season": 16,
 "ep": "7",
+"overall": "326<ref name=\"sb328\"/>",
 "title": "SpongeBob TrashPants",
 "airdate": "2025-10-24",
 "file": "SpongeBob TrashPants.txt"
@@ -4356,6 +4978,7 @@
 {
 "season": 16,
 "ep": "7",
+"overall": "326<ref name=\"sb328\"/>",
 "title": "Krusty Kafeteria",
 "airdate": "2025-10-24",
 "file": "Krusty Kafeteria.txt"
@@ -4363,6 +4986,7 @@
 {
 "season": 16,
 "ep": "8",
+"overall": "327<ref name=\"sb327\"/>",
 "title": "The Haunted Bucket",
 "airdate": "2025-10-03",
 "file": "The Haunted Bucket.txt"
@@ -4370,6 +4994,7 @@
 {
 "season": 16,
 "ep": "8",
+"overall": "327<ref name=\"sb327\"/>",
 "title": "Go Fetch!",
 "airdate": "2025-10-03",
 "file": "Go Fetch!.txt"
@@ -4377,6 +5002,7 @@
 {
 "season": 16,
 "ep": "9",
+"overall": "328<ref name=\"sb328\"/>",
 "title": "Heart of Garbage",
 "airdate": "2025-11-07",
 "file": "Heart of Garbage.txt"
@@ -4384,6 +5010,7 @@
 {
 "season": 16,
 "ep": "9",
+"overall": "328<ref name=\"sb328\"/>",
 "title": "Near-Mint Plankton",
 "airdate": "2025-11-07",
 "file": "Near-Mint Plankton.txt"
@@ -4391,6 +5018,7 @@
 {
 "season": 16,
 "ep": "10",
+"overall": "329<ref name=\"sb329\"/>",
 "title": "Pardon My Wand",
 "airdate": "2025-11-14",
 "file": "Pardon My Wand.txt"
@@ -4398,6 +5026,7 @@
 {
 "season": 16,
 "ep": "10",
+"overall": "329<ref name=\"sb329\"/>",
 "title": "Stupor-stition",
 "airdate": "2025-11-14",
 "file": "Stupor-stition.txt"
@@ -4405,6 +5034,7 @@
 {
 "season": 16,
 "ep": "11",
+"overall": "330<ref name=\"sb330\"/>",
 "title": "Pigskin Pearl",
 "airdate": "2025-11-28",
 "file": "Pigskin Pearl.txt"
@@ -4412,6 +5042,7 @@
 {
 "season": 16,
 "ep": "12",
+"overall": "331<ref name=\"SBSPDigi\">{{cite web|title=All Seasons - SpongeBob Squarepants|url=https://digiguide.tv/programme/Animation/SpongeBob-Squarepants/27741/season-all/|access-date=May 26, 2026|publisher=[[DigiGuide]]}}</ref>",
 "title": "The Green Tentacle",
 "airdate": "2026-05-15",
 "file": "The Green Tentacle.txt"
@@ -4419,6 +5050,7 @@
 {
 "season": 16,
 "ep": "12",
+"overall": "331<ref name=\"SBSPDigi\">{{cite web|title=All Seasons - SpongeBob Squarepants|url=https://digiguide.tv/programme/Animation/SpongeBob-Squarepants/27741/season-all/|access-date=May 26, 2026|publisher=[[DigiGuide]]}}</ref>",
 "title": "Happy Krabby Birthday",
 "airdate": "2026-05-22",
 "file": "Happy Krabby Birthday.txt"
@@ -4426,6 +5058,7 @@
 {
 "season": 16,
 "ep": "13",
+"overall": "332<ref name=\"SBSPDigi\"/>",
 "title": "Karate Pals",
 "airdate": "2026-05-29",
 "file": "Karate Pals.txt"
@@ -4433,6 +5066,7 @@
 {
 "season": 16,
 "ep": "13",
+"overall": "332<ref name=\"SBSPDigi\"/>",
 "title": "Karen's Klatch",
 "airdate": "2026-06-05",
 "file": "Karen's Klatch.txt"
@@ -4440,6 +5074,7 @@
 {
 "season": 17,
 "ep": "1",
+"overall": "333<ref name=\"SBSPDigi17\"/>",
 "title": "The Nerds",
 "airdate": "2026-07-17",
 "file": "The Nerds.txt"
@@ -4447,6 +5082,7 @@
 {
 "season": 17,
 "ep": "1",
+"overall": "333<ref name=\"SBSPDigi17\"/>",
 "title": "The SquarePants Method",
 "airdate": "2026-07-17",
 "file": "The SquarePants Method.txt"
@@ -4454,6 +5090,7 @@
 {
 "season": 17,
 "ep": "2",
+"overall": "334<ref name=\"mewatch\"/>",
 "title": "Kiss of the Nematode",
 "airdate": "2026-06-12",
 "file": "Kiss of the Nematode.txt"
@@ -4461,6 +5098,7 @@
 {
 "season": 17,
 "ep": "2",
+"overall": "334<ref name=\"mewatch\"/>",
 "title": "Brainless Brawn",
 "airdate": "2026-06-12",
 "file": "Brainless Brawn.txt"
@@ -4468,6 +5106,7 @@
 {
 "season": 17,
 "ep": "3",
+"overall": "335<ref name=\"mewatch\">{{cite web|url=https://www.mewatch.sg/show/SpongeBob-SquarePants-S17-845279|archive-url=https://web.archive.org/web/20261007231419/https://snapoena.com/capture/jbSiXYbnW6rY|title=SpongeBob SquarePants S17|access-date=October 7, 2026|archive-date=October 7, 2026|publisher=mewatch|url-status=live}}</ref>",
 "title": "Home Away From Home",
 "airdate": "2026-06-19",
 "file": "Home Away from Home.txt"
@@ -4475,6 +5114,7 @@
 {
 "season": 17,
 "ep": "3",
+"overall": "335<ref name=\"mewatch\">{{cite web|url=https://www.mewatch.sg/show/SpongeBob-SquarePants-S17-845279|archive-url=https://web.archive.org/web/20261007231419/https://snapoena.com/capture/jbSiXYbnW6rY|title=SpongeBob SquarePants S17|access-date=October 7, 2026|archive-date=October 7, 2026|publisher=mewatch|url-status=live}}</ref>",
 "title": "SpongeBob SpareParts",
 "airdate": "2026-06-19",
 "file": "SpongeBob SpareParts.txt"
@@ -4482,6 +5122,7 @@
 {
 "season": 17,
 "ep": "4",
+"overall": "336<ref name=\"mewatch\"/>",
 "title": "The Lady in the Lighthouse",
 "airdate": "2026-06-26",
 "file": "The Lady in the Lighthouse.txt"
@@ -4489,6 +5130,7 @@
 {
 "season": 17,
 "ep": "4",
+"overall": "336<ref name=\"mewatch\"/>",
 "title": "Bitter Groans and Gardens",
 "airdate": "2026-06-26",
 "file": "Bitter Groans and Gardens.txt"
@@ -4496,6 +5138,7 @@
 {
 "season": 17,
 "ep": "5",
+"overall": "337<ref name=\"mewatch\"/>",
 "title": "The Fry Cook and the Elves",
 "airdate": "2026-07-24",
 "file": "The Fry Cook and the Elves.txt"
@@ -4503,6 +5146,7 @@
 {
 "season": 17,
 "ep": "5",
+"overall": "337<ref name=\"mewatch\"/>",
 "title": "It's About Mime",
 "airdate": "2026-07-24",
 "file": "It's About Mime.txt"
@@ -4510,6 +5154,7 @@
 {
 "season": 17,
 "ep": "6",
+"overall": "338<ref name=\"mewatch\"/>",
 "title": "Plankton's Squeeze Play",
 "airdate": "2026-07-10",
 "file": "Plankton's Squeeze Play.txt"
@@ -4517,6 +5162,7 @@
 {
 "season": 17,
 "ep": "6",
+"overall": "338<ref name=\"mewatch\"/>",
 "title": "How the West Was Dumb",
 "airdate": "2026-07-10",
 "file": "How the West Was Dumb.txt"
@@ -4524,6 +5170,7 @@
 {
 "season": 17,
 "ep": "7",
+"overall": "339<ref name=\"SBSPDigi17\"/>",
 "title": "My Tighty Whiteys",
 "airdate": "2026-07-31",
 "file": "My Tighty Whiteys.txt"
@@ -4531,6 +5178,7 @@
 {
 "season": 17,
 "ep": "7",
+"overall": "339<ref name=\"SBSPDigi17\"/>",
 "title": "What Ever Happened to Baby Prunes?",
 "airdate": "2026-07-31",
 "file": "What Ever Happened to Baby Prunes?.txt"
@@ -4538,6 +5186,7 @@
 {
 "season": 17,
 "ep": "8",
+"overall": "340<ref name=\"SBSPDigi17\"/>",
 "title": "Night School Knuckleheads",
 "airdate": "2026-08-07",
 "file": "Night School Knuckleheads.txt"
@@ -4545,6 +5194,7 @@
 {
 "season": 17,
 "ep": "8",
+"overall": "340<ref name=\"SBSPDigi17\"/>",
 "title": "Painfully Employed",
 "airdate": "2026-08-07",
 "file": "Painfully Employed.txt"
@@ -4552,6 +5202,7 @@
 {
 "season": 17,
 "ep": "9",
+"overall": "341<ref name=\"SBSPDigi17\"/>",
 "title": "Duct Tape Dystopia",
 "airdate": "2026-08-21",
 "file": "Duct Tape Dystopia.txt"
@@ -4559,6 +5210,7 @@
 {
 "season": 17,
 "ep": "9",
+"overall": "341<ref name=\"SBSPDigi17\"/>",
 "title": "Farmer's Market Feud",
 "airdate": "2026-08-21",
 "file": "Farmer's Market Feud.txt"
@@ -4566,6 +5218,7 @@
 {
 "season": 17,
 "ep": "10",
+"overall": "342<ref name=\"SBSPDigi17\"/>",
 "title": "Rock Bottom Games",
 "airdate": "2026-08-28",
 "file": "Rock Bottom Games.txt"
@@ -4573,6 +5226,7 @@
 {
 "season": 17,
 "ep": "10",
+"overall": "342<ref name=\"SBSPDigi17\"/>",
 "title": "Clicking with a Clique",
 "airdate": "2026-08-28",
 "file": "Clicking with a Clique.txt"
@@ -4580,6 +5234,7 @@
 {
 "season": 17,
 "ep": "11",
+"overall": "343<ref name=\"SBSPDigi17\"/>",
 "title": "Backyard Bickering",
 "airdate": "2026-11-06",
 "file": "Backyard Bickering.txt"
@@ -4587,6 +5242,7 @@
 {
 "season": 17,
 "ep": "11",
+"overall": "343<ref name=\"SBSPDigi17\"/>",
 "title": "A Hair Grows on Patrick",
 "airdate": "2026-11-06",
 "file": "A Hair Grows on Patrick.txt"
@@ -4594,6 +5250,7 @@
 {
 "season": 17,
 "ep": "12",
+"overall": "344<ref name=\"SBSPDigi17\"/>",
 "title": "Yoga Yahoos",
 "airdate": "2026-11-13",
 "file": "Yoga Yahoos.txt"
@@ -4601,6 +5258,7 @@
 {
 "season": 17,
 "ep": "12",
+"overall": "344<ref name=\"SBSPDigi17\"/>",
 "title": "Sounds Like Trouble",
 "airdate": "2026-11-13",
 "file": "Sounds Like Trouble.txt"
@@ -4608,6 +5266,7 @@
 {
 "season": 17,
 "ep": "13",
+"overall": "345<ref name=\"SBSP1713\">{{cite web|title=\u200eUpturn's Bunch / Free with Every Meal - SpongeBob SquarePants (Series 17, Episode 13) - Apple TV (UK)|url=https://tv.apple.com/gb/episode/upturns-bunch--free-with-every-meal/umc.cmc.4hdrlqdngtsmesc1clt4bj5by?showId=umc.cmc.4b0em143bn491l5iwi12nj1vu|access-date=December 1, 2026|publisher=[[Apple TV (streaming service)|Apple TV]]}}</ref>",
 "title": "Upturn's Bunch",
 "airdate": "2026-11-20",
 "file": "Upturn's Bunch.txt"
@@ -4615,6 +5274,7 @@
 {
 "season": 17,
 "ep": "13",
+"overall": "345<ref name=\"SBSP1713\">{{cite web|title=\u200eUpturn's Bunch / Free with Every Meal - SpongeBob SquarePants (Series 17, Episode 13) - Apple TV (UK)|url=https://tv.apple.com/gb/episode/upturns-bunch--free-with-every-meal/umc.cmc.4hdrlqdngtsmesc1clt4bj5by?showId=umc.cmc.4b0em143bn491l5iwi12nj1vu|access-date=December 1, 2026|publisher=[[Apple TV (streaming service)|Apple TV]]}}</ref>",
 "title": "Free with Every Meal",
 "airdate": "2026-11-20",
 "file": "Free with Every Meal.txt"

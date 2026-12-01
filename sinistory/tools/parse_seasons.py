@@ -13,6 +13,6 @@ for s in range(1,18):
         for k,ti in titles:
             suf=k[5:]; date=gd("OriginalAirDate"+suf) or gd("OriginalAirDate")
             ti=re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]",r"\1",ti); ti=re.sub(r"<[^>]+>|\{\{[^}]*\}\}|'''|''","",ti).strip().strip('"')
-            if ti: out.append({"season":s,"ep":f.get("EpisodeNumber2"),"title":ti,"airdate":date})
+            if ti: out.append({"season":s,"ep":f.get("EpisodeNumber2"),"overall":f.get("EpisodeNumber"),"title":ti,"airdate":date})
 json.dump(out,open("episodes.json","w"),indent=0)
 print(len(out)); print(out[:3]); print(out[-3:])

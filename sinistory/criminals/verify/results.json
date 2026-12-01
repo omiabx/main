@@ -1,0 +1,685 @@
+{
+ "KS01": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS02": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS03": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS04": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS05": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS06": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS07": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS08": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS09": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS10": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS11": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS12": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS13": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "KS14": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Slammer"
+ },
+ "WN01": {
+  "status": "NO_EPISODE",
+  "ep": "Good Ol' Whatshisname"
+ },
+ "WN02": {
+  "status": "NO_EPISODE",
+  "ep": "Good Ol' Whatshisname"
+ },
+ "WN03": {
+  "status": "NO_EPISODE",
+  "ep": "Good Ol' Whatshisname"
+ },
+ "PS01": {
+  "status": "NO_EPISODE",
+  "ep": "Professor Squidward"
+ },
+ "SD01": {
+  "status": "NO_EPISODE",
+  "ep": "Squid Defense"
+ },
+ "SD02": {
+  "status": "NO_EPISODE",
+  "ep": "Squid Defense"
+ },
+ "SK01": {
+  "status": "NO_EPISODE",
+  "ep": "Someone's in the Kitchen with Sandy"
+ },
+ "SK02": {
+  "status": "NO_EPISODE",
+  "ep": "Someone's in the Kitchen with Sandy"
+ },
+ "SK03": {
+  "status": "NO_EPISODE",
+  "ep": "Someone's in the Kitchen with Sandy"
+ },
+ "SK04": {
+  "status": "NO_EPISODE",
+  "ep": "Someone's in the Kitchen with Sandy"
+ },
+ "SK05": {
+  "status": "NO_EPISODE",
+  "ep": "Someone's in the Kitchen with Sandy"
+ },
+ "SP01": {
+  "ep": "The Smoking Peanut",
+  "speaker": "Policefish #1",
+  "script": "That's all we need to know, son. Let's book him!",
+  "heard": "That's all we need to know, son. Let's book him!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 577.98,
+  "ep_end": 581.16,
+  "disc": "discs/S2_D2.mp4",
+  "disc_start": 5307.98,
+  "disc_end": 5311.16,
+  "strip": "frames/SP01.jpg"
+ },
+ "SP02": {
+  "ep": "The Smoking Peanut",
+  "speaker": "Patrick",
+  "script": "Wow, you guys are good! I'm the last person I would have suspected, but I was looking for me all the time! It's the perfect crime!",
+  "heard": "Wow you guys are good. I'm the last person I would have suspected but I was looking for me all the time. It's the perfect crime.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 582.76,
+  "ep_end": 592.12,
+  "disc": "discs/S2_D2.mp4",
+  "disc_start": 5312.76,
+  "disc_end": 5322.12,
+  "strip": "frames/SP02.jpg"
+ },
+ "CC01": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC02": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC03": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC04": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC05": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC06": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC07": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC08": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC09": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC10": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC11": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "DT01": {
+  "status": "NO_EPISODE",
+  "ep": "Doing Time"
+ },
+ "DT02": {
+  "status": "NO_EPISODE",
+  "ep": "Doing Time"
+ },
+ "DT03": {
+  "status": "NO_EPISODE",
+  "ep": "Doing Time"
+ },
+ "DT04": {
+  "status": "NO_EPISODE",
+  "ep": "Doing Time"
+ },
+ "DT05": {
+  "status": "NO_EPISODE",
+  "ep": "Doing Time"
+ },
+ "DT06": {
+  "status": "NO_EPISODE",
+  "ep": "Doing Time"
+ },
+ "DT07": {
+  "status": "NO_EPISODE",
+  "ep": "Doing Time"
+ },
+ "DR01": {
+  "status": "NO_EPISODE",
+  "ep": "Driven to Tears"
+ },
+ "DR02": {
+  "status": "NO_EPISODE",
+  "ep": "Driven to Tears"
+ },
+ "DR03": {
+  "status": "NO_EPISODE",
+  "ep": "Driven to Tears"
+ },
+ "DR04": {
+  "status": "NO_EPISODE",
+  "ep": "Driven to Tears"
+ },
+ "PP01": {
+  "ep": "Party Pooper Pants",
+  "speaker": "Incidental 118 (Orange)",
+  "script": "Hey! Wait a second, if you're throwing a party... why weren't we invited?",
+  "heard": "Hey, wait a second. If you're throwing a party, why weren't we invited?",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 1056.7,
+  "ep_end": 1063.02,
+  "disc": "discs/S3_D2.mp4",
+  "disc_start": 3786.7,
+  "disc_end": 3793.02,
+  "strip": "frames/PP01.jpg"
+ },
+ "PP02": {
+  "ep": "Party Pooper Pants",
+  "speaker": "Officer O'Malley",
+  "script": "Whoa, whoa, whoa. Okay, motor-mouth, tell it to the judge.",
+  "heard": "Whoa, whoa, whoa. OK, motor mouth. Tell it to the judge.",
+  "score": 98.0392156862745,
+  "diff": [
+   "replace: script 'okay' / audio 'ok'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 1070.76,
+  "ep_end": 1073.32,
+  "disc": "discs/S3_D2.mp4",
+  "disc_start": 3800.76,
+  "disc_end": 3803.32,
+  "strip": "frames/PP02.jpg"
+ },
+ "PP03": {
+  "ep": "Party Pooper Pants",
+  "speaker": "SpongeBob",
+  "script": "All night in the stony lonesome... in a bunny outfit.",
+  "heard": "All night in the stony lonesome, in a bunny outfit,",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 1094.48,
+  "ep_end": 1098.84,
+  "disc": "discs/S3_D2.mp4",
+  "disc_start": 3824.48,
+  "disc_end": 3828.84,
+  "strip": "frames/PP03.jpg"
+ },
+ "PP04": {
+  "ep": "Party Pooper Pants",
+  "speaker": "SpongeBob",
+  "script": "Boy, for a second there, I thought I was going to be arrested for breaking into my own house. What an ironic twist that would have been.",
+  "heard": "boy for a second there I thought I was gonna be arrested for breaking into my own house what an ironic twist that would have been",
+  "score": 97.31800766283524,
+  "diff": [
+   "replace: script 'going to' / audio 'gonna'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 1049.92,
+  "ep_end": 1056.58,
+  "disc": "discs/S3_D2.mp4",
+  "disc_start": 3779.92,
+  "disc_end": 3786.58,
+  "strip": "frames/PP04.jpg"
+ },
+ "KP01": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Sponge"
+ },
+ "KP02": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Sponge"
+ },
+ "PC01": {
+  "status": "NO_EPISODE",
+  "ep": "Patty Caper"
+ },
+ "PC02": {
+  "status": "NO_EPISODE",
+  "ep": "Patty Caper"
+ },
+ "ML01": {
+  "status": "NO_EPISODE",
+  "ep": "The Wreck of the Mauna Loa"
+ },
+ "TP01": {
+  "status": "NO_EPISODE",
+  "ep": "Teacher's Pests"
+ },
+ "HM01": {
+  "ep": "Hall Monitor",
+  "speaker": "SpongeBob",
+  "script": "Huh, this guy's not half-bad-looking for a maniac. Wait a minute, Patrick, I'm the maniac!",
+  "heard": "Huh. This guy's not half bad looking for a maniac. Wait a minute, Patrick. I'm the maniac!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 640.5,
+  "ep_end": 646.66,
+  "disc": "discs/S1_D1.mp4",
+  "disc_start": 8130.5,
+  "disc_end": 8136.66,
+  "strip": "frames/HM01.jpg"
+ },
+ "HM02": {
+  "ep": "Hall Monitor",
+  "speaker": "Cop 1",
+  "script": "We'll take that as a confession.",
+  "heard": "We'll take that as a confession.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 651.8,
+  "ep_end": 654.24,
+  "disc": "discs/S1_D1.mp4",
+  "disc_start": 8141.8,
+  "disc_end": 8144.24,
+  "strip": "frames/HM02.jpg"
+ },
+ "HM03": {
+  "ep": "Hall Monitor",
+  "speaker": "Mrs. Puff",
+  "script": "Of course I do. I'm the one who gave him the uniform in the first place. He's my responsibility.",
+  "heard": "Of course I do. I'm the one who gave him the uniform in the first place. He's my responsibility.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 665.98,
+  "ep_end": 672.02,
+  "disc": "discs/S1_D1.mp4",
+  "disc_start": 8155.98,
+  "disc_end": 8162.02,
+  "strip": "frames/HM03.jpg"
+ },
+ "HM04": {
+  "ep": "Hall Monitor",
+  "speaker": "Mrs. Puff",
+  "script": "And SpongeBob... I'd like to see you after class-- 6 months from now!",
+  "heard": "and SpongeBob yes mrs. puff I'd like to see you after class six months from now",
+  "score": 90.9090909090909,
+  "diff": [
+   "insert: script '' / audio 'yes mrs puff'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 685.38,
+  "ep_end": 694.12,
+  "disc": "discs/S1_D1.mp4",
+  "disc_start": 8175.38,
+  "disc_end": 8184.12,
+  "strip": "frames/HM04.jpg"
+ },
+ "NF01": {
+  "ep": "No Free Rides",
+  "speaker": "SpongeBob",
+  "script": "Mrs. Puff?",
+  "heard": "Mrs. Puff,",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 119.88,
+  "ep_end": 120.3,
+  "disc": "discs/S2_D2.mp4",
+  "disc_start": 1489.88,
+  "disc_end": 1490.3,
+  "strip": "frames/NF01.jpg"
+ },
+ "NF02": {
+  "ep": "No Free Rides",
+  "speaker": "SpongeBob",
+  "script": "So, how's it going, Mrs. Puff?",
+  "heard": "So, how's it going, Mrs. Puff?",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 697.9,
+  "ep_end": 699.5,
+  "disc": "discs/S2_D2.mp4",
+  "disc_start": 2067.9,
+  "disc_end": 2069.5,
+  "strip": "frames/NF02.jpg"
+ },
+ "DI01": {
+  "status": "NO_EPISODE",
+  "ep": "Ditchin'"
+ },
+ "SJ01": {
+  "status": "NO_EPISODE",
+  "ep": "Summer Job"
+ },
+ "SJ02": {
+  "status": "NO_EPISODE",
+  "ep": "Summer Job"
+ },
+ "OR01": {
+  "status": "NO_EPISODE",
+  "ep": "Oral Report"
+ },
+ "OR02": {
+  "status": "NO_EPISODE",
+  "ep": "Oral Report"
+ },
+ "OR03": {
+  "status": "NO_EPISODE",
+  "ep": "Oral Report"
+ },
+ "BB01": {
+  "status": "NO_EPISODE",
+  "ep": "Bumper to Bumper"
+ },
+ "PO01": {
+  "status": "NO_EPISODE",
+  "ep": "Potato Puff"
+ },
+ "MI01": {
+  "status": "NO_EPISODE",
+  "ep": "Move It or Lose It"
+ },
+ "LC01": {
+  "ep": "Life of Crime",
+  "speaker": "Mr. Krabs",
+  "script": "What a no-good eel-in-the-kelp that guy was! There ain't nothing worse than a thief! Thieves need to be locked up forever!",
+  "heard": "what a no -good even a kelp that guy was there ain't nothing worse than a thief thieves need to be locked up forever",
+  "score": 96.58119658119658,
+  "diff": [
+   "replace: script 'eel in the' / audio 'even a'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 103.34,
+  "ep_end": 111.4,
+  "disc": "discs/S2_D1.mp4",
+  "disc_start": 8913.34,
+  "disc_end": 8921.4,
+  "strip": "frames/LC01.jpg"
+ },
+ "LC02": {
+  "ep": "Life of Crime",
+  "speaker": "Officer Rob",
+  "script": "If you can't do the time, don't do the crime!",
+  "heard": "If you can't do the time, don't do the crime.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 705.88,
+  "ep_end": 708.66,
+  "disc": "discs/S2_D1.mp4",
+  "disc_start": 9515.88,
+  "disc_end": 9518.66,
+  "strip": "frames/LC02.jpg"
+ },
+ "LC03": {
+  "ep": "Life of Crime",
+  "speaker": "Officer Rob",
+  "script": "Okay, time's up. Now, get out.",
+  "heard": "Okay, time's up. Now get out.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 710.56,
+  "ep_end": 713.54,
+  "disc": "discs/S2_D1.mp4",
+  "disc_start": 9520.56,
+  "disc_end": 9523.54,
+  "strip": "frames/LC03.jpg"
+ },
+ "LC04": {
+  "ep": "Life of Crime",
+  "speaker": "Officer Rob",
+  "script": "Yeah, on Free Balloon Day!",
+  "heard": "Yeah. On free balloon day.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 717.98,
+  "ep_end": 720.84,
+  "disc": "discs/S2_D1.mp4",
+  "disc_start": 9527.98,
+  "disc_end": 9530.84,
+  "strip": "frames/LC04.jpg"
+ },
+ "LC05": {
+  "ep": "Life of Crime",
+  "speaker": "SpongeBob",
+  "script": "But... but we stole a balloon!",
+  "heard": "But... But we stole a balloon!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 714.54,
+  "ep_end": 717.26,
+  "disc": "discs/S2_D1.mp4",
+  "disc_start": 9524.54,
+  "disc_end": 9527.26,
+  "strip": "frames/LC05.jpg"
+ },
+ "ST01": {
+  "ep": "SpongeBob Meets the Strangler",
+  "speaker": "Officer Nancy",
+  "script": "Oh, yeah, he's going to jail for a long time.",
+  "heard": "Oh, yeah, he's going to jail for a long time.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 160.32,
+  "ep_end": 163.78,
+  "disc": "discs/S3_D3.mp4",
+  "disc_start": 4290.32,
+  "disc_end": 4293.78,
+  "strip": "frames/ST01.jpg"
+ },
+ "ST02": {
+  "ep": "SpongeBob Meets the Strangler",
+  "speaker": "Officer Nancy",
+  "script": "Oops, not again.",
+  "heard": "oops not again",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 179.59,
+  "ep_end": 181.39,
+  "disc": "discs/S3_D3.mp4",
+  "disc_start": 4309.59,
+  "disc_end": 4311.39,
+  "strip": "frames/ST02.jpg"
+ },
+ "NP01": {
+  "status": "NO_EPISODE",
+  "ep": "Nasty Patty"
+ },
+ "NP02": {
+  "status": "NO_EPISODE",
+  "ep": "Nasty Patty"
+ },
+ "NP03": {
+  "status": "NO_EPISODE",
+  "ep": "Nasty Patty"
+ },
+ "KR01": {
+  "status": "NO_EPISODE",
+  "ep": "Krabby Road"
+ },
+ "KR02": {
+  "status": "NO_EPISODE",
+  "ep": "Krabby Road"
+ },
+ "KR03": {
+  "status": "NO_EPISODE",
+  "ep": "Krabby Road"
+ },
+ "SS01": {
+  "status": "NO_EPISODE",
+  "ep": "Sweet and Sour Squid"
+ },
+ "SS02": {
+  "status": "NO_EPISODE",
+  "ep": "Sweet and Sour Squid"
+ },
+ "FI01": {
+  "status": "NO_EPISODE",
+  "ep": "Fiasco!"
+ },
+ "FI02": {
+  "status": "NO_EPISODE",
+  "ep": "Fiasco!"
+ },
+ "GS01": {
+  "status": "NO_EPISODE",
+  "ep": "Growth Spout"
+ },
+ "GS02": {
+  "status": "NO_EPISODE",
+  "ep": "Growth Spout"
+ },
+ "GG01": {
+  "status": "NO_EPISODE",
+  "ep": "Goo Goo Gas"
+ },
+ "JB01": {
+  "status": "NO_EPISODE",
+  "ep": "Jailbreak!"
+ },
+ "GN01": {
+  "status": "NO_EPISODE",
+  "ep": "Girls' Night Out"
+ },
+ "KP03": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Sponge"
+ },
+ "KP04": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Sponge"
+ },
+ "KP05": {
+  "status": "NO_EPISODE",
+  "ep": "The Krusty Sponge"
+ },
+ "SS03": {
+  "status": "NO_EPISODE",
+  "ep": "Sweet and Sour Squid"
+ },
+ "SS04": {
+  "status": "NO_EPISODE",
+  "ep": "Sweet and Sour Squid"
+ },
+ "GS03": {
+  "status": "NO_EPISODE",
+  "ep": "Growth Spout"
+ },
+ "GS04": {
+  "status": "NO_EPISODE",
+  "ep": "Growth Spout"
+ },
+ "GS05": {
+  "status": "NO_EPISODE",
+  "ep": "Growth Spout"
+ },
+ "GS06": {
+  "status": "NO_EPISODE",
+  "ep": "Growth Spout"
+ },
+ "CC12": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC13": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "CC14": {
+  "status": "NO_EPISODE",
+  "ep": "Call the Cops"
+ },
+ "SP03": {
+  "ep": "The Smoking Peanut",
+  "speaker": "SpongeBob",
+  "script": "I am the one who threw the peanut!",
+  "heard": "I am the one who threw the peanut.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 656.14,
+  "ep_end": 658.02,
+  "disc": "discs/S2_D2.mp4",
+  "disc_start": 5386.14,
+  "disc_end": 5388.02,
+  "strip": "frames/SP03.jpg"
+ },
+ "SP04": {
+  "ep": "The Smoking Peanut",
+  "speaker": "Zoo worker #1",
+  "script": "Mr. Krabs has stolen a very important item from the oyster.",
+  "heard": "Mr. Krabs has stolen a very important item from the oyster.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 688.48,
+  "ep_end": 692.62,
+  "disc": "discs/S2_D2.mp4",
+  "disc_start": 5418.48,
+  "disc_end": 5422.62,
+  "strip": "frames/SP04.jpg"
+ },
+ "SD03": {
+  "status": "NO_EPISODE",
+  "ep": "Squid Defense"
+ }
+}
