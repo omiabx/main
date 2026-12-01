@@ -1,198 +1,432 @@
 {
  "V01": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Slammer",
-  "desc": "Red-paint graffiti about Krabs on the Krusty Krab"
+  "desc": "Red-paint graffiti about Krabs on the Krusty Krab",
+  "anchor_score": 100.0,
+  "t": 94.62,
+  "range": [
+   94.62,
+   101.62
+  ]
  },
  "V02": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Slammer",
-  "desc": "Cop cuffs Plankton mid-laugh"
+  "desc": "Cop cuffs Plankton mid-laugh",
+  "anchor_score": 100.0,
+  "t": 112.26,
+  "range": [
+   107.26,
+   113.26
+  ]
  },
  "V03": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Slammer",
-  "desc": "Jail shown overcrowded with criminals"
+  "desc": "Jail shown overcrowded with criminals",
+  "anchor_score": 72.22222222222221,
+  "t": 138.26,
+  "range": [
+   138.26,
+   143.26
+  ]
  },
  "V04": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Slammer",
-  "desc": "Handshake / money deal with officer"
+  "desc": "Handshake / money deal with officer",
+  "anchor_score": 80.0,
+  "t": 166.14,
+  "range": [
+   163.14,
+   170.14
+  ]
  },
  "V05": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Slammer",
-  "desc": "Prison truck drops off prisoners"
+  "desc": "Prison truck drops off prisoners",
+  "anchor_score": 100.0,
+  "t": 329.4,
+  "range": [
+   324.4,
+   330.4
+  ]
  },
  "V06": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Slammer",
-  "desc": "Cash handed to Krabs"
+  "desc": "Cash handed to Krabs",
+  "anchor_score": 100.0,
+  "t": 320.3,
+  "range": [
+   320.3,
+   325.3
+  ]
  },
  "V07": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Slammer",
-  "desc": "Prison Patty box shown to customers"
+  "desc": "Prison Patty box shown to customers",
+  "anchor_score": 100.0,
+  "t": 376.02,
+  "range": [
+   376.02,
+   385.02
+  ]
  },
  "V08": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Slammer",
-  "desc": "Release form"
+  "desc": "Release form",
+  "anchor_score": 100.0,
+  "t": 490.1,
+  "range": [
+   487.1,
+   492.1
+  ]
  },
  "V09": {
-  "found": false,
+  "found": true,
   "ep": "Someone's in the Kitchen with Sandy",
-  "desc": "Sandy showers; fur pelt taken off"
+  "desc": "Sandy showers; fur pelt taken off",
+  "anchor_score": 100.0,
+  "t": 124.0,
+  "range": [
+   124.0,
+   134.0
+  ]
  },
  "V10": {
-  "found": false,
+  "found": true,
   "ep": "Someone's in the Kitchen with Sandy",
-  "desc": "Fur hanging on hook; Plankton sees it"
+  "desc": "Fur hanging on hook; Plankton sees it",
+  "anchor_score": 100.0,
+  "t": 168.88,
+  "range": [
+   165.88,
+   171.88
+  ]
  },
  "V11": {
-  "found": false,
+  "found": true,
   "ep": "Someone's in the Kitchen with Sandy",
-  "desc": "Plankton wearing Sandy's fur"
+  "desc": "Plankton wearing Sandy's fur",
+  "anchor_score": 100.0,
+  "t": 310.34,
+  "range": [
+   308.34,
+   312.34
+  ]
  },
  "V12": {
-  "found": false,
+  "found": true,
   "ep": "Someone's in the Kitchen with Sandy",
-  "desc": "Handcuff on Sandy"
+  "desc": "Handcuff on Sandy",
+  "anchor_score": 100.0,
+  "t": 698.98,
+  "range": [
+   698.98,
+   704.98
+  ]
  },
  "V13": {
-  "found": false,
+  "found": true,
   "ep": "Someone's in the Kitchen with Sandy",
-  "desc": "Episode ending: does anything happen to Plankton?"
+  "desc": "Episode ending: does anything happen to Plankton?",
+  "anchor_score": 100.0,
+  "t": 704.96,
+  "range": [
+   705.96,
+   729.96
+  ]
  },
  "V14": {
-  "found": false,
+  "found": true,
   "ep": "Doing Time",
-  "desc": "Sock on head inside bank"
+  "desc": "Sock on head inside bank",
+  "anchor_score": 93.87755102040816,
+  "t": 301.1,
+  "range": [
+   299.1,
+   303.1
+  ]
  },
  "V15": {
-  "found": false,
+  "found": true,
   "ep": "Doing Time",
-  "desc": "Crash aftermath, police arrive"
+  "desc": "Crash aftermath, police arrive",
+  "anchor_score": 100.0,
+  "t": 174.94,
+  "range": [
+   171.94,
+   175.94
+  ]
  },
  "V16": {
-  "found": false,
+  "found": true,
   "ep": "Driven to Tears",
-  "desc": "License torn and thrown out window; cop sees it"
+  "desc": "License torn and thrown out window; cop sees it",
+  "anchor_score": 100.0,
+  "t": 583.48,
+  "range": [
+   576.48,
+   583.48
+  ]
  },
  "V17": {
-  "found": false,
+  "found": true,
   "ep": "Driven to Tears",
-  "desc": "Cliff into jail lot, courtroom"
+  "desc": "Cliff into jail lot, courtroom",
+  "anchor_score": 100.0,
+  "t": 625.8,
+  "range": [
+   616.8,
+   625.8
+  ]
  },
  "V18": {
-  "found": false,
+  "found": true,
   "ep": "Driven to Tears",
-  "desc": "SpongeBob released smiling"
+  "desc": "SpongeBob released smiling",
+  "anchor_score": 100.0,
+  "t": 657.1,
+  "range": [
+   657.1,
+   669.1
+  ]
  },
  "V19": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Sponge",
-  "desc": "Jury yellow with green spots"
+  "desc": "Jury yellow with green spots",
+  "anchor_score": 100.0,
+  "t": 594.9,
+  "range": [
+   590.9,
+   595.9
+  ]
  },
  "V20": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Sponge",
-  "desc": "SpongeBob gavel"
+  "desc": "SpongeBob gavel",
+  "anchor_score": 78.78787878787878,
+  "t": 436.7,
+  "range": [
+   431.7,
+   436.7
+  ]
  },
  "V21": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Sponge",
-  "desc": "Squidward in costume pulling judge on train, whip"
+  "desc": "Squidward in costume pulling judge on train, whip",
+  "anchor_score": 59.09090909090908,
+  "t": 240.12,
+  "range": [
+   228.12,
+   242.12
+  ]
  },
  "V22": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Sponge",
-  "desc": "Yellow patties / sick customers"
+  "desc": "Yellow patties / sick customers",
+  "anchor_score": 90.0,
+  "t": 561.42,
+  "range": [
+   555.42,
+   563.42
+  ]
  },
  "V23": {
-  "found": false,
+  "found": true,
   "ep": "SpongeBob Meets the Strangler",
-  "desc": "Empty cuffs in squad car"
+  "desc": "Empty cuffs in squad car",
+  "anchor_score": 100.0,
+  "t": 179.41,
+  "range": [
+   175.41,
+   180.41
+  ]
  },
  "V24": {
-  "found": false,
+  "found": true,
   "ep": "Call the Cops",
-  "desc": "Little girl's cookie stand"
+  "desc": "Little girl's cookie stand",
+  "anchor_score": 100.0,
+  "t": 344.22,
+  "range": [
+   344.22,
+   348.22
+  ]
  },
  "V25": {
-  "found": false,
+  "found": true,
   "ep": "Call the Cops",
-  "desc": "Patrick covered in ice cream; key from belly button"
+  "desc": "Patrick covered in ice cream; key from belly button",
+  "anchor_score": 96.15384615384616,
+  "t": 225.88,
+  "range": [
+   223.88,
+   239.88
+  ]
  },
  "V26": {
-  "found": false,
+  "found": true,
   "ep": "Call the Cops",
-  "desc": "Everyone in same cell"
+  "desc": "Everyone in same cell",
+  "anchor_score": 58.82352941176471,
+  "t": 443.22,
+  "range": [
+   431.22,
+   445.22
+  ]
  },
  "V27": {
-  "found": false,
+  "found": true,
   "ep": "Growth Spout",
-  "desc": "Krabs with sack, cop"
+  "desc": "Krabs with sack, cop",
+  "anchor_score": 66.66666666666667,
+  "t": 373.04,
+  "range": [
+   366.04,
+   373.04
+  ]
  },
  "V28": {
-  "found": false,
+  "found": true,
   "ep": "Growth Spout",
-  "desc": "Police drop Krabs at home"
+  "desc": "Police drop Krabs at home",
+  "anchor_score": 100.0,
+  "t": 382.06,
+  "range": [
+   377.06,
+   383.06
+  ]
  },
  "V29": {
-  "found": false,
+  "found": true,
   "ep": "Growth Spout",
-  "desc": "Tooth handed over"
+  "desc": "Tooth handed over",
+  "anchor_score": 100.0,
+  "t": 481.86,
+  "range": [
+   481.86,
+   487.86
+  ]
  },
  "V30": {
-  "found": false,
+  "found": true,
   "ep": "Sweet and Sour Squid",
-  "desc": "Krabs claw over SpongeBob's mouth"
+  "desc": "Krabs claw over SpongeBob's mouth",
+  "anchor_score": 100.0,
+  "t": 590.74,
+  "range": [
+   587.74,
+   591.74
+  ]
  },
  "V31": {
-  "found": false,
+  "found": true,
   "ep": "Patty Caper",
-  "desc": "Krabs confesses; cuffed"
+  "desc": "Krabs confesses; cuffed",
+  "anchor_score": 100.0,
+  "t": 667.2,
+  "range": [
+   665.2,
+   673.2
+  ]
  },
  "V33": {
-  "found": false,
+  "found": true,
   "ep": "Ditchin'",
-  "desc": "Mrs. Puff cuffed"
+  "desc": "Mrs. Puff cuffed",
+  "anchor_score": 100.0,
+  "t": 583.86,
+  "range": [
+   579.86,
+   584.86
+  ]
  },
  "V34": {
-  "found": false,
+  "found": true,
   "ep": "Potato Puff",
-  "desc": "Fins out, cuffed; then cell"
+  "desc": "Fins out, cuffed; then cell",
+  "anchor_score": 58.06451612903225,
+  "t": 337.08,
+  "range": [
+   336.08,
+   341.08
+  ]
  },
  "V35": {
-  "found": false,
+  "found": true,
   "ep": "Good Ol' Whatshisname",
-  "desc": "Wallet tug of war, cop"
+  "desc": "Wallet tug of war, cop",
+  "anchor_score": 100.0,
+  "t": 405.58,
+  "range": [
+   403.58,
+   409.58
+  ]
  },
  "V36": {
-  "found": false,
+  "found": true,
   "ep": "Good Ol' Whatshisname",
-  "desc": "Squidward in cell with calendar"
+  "desc": "Squidward in cell with calendar",
+  "anchor_score": 100.0,
+  "t": 458.62,
+  "range": [
+   456.62,
+   459.62
+  ]
  },
  "V37": {
-  "found": false,
+  "found": true,
   "ep": "Doing Time",
-  "desc": "Mrs. Puff in prison uniform"
+  "desc": "Mrs. Puff in prison uniform",
+  "anchor_score": 100.0,
+  "t": 187.44,
+  "range": [
+   184.44,
+   188.44
+  ]
  },
  "V38": {
-  "found": false,
+  "found": true,
   "ep": "Summer Job",
-  "desc": "Mrs. Puff cuffed"
+  "desc": "Mrs. Puff cuffed",
+  "anchor_score": 96.55172413793103,
+  "t": 561.96,
+  "range": [
+   560.96,
+   565.96
+  ]
  },
  "V39": {
-  "found": false,
+  "found": true,
   "ep": "Oral Report",
-  "desc": "Mrs. Puff cuffed / police car"
+  "desc": "Mrs. Puff cuffed / police car",
+  "anchor_score": 78.78787878787878,
+  "t": 680.96,
+  "range": [
+   680.96,
+   685.96
+  ]
  },
  "V40": {
-  "found": false,
+  "found": true,
   "ep": "Bumper to Bumper",
-  "desc": "Mrs. Puff cuffed"
+  "desc": "Mrs. Puff cuffed",
+  "anchor_score": 100.0,
+  "t": 565.12,
+  "range": [
+   564.12,
+   569.12
+  ]
  },
  "V41": {
   "found": false,
@@ -200,39 +434,81 @@
   "desc": "Plankton cuffed (escapes)"
  },
  "V42": {
-  "found": false,
+  "found": true,
   "ep": "Krabby Road",
-  "desc": "Max-security cell"
+  "desc": "Max-security cell",
+  "anchor_score": 53.333333333333336,
+  "t": 37.02,
+  "range": [
+   37.02,
+   44.02
+  ]
  },
  "V43": {
-  "found": false,
+  "found": true,
   "ep": "Sweet and Sour Squid",
-  "desc": "Plankton put in police car"
+  "desc": "Plankton put in police car",
+  "anchor_score": 100.0,
+  "t": 593.02,
+  "range": [
+   592.02,
+   597.02
+  ]
  },
  "V44": {
-  "found": false,
+  "found": true,
   "ep": "Fiasco!",
-  "desc": "Plankton locked in jail"
+  "desc": "Plankton locked in jail",
+  "anchor_score": 96.0,
+  "t": 647.74,
+  "range": [
+   644.74,
+   648.74
+  ]
  },
  "V45": {
-  "found": false,
+  "found": true,
   "ep": "Jailbreak!",
-  "desc": "Plankton in prison"
+  "desc": "Plankton in prison",
+  "anchor_score": 62.5,
+  "t": 154.3,
+  "range": [
+   154.3,
+   163.3
+  ]
  },
  "V46": {
-  "found": false,
+  "found": true,
   "ep": "Call the Cops",
-  "desc": "Officer cuffs Plankton"
+  "desc": "Officer cuffs Plankton",
+  "anchor_score": 100.0,
+  "t": 90.8,
+  "range": [
+   90.8,
+   93.8
+  ]
  },
  "V47": {
-  "found": false,
+  "found": true,
   "ep": "Professor Squidward",
-  "desc": "Squidward cuffed"
+  "desc": "Squidward cuffed",
+  "anchor_score": 55.319148936170215,
+  "t": 470.04,
+  "range": [
+   470.04,
+   475.04
+  ]
  },
  "V48": {
-  "found": false,
+  "found": true,
   "ep": "The Krusty Slammer",
-  "desc": "Plankton slips out of cuffs"
+  "desc": "Plankton slips out of cuffs",
+  "anchor_score": 86.36363636363636,
+  "t": 153.28,
+  "range": [
+   152.28,
+   156.28
+  ]
  },
  "V49": {
   "found": true,
@@ -257,8 +533,25 @@
   ]
  },
  "V52": {
-  "found": false,
+  "found": true,
   "ep": "Summer Job",
-  "desc": "Mrs. Puff crashes into Krusty Krab"
+  "desc": "Mrs. Puff crashes into Krusty Krab",
+  "anchor_score": 100.0,
+  "t": 120.0,
+  "range": [
+   116.0,
+   121.0
+  ]
+ },
+ "V50": {
+  "found": true,
+  "ep": "No Free Rides",
+  "desc": "Ski mask removed, crash into police car",
+  "anchor_score": 63.63636363636363,
+  "t": 452.7,
+  "range": [
+   450.7,
+   462.7
+  ]
  }
 }

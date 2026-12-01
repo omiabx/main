@@ -1,103 +1,408 @@
 {
  "KS01": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Plankton",
+  "script": "Arrest? For what? I didn't even steal anything this time.",
+  "heard": "Arrest? For what? I didn't even steal anything this time!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 112.58,
+  "ep_end": 116.68,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 2812.58,
+  "disc_end": 2816.68,
+  "strip": "frames/KS01.jpg"
  },
  "KS02": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Mr. Krabs",
+  "script": "Vandalism's a crime too. You've been caught red-handed, Plankton.",
+  "heard": "vandalism's a crime too. You've been caught red -handed, Plankton.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 116.96,
+  "ep_end": 121.58,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 2816.96,
+  "disc_end": 2821.58,
+  "strip": "frames/KS02.jpg"
  },
  "KS03": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Lady officer",
+  "script": "Oh no, the prison is full! Looks like we'll just have to set you free.",
+  "heard": "Oh no, the prison is full! Looks like we'll just have to set you free!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 137.1,
+  "ep_end": 142.94,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 2837.1,
+  "disc_end": 2842.94,
+  "strip": "frames/KS03.jpg"
  },
  "KS04": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Mr. Krabs",
+  "script": "Free?! But he's a criminal!",
+  "heard": "these criminals",
+  "score": 66.66666666666667,
+  "diff": [
+   "replace: script 'free but he's a criminal' / audio 'these criminals'"
+  ],
+  "status": "CHECK",
+  "ep_start": 683.98,
+  "ep_end": 684.44,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 3383.98,
+  "disc_end": 3384.44,
+  "strip": "frames/KS04.jpg"
  },
  "KS05": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Lady officer",
+  "script": "Well, you know what they say. Don't stop the crime if you can't enforce the time.",
+  "heard": "Well, you know what they say. Don't stop the crime if you can't enforce the time.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 146.52,
+  "ep_end": 150.84,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 2846.52,
+  "disc_end": 2850.84,
+  "strip": "frames/KS05.jpg"
  },
  "KS06": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Plankton",
+  "script": "Eat it, Krabs! I'm off to re-offend.",
+  "heard": "Eat it, Krabs! I'm off to reoffend!",
+  "score": 98.46153846153847,
+  "diff": [
+   "replace: script 're offend' / audio 'reoffend'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 152.02,
+  "ep_end": 154.98,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 2852.02,
+  "disc_end": 2854.98,
+  "strip": "frames/KS06.jpg"
  },
  "KS07": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Lady officer",
+  "script": "It's a shame that there's no other place in Bikini Bottom to hold our extra criminals. 'Cause we'd give that place a lot of money.",
+  "heard": "It's a shame that there's no other place in Bikini Bottom to hold our extra criminals, because we'd give that place a lot of money.",
+  "score": 98.83268482490273,
+  "diff": [
+   "replace: script ''cause' / audio 'because'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 155.76,
+  "ep_end": 163.1,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 2855.76,
+  "disc_end": 2863.1,
+  "strip": "frames/KS07.jpg"
  },
  "KS08": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Mr. Krabs",
+  "script": "He is. The Krusty Krab is a prison now.",
+  "heard": "He is! The Krusty Krab is in prison now!",
+  "score": 96.0,
+  "diff": [
+   "replace: script 'a' / audio 'in'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 216.76,
+  "ep_end": 220.8,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 2916.76,
+  "disc_end": 2920.8,
+  "strip": "frames/KS08.jpg"
  },
  "KS09": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Squidward",
+  "script": "Oh, big deal. I've been a prisoner here for years.",
+  "heard": "Oh, big deal. I've been a prisoner here for years.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 228.24,
+  "ep_end": 231.72,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 2928.24,
+  "disc_end": 2931.72,
+  "strip": "frames/KS09.jpg"
  },
  "KS10": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Lady officer",
+  "script": "Yup, more money for more prisoners.",
+  "heard": "Yep. More money for more prisoners.",
+  "score": 96.96969696969697,
+  "diff": [
+   "replace: script 'yup' / audio 'yep'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 320.06,
+  "ep_end": 322.6,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 3020.06,
+  "disc_end": 3022.6,
+  "strip": "frames/KS10.jpg"
  },
  "KS11": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Prisoner #1",
+  "script": "Aye, the Krusty Krab. I used to eat here.",
+  "heard": "ate a Krusty Krab! I used to eat here!",
+  "score": 91.89189189189189,
+  "diff": [
+   "replace: script 'aye the' / audio 'ate a'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 327.88,
+  "ep_end": 330.64,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 3027.88,
+  "disc_end": 3030.64,
+  "strip": "frames/KS11.jpg"
  },
  "KS12": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Prisoner #2",
+  "script": "What a coincidence! I used to rob here.",
+  "heard": "What a coincidence! I used to rob here!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 331.14,
+  "ep_end": 333.96,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 3031.14,
+  "disc_end": 3033.96,
+  "strip": "frames/KS12.jpg"
  },
  "KS13": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Plankton",
+  "script": "Enjoy your Plankton-free prison, Eugene. I hope it's worth what you're paying for it.",
+  "heard": "Enjoy your Plankton -free prison, Eugene! I hope it's worth what you're paying for it.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 496.6,
+  "ep_end": 504.86,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 3196.6,
+  "disc_end": 3204.86,
+  "strip": "frames/KS13.jpg"
  },
  "KS14": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Slammer"
+  "ep": "The Krusty Slammer",
+  "speaker": "Mr. Krabs",
+  "script": "Ooh, um, well we're a prison-themed restaurant now.",
+  "heard": "Oh, um, well, we're a prison scene restaurant now.",
+  "score": 91.48936170212765,
+  "diff": [
+   "replace: script 'ooh' / audio 'oh'",
+   "replace: script 'themed' / audio 'scene'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 373.98,
+  "ep_end": 377.54,
+  "disc": "discs/PAL_242-250.mp4",
+  "disc_start": 3073.98,
+  "disc_end": 3077.54,
+  "strip": "frames/KS14.jpg"
  },
  "WN01": {
-  "status": "NO_EPISODE",
-  "ep": "Good Ol' Whatshisname"
+  "ep": "Good Ol' Whatshisname",
+  "speaker": "Incidental 118",
+  "script": "Tell it to the judge, lawbreaker.",
+  "heard": "Tell it to the judge, law -breaker.",
+  "score": 98.41269841269842,
+  "diff": [
+   "replace: script 'lawbreaker' / audio 'law breaker'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 445.58,
+  "ep_end": 448.9,
+  "disc": "discs/S5_D1.mp4",
+  "disc_start": 5245.58,
+  "disc_end": 5248.9,
+  "strip": "frames/WN01.jpg"
  },
  "WN02": {
-  "status": "NO_EPISODE",
-  "ep": "Good Ol' Whatshisname"
+  "ep": "Good Ol' Whatshisname",
+  "speaker": "Squidward",
+  "script": "Only 364 days and 9 years left until I exchange this concrete tomb for a multi-story ocean liner cruise.",
+  "heard": "Only 364 days and 9 years left until I exchange this concrete tomb for a multi -story ocean liner cruise.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 453.4,
+  "ep_end": 462.7,
+  "disc": "discs/S5_D1.mp4",
+  "disc_start": 5253.4,
+  "disc_end": 5262.7,
+  "strip": "frames/WN02.jpg"
  },
  "WN03": {
-  "status": "NO_EPISODE",
-  "ep": "Good Ol' Whatshisname"
+  "ep": "Good Ol' Whatshisname",
+  "speaker": "Squidward",
+  "script": "But-but-but, I-I-I didn't intentionally do anything wrong!",
+  "heard": "Ballyhoo but I didn't intentionally do anything wrong",
+  "score": 84.40366972477065,
+  "diff": [
+   "insert: script '' / audio 'ballyhoo'",
+   "delete: script 'but but i i' / audio ''"
+  ],
+  "status": "CLOSE",
+  "ep_start": 441.56,
+  "ep_end": 446.6,
+  "disc": "discs/S5_D1.mp4",
+  "disc_start": 5241.56,
+  "disc_end": 5246.6,
+  "strip": "frames/WN03.jpg"
  },
  "PS01": {
-  "status": "NO_EPISODE",
-  "ep": "Professor Squidward"
+  "ep": "Professor Squidward",
+  "speaker": "Officer Nat Peterson",
+  "script": "Squidward Q. Tentacles, I'm placing you under arrest for impersonating a genius.",
+  "heard": "Squidward Q. Tentacles? It is. No, I mean, uh, no!",
+  "score": 61.66666666666667,
+  "diff": [
+   "replace: script 'i'm placing you under arrest for impersonating a genius' / audio 'it is no i mean uh no'"
+  ],
+  "status": "CHECK",
+  "ep_start": 80.5,
+  "ep_end": 83.9,
+  "disc": "discs/PAL_115-120.mp4",
+  "disc_start": 7360.5,
+  "disc_end": 7363.9,
+  "strip": "frames/PS01.jpg"
  },
  "SD01": {
-  "status": "NO_EPISODE",
-  "ep": "Squid Defense"
+  "ep": "Squid Defense",
+  "speaker": "Squidward",
+  "script": "Okay, already! I get it! What? Wait a second. Am I under arrest?",
+  "heard": "OK, already I get it. What? Wait a second. Am I under arrest?",
+  "score": 98.24561403508771,
+  "diff": [
+   "replace: script 'okay' / audio 'ok'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 689.0,
+  "ep_end": 693.54,
+  "disc": "discs/S9_D1.mp4",
+  "disc_start": 6619.0,
+  "disc_end": 6623.54,
+  "strip": "frames/SD01.jpg"
  },
  "SD02": {
-  "status": "NO_EPISODE",
-  "ep": "Squid Defense"
+  "ep": "Squid Defense",
+  "speaker": "Officer John",
+  "script": "You sure are! And you have the right to remain silent... or not silent.",
+  "heard": "You sure are. And you have the right to remain silent. Ahh! Or not silent.",
+  "score": 97.05882352941177,
+  "diff": [
+   "insert: script '' / audio 'ahh'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 693.9,
+  "ep_end": 700.52,
+  "disc": "discs/S9_D1.mp4",
+  "disc_start": 6623.9,
+  "disc_end": 6630.52,
+  "strip": "frames/SD02.jpg"
  },
  "SK01": {
-  "status": "NO_EPISODE",
-  "ep": "Someone's in the Kitchen with Sandy"
+  "ep": "Someone's in the Kitchen with Sandy",
+  "speaker": "Incidental 118",
+  "script": "We'll take that sicko off your hands.",
+  "heard": "We'll take that sicko off your hands.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 688.84,
+  "ep_end": 690.86,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 3318.84,
+  "disc_end": 3320.86,
+  "strip": "frames/SK01.jpg"
  },
  "SK02": {
-  "status": "NO_EPISODE",
-  "ep": "Someone's in the Kitchen with Sandy"
+  "ep": "Someone's in the Kitchen with Sandy",
+  "speaker": "Sandy",
+  "script": "Cops! Thank goodness you're here. Take this sicko away!",
+  "heard": "Cops! Thank goodness you're here! Take the sicko away!",
+  "score": 97.0873786407767,
+  "diff": [
+   "replace: script 'this' / audio 'the'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 690.64,
+  "ep_end": 695.62,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 3320.64,
+  "disc_end": 3325.62,
+  "strip": "frames/SK02.jpg"
  },
  "SK03": {
-  "status": "NO_EPISODE",
-  "ep": "Someone's in the Kitchen with Sandy"
+  "ep": "Someone's in the Kitchen with Sandy",
+  "speaker": "Incidental 118",
+  "script": "Actually, we're referring to you, ma'am. Public nudity is against the law in this county.",
+  "heard": "Actually, we're referring to you ma 'am public nudity is against the law in this county,",
+  "score": 99.41520467836258,
+  "diff": [
+   "replace: script 'ma'am' / audio 'ma 'am'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 695.36,
+  "ep_end": 701.56,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 3325.36,
+  "disc_end": 3331.56,
+  "strip": "frames/SK03.jpg"
  },
  "SK04": {
-  "status": "NO_EPISODE",
-  "ep": "Someone's in the Kitchen with Sandy"
+  "ep": "Someone's in the Kitchen with Sandy",
+  "speaker": "Incidental 118",
+  "script": "But don't fret. You'll look just fine in prison orange.",
+  "heard": "but don't fret you'll look just fine in prison orange",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 701.48,
+  "ep_end": 706.32,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 3331.48,
+  "disc_end": 3336.32,
+  "strip": "frames/SK04.jpg"
  },
  "SK05": {
-  "status": "NO_EPISODE",
-  "ep": "Someone's in the Kitchen with Sandy"
+  "ep": "Someone's in the Kitchen with Sandy",
+  "speaker": "Sandy",
+  "script": "Some low-life varmint stole my things and broke into my home! My home!",
+  "heard": "Some low -life varmint stole my things and broke into my home. My home!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 221.22,
+  "ep_end": 226.76,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 2851.22,
+  "disc_end": 2856.76,
+  "strip": "frames/SK05.jpg"
  },
  "SP01": {
   "ep": "The Smoking Peanut",
@@ -130,92 +435,346 @@
   "strip": "frames/SP02.jpg"
  },
  "CC01": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Incidental 118D",
+  "script": "You're under arrest!",
+  "heard": "You're under arrest",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 357.94,
+  "ep_end": 358.66,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 2987.94,
+  "disc_end": 2988.66,
+  "strip": "frames/CC01.jpg"
  },
  "CC02": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Plankton",
+  "script": "But I'm innocent!",
+  "heard": "But I'm innocent!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 88.36,
+  "ep_end": 90.52,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 2718.36,
+  "disc_end": 2720.52,
+  "strip": "frames/CC02.jpg"
  },
  "CC03": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Incidental 118D",
+  "script": "No one is innocent!",
+  "heard": "No one is innocent!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 91.34,
+  "ep_end": 93.14,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 2721.34,
+  "disc_end": 2723.14,
+  "strip": "frames/CC03.jpg"
  },
  "CC04": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Plankton",
+  "script": "Whoa. Things got dark fast.",
+  "heard": "Whoa, things got dark fast.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 93.9,
+  "ep_end": 96.3,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 2723.9,
+  "disc_end": 2726.3,
+  "strip": "frames/CC04.jpg"
  },
  "CC05": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Incidental 118D",
+  "script": "Well, now it's evidence.",
+  "heard": "Well, now it's EVIDENCE!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 122.76,
+  "ep_end": 126.86,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 2752.76,
+  "disc_end": 2756.86,
+  "strip": "frames/CC05.jpg"
  },
  "CC06": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Incidental 118D",
+  "script": "One too many Goofy Goobers again, eh, Patrick?",
+  "heard": "One too many goofy goobers again, eh, Patrick?",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 224.38,
+  "ep_end": 229.66,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 2854.38,
+  "disc_end": 2859.66,
+  "strip": "frames/CC06.jpg"
  },
  "CC07": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "SpongeBob",
+  "script": "Isn't it a crime to impersonate a police officer?",
+  "heard": "Isn't it a crime to impersonate a police officer?",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 270.28,
+  "ep_end": 272.58,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 2900.28,
+  "disc_end": 2902.58,
+  "strip": "frames/CC07.jpg"
  },
  "CC08": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Mr. Krabs",
+  "script": "We're not impersonating, boy-o. I was in the navy, and the navy is sort of like the cops...of the sea.",
+  "heard": "impersonating boy oh I was in the Navy and the Navy is sort of like the cops of the sea",
+  "score": 93.98907103825137,
+  "diff": [
+   "delete: script 'we're not' / audio ''",
+   "replace: script 'o' / audio 'oh'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 273.96,
+  "ep_end": 281.08,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 2903.96,
+  "disc_end": 2911.08,
+  "strip": "frames/CC08.jpg"
  },
  "CC09": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "SpongeBob",
+  "script": "You're under arrest for violating penal code 4968973025-D.",
+  "heard": "You're under arrest for violating penal code 4968973025D.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 357.94,
+  "ep_end": 364.76,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 2987.94,
+  "disc_end": 2994.76,
+  "strip": "frames/CC09.jpg"
  },
  "CC10": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Incidental 118A",
+  "script": "Good work, boys. You nabbed the most notorious criminal in Bikini Bottom.",
+  "heard": "Good work, boys. You nabbed the most notorious criminal in Bikini Bottom.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 408.54,
+  "ep_end": 414.44,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 3038.54,
+  "disc_end": 3044.44,
+  "strip": "frames/CC10.jpg"
  },
  "CC11": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Mr. Krabs",
+  "script": "You're going to jail! You're going to jail!",
+  "heard": "You're doing it, Jaya! You're doing it, Jaya!",
+  "score": 80.48780487804879,
+  "diff": [
+   "replace: script 'going to jail' / audio 'doing it jaya'",
+   "replace: script 'going to jail' / audio 'doing it jaya'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 105.04,
+  "ep_end": 107.84,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 2735.04,
+  "disc_end": 2737.84,
+  "strip": "frames/CC11.jpg"
  },
  "DT01": {
-  "status": "NO_EPISODE",
-  "ep": "Doing Time"
+  "ep": "Doing Time",
+  "speaker": "SpongeBob",
+  "script": "Alright, put the money in the bag!",
+  "heard": "Alright, put the money in the bag!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 299.94,
+  "ep_end": 304.44,
+  "disc": "discs/S3_D1.mp4",
+  "disc_start": 6389.94,
+  "disc_end": 6394.44,
+  "strip": "frames/DT01.jpg"
  },
  "DT02": {
-  "status": "NO_EPISODE",
-  "ep": "Doing Time"
+  "ep": "Doing Time",
+  "speaker": "Incidental 41",
+  "script": "Umm, you're facing the wrong way, sir.",
+  "heard": "Um, you're facing the wrong way, sir.",
+  "score": 98.55072463768117,
+  "diff": [
+   "replace: script 'umm' / audio 'um'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 306.28,
+  "ep_end": 309.02,
+  "disc": "discs/S3_D1.mp4",
+  "disc_start": 6396.28,
+  "disc_end": 6399.02,
+  "strip": "frames/DT02.jpg"
  },
  "DT03": {
-  "status": "NO_EPISODE",
-  "ep": "Doing Time"
+  "ep": "Doing Time",
+  "speaker": "Officer Nancy",
+  "script": "Freeze, you're under arrest!",
+  "heard": "Freeze! You're under arrest!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 176.3,
+  "ep_end": 177.8,
+  "disc": "discs/S3_D1.mp4",
+  "disc_start": 6266.3,
+  "disc_end": 6267.8,
+  "strip": "frames/DT03.jpg"
  },
  "DT04": {
-  "status": "NO_EPISODE",
-  "ep": "Doing Time"
+  "ep": "Doing Time",
+  "speaker": "Mrs. Puff",
+  "script": "Hold it, you can't arrest him! He's just a student driver!",
+  "heard": "hold it you can't arrest him he's just a student driver",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 177.96,
+  "ep_end": 182.58,
+  "disc": "discs/S3_D1.mp4",
+  "disc_start": 6267.96,
+  "disc_end": 6272.58,
+  "strip": "frames/DT04.jpg"
  },
  "DT05": {
-  "status": "NO_EPISODE",
-  "ep": "Doing Time"
+  "ep": "Doing Time",
+  "speaker": "Officer Nancy",
+  "script": "We're not talking about him!",
+  "heard": "We're not talking about him!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 182.92,
+  "ep_end": 184.74,
+  "disc": "discs/S3_D1.mp4",
+  "disc_start": 6272.92,
+  "disc_end": 6274.74,
+  "strip": "frames/DT05.jpg"
  },
  "DT06": {
-  "status": "NO_EPISODE",
-  "ep": "Doing Time"
+  "ep": "Doing Time",
+  "speaker": "Mrs. Puff",
+  "script": "But I don't belong here! It's all a big mistake!",
+  "heard": "But I don't belong here! It's all a big mistake!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 187.38,
+  "ep_end": 191.3,
+  "disc": "discs/S3_D1.mp4",
+  "disc_start": 6277.38,
+  "disc_end": 6281.3,
+  "strip": "frames/DT06.jpg"
  },
  "DT07": {
-  "status": "NO_EPISODE",
-  "ep": "Doing Time"
+  "ep": "Doing Time",
+  "speaker": "SpongeBob",
+  "script": "Mrs. Puff's in jail and it's all because of me!",
+  "heard": "Mrs. Puff's in jail and it's all because of me!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 284.88,
+  "ep_end": 287.56,
+  "disc": "discs/S3_D1.mp4",
+  "disc_start": 6374.88,
+  "disc_end": 6377.56,
+  "strip": "frames/DT07.jpg"
  },
  "DR01": {
-  "status": "NO_EPISODE",
-  "ep": "Driven to Tears"
+  "ep": "Driven to Tears",
+  "speaker": "Incidental 118",
+  "script": "Huh... litterbugs. This is why I joined the force.",
+  "heard": "Ha! Litterbugs! This is why I joined the force.",
+  "score": 96.62921348314607,
+  "diff": [
+   "replace: script 'huh' / audio 'ha'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 577.48,
+  "ep_end": 586.16,
+  "disc": "discs/S4_D4.mp4",
+  "disc_start": 1857.48,
+  "disc_end": 1866.16,
+  "strip": "frames/DR01.jpg"
  },
  "DR02": {
-  "status": "NO_EPISODE",
-  "ep": "Driven to Tears"
+  "ep": "Driven to Tears",
+  "speaker": "Incidental 23A",
+  "script": "90 days. And I hope you learned a valuable lesson about littering.",
+  "heard": "90 days, and I hope you learned a valuable lesson about littering.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 624.42,
+  "ep_end": 628.64,
+  "disc": "discs/S4_D4.mp4",
+  "disc_start": 1904.42,
+  "disc_end": 1908.64,
+  "strip": "frames/DR02.jpg"
  },
  "DR03": {
-  "status": "NO_EPISODE",
-  "ep": "Driven to Tears"
+  "ep": "Driven to Tears",
+  "speaker": "SpongeBob",
+  "script": "Patrick's innocent! I tore up Patrick's license and threw it out the window! I'm the litterbug! Take me instead!",
+  "heard": "Patrick's innocent! I tore up Patrick's license and threw it out the window! I'm the litterbug. Take me instead.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 640.08,
+  "ep_end": 646.84,
+  "disc": "discs/S4_D4.mp4",
+  "disc_start": 1920.08,
+  "disc_end": 1926.84,
+  "strip": "frames/DR03.jpg"
  },
  "DR04": {
-  "status": "NO_EPISODE",
-  "ep": "Driven to Tears"
+  "ep": "Driven to Tears",
+  "speaker": "Incidental 23A",
+  "script": "Well, considerin' there's no legal precedent... oh, what the heck. 90 days!",
+  "heard": "well considering there's no legal precedent oh what the heck 90 days",
+  "score": 98.61111111111111,
+  "diff": [
+   "replace: script 'considerin'' / audio 'considering'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 646.88,
+  "ep_end": 653.56,
+  "disc": "discs/S4_D4.mp4",
+  "disc_start": 1926.88,
+  "disc_end": 1933.56,
+  "strip": "frames/DR04.jpg"
  },
  "PP01": {
   "ep": "Party Pooper Pants",
@@ -282,28 +841,103 @@
   "strip": "frames/PP04.jpg"
  },
  "KP01": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Sponge"
+  "ep": "The Krusty Sponge",
+  "speaker": "Gene",
+  "script": "We the jury find the defendant, Eugene H. Krabs, guilty of all charges.",
+  "heard": "We, the jury, find the defendant, Eugene A. Krabs, guilty of all charges.",
+  "score": 98.50746268656717,
+  "diff": [
+   "replace: script 'h' / audio 'a'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 592.28,
+  "ep_end": 596.52,
+  "disc": "discs/S5_D2.mp4",
+  "disc_start": 4572.28,
+  "disc_end": 4576.52,
+  "strip": "frames/KP01.jpg"
  },
  "KP02": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Sponge"
+  "ep": "The Krusty Sponge",
+  "speaker": "Incidental 119",
+  "script": "Tell it to the judge, Krabs.",
+  "heard": "Tell it to the judge, Krabs!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 573.24,
+  "ep_end": 576.6,
+  "disc": "discs/S5_D2.mp4",
+  "disc_start": 4553.24,
+  "disc_end": 4556.6,
+  "strip": "frames/KP02.jpg"
  },
  "PC01": {
-  "status": "NO_EPISODE",
-  "ep": "Patty Caper"
+  "ep": "Patty Caper",
+  "speaker": "Mr. Krabs",
+  "script": "A dollar ninety nine is a lot to pay for the secret ingredient every time I get a delivery. So I s-s-s-s... uh, took it. To avoid paying, you know.",
+  "heard": "It's simple! $1 .99 is a lot to pay for the secret ingredient every time I get a delivery. So I... took it! To avoid paying, you know. I think",
+  "score": 86.52482269503547,
+  "diff": [
+   "replace: script 'a dollar' / audio 'it's simple one'",
+   "delete: script 's s s s uh' / audio ''",
+   "insert: script '' / audio 'i think'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 658.3,
+  "ep_end": 670.08,
+  "disc": "discs/PAL_101-108.mp4",
+  "disc_start": 9888.3,
+  "disc_end": 9900.08,
+  "strip": "frames/PC01.jpg"
  },
  "PC02": {
-  "status": "NO_EPISODE",
-  "ep": "Patty Caper"
+  "ep": "Patty Caper",
+  "speaker": "Judge Trout",
+  "script": "As punishment for committing the crime of grand theft, I sentence you to give away Krabby Patties for free, all day tomorrow.",
+  "heard": "as punishment for committing the crime of grand theft, I sentence you to give away Krabby Patties for free all day tomorrow.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 683.8,
+  "ep_end": 693.38,
+  "disc": "discs/PAL_101-108.mp4",
+  "disc_start": 9913.8,
+  "disc_end": 9923.38,
+  "strip": "frames/PC02.jpg"
  },
  "ML01": {
-  "status": "NO_EPISODE",
-  "ep": "The Wreck of the Mauna Loa"
+  "ep": "The Wreck of the Mauna Loa",
+  "speaker": "Incidental 118",
+  "script": "For operating a danger to public safety, I can. And I will! Honestly, I think you'll be safer in prison.",
+  "heard": "For operating a danger to public safety I can, and I will! Honestly, I think you'll be safer in prison.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 553.0,
+  "ep_end": 560.0,
+  "disc": "discs/PAL_147-152.mp4",
+  "disc_start": 5283.0,
+  "disc_end": 5290.0,
+  "strip": "frames/ML01.jpg"
  },
  "TP01": {
-  "status": "NO_EPISODE",
-  "ep": "Teacher's Pests"
+  "ep": "Teacher's Pests",
+  "speaker": "Mr. Krabs",
+  "script": "Ehh, you cause a little 300 boat pile-up, and they send you to boating school.",
+  "heard": "Hmm. You'll cause a little 300 -fold pile -up and they send you to boating school.",
+  "score": 92.48554913294798,
+  "diff": [
+   "replace: script 'ehh you' / audio 'hmm you'll'",
+   "replace: script 'boat' / audio 'fold'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 19.08,
+  "ep_end": 24.38,
+  "disc": "discs/PAL_216-224.mp4",
+  "disc_start": 8719.08,
+  "disc_end": 8724.38,
+  "strip": "frames/TP01.jpg"
  },
  "HM01": {
   "ep": "Hall Monitor",
@@ -398,40 +1032,152 @@
   "strip": "frames/NF02.jpg"
  },
  "DI01": {
-  "status": "NO_EPISODE",
-  "ep": "Ditchin'"
+  "ep": "Ditchin'",
+  "speaker": "Mrs. Puff",
+  "script": "Johnny Law finally caught up to me for ditching jury duty.",
+  "heard": "Johnny law finally caught up to me for ditching jury duty",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 583.18,
+  "ep_end": 588.06,
+  "disc": "discs/PAL_115-120.mp4",
+  "disc_start": 3963.18,
+  "disc_end": 3968.06,
+  "strip": "frames/DI01.jpg"
  },
  "SJ01": {
-  "status": "NO_EPISODE",
-  "ep": "Summer Job"
+  "ep": "Summer Job",
+  "speaker": "Mrs. Puff",
+  "script": "Oh no! Not again!",
+  "heard": "Oh no! Not again!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 120.4,
+  "ep_end": 122.16,
+  "disc": "discs/PAL_134-139.mp4",
+  "disc_start": 3500.4,
+  "disc_end": 3502.16,
+  "strip": "frames/SJ01.jpg"
  },
  "SJ02": {
-  "status": "NO_EPISODE",
-  "ep": "Summer Job"
+  "ep": "Summer Job",
+  "speaker": "Mrs. Puff",
+  "script": "No problem, officer, time by myself in the stoney lonesome is just what I need!",
+  "heard": "no problem officer time by myself in the stony lonesome is just what I need",
+  "score": 99.33774834437085,
+  "diff": [
+   "replace: script 'stoney' / audio 'stony'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 577.28,
+  "ep_end": 583.64,
+  "disc": "discs/PAL_134-139.mp4",
+  "disc_start": 3957.28,
+  "disc_end": 3963.64,
+  "strip": "frames/SJ02.jpg"
  },
  "OR01": {
-  "status": "NO_EPISODE",
-  "ep": "Oral Report"
+  "ep": "Oral Report",
+  "speaker": "Police Officer",
+  "script": "Under penal code 26-1 quote, \"The boating instructor is responsible--\"",
+  "heard": "Under penal code 26 -1, quote, the bowling instructor is responsible",
+  "score": 97.33333333333334,
+  "diff": [
+   "replace: script 'boating' / audio 'bowling'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 670.32,
+  "ep_end": 675.62,
+  "disc": "discs/S8_D1.mp4",
+  "disc_start": 6600.32,
+  "disc_end": 6605.62,
+  "strip": "frames/OR01.jpg"
  },
  "OR02": {
-  "status": "NO_EPISODE",
-  "ep": "Oral Report"
+  "ep": "Oral Report",
+  "speaker": "SpongeBob",
+  "script": "--\"for any minor delinquent actions under that teacher's care.\"",
+  "heard": "for any minor's delinquent actions under that teacher's care.\"",
+  "score": 98.30508474576271,
+  "diff": [
+   "replace: script 'minor' / audio 'minor's'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 675.64,
+  "ep_end": 678.72,
+  "disc": "discs/S8_D1.mp4",
+  "disc_start": 6605.64,
+  "disc_end": 6608.72,
+  "strip": "frames/OR02.jpg"
  },
  "OR03": {
-  "status": "NO_EPISODE",
-  "ep": "Oral Report"
+  "ep": "Oral Report",
+  "speaker": "Police Officer",
+  "script": "Unquote. I'm afraid we're gonna have to take you in, madame.",
+  "heard": "quote I'm afraid we're gonna have to take you in",
+  "score": 91.42857142857143,
+  "diff": [
+   "replace: script 'unquote' / audio 'quote'",
+   "delete: script 'madame' / audio ''"
+  ],
+  "status": "CLOSE",
+  "ep_start": 678.94,
+  "ep_end": 681.92,
+  "disc": "discs/S8_D1.mp4",
+  "disc_start": 6608.94,
+  "disc_end": 6611.92,
+  "strip": "frames/OR03.jpg"
  },
  "BB01": {
-  "status": "NO_EPISODE",
-  "ep": "Bumper to Bumper"
+  "ep": "Bumper to Bumper",
+  "speaker": "Officer",
+  "script": "Well, you crossed the county line three miles back. You, ma'am, are a parole violator, which makes this test...null and void.",
+  "heard": "Well, you crossed the county line three miles back. You, ma 'am, are a parole violator, which makes this test null and void.",
+  "score": 99.57446808510639,
+  "diff": [
+   "replace: script 'ma'am' / audio 'ma 'am'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 560.3,
+  "ep_end": 570.5,
+  "disc": "discs/S9_D1.mp4",
+  "disc_start": 5290.3,
+  "disc_end": 5300.5,
+  "strip": "frames/BB01.jpg"
  },
  "PO01": {
-  "status": "NO_EPISODE",
-  "ep": "Potato Puff"
+  "ep": "Potato Puff",
+  "speaker": "Mrs. Puff",
+  "script": "I know the drill.",
+  "heard": "knows where",
+  "score": 59.25925925925925,
+  "diff": [
+   "replace: script 'i know the drill' / audio 'knows where'"
+  ],
+  "status": "CHECK",
+  "ep_start": 545.12,
+  "ep_end": 546.48,
+  "disc": "discs/PAL_268-274.mp4",
+  "disc_start": 7295.12,
+  "disc_end": 7296.48,
+  "strip": "frames/PO01.jpg"
  },
  "MI01": {
-  "status": "NO_EPISODE",
-  "ep": "Move It or Lose It"
+  "ep": "Move It or Lose It",
+  "speaker": "Mrs. Puff",
+  "script": "No! Stay away! I can't afford to go back in the slammer!",
+  "heard": "No! Stay away! I can't afford to go back in the slammer!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 210.08,
+  "ep_end": 214.08,
+  "disc": "discs/S8_D4.mp4",
+  "disc_start": 6290.08,
+  "disc_end": 6294.08,
+  "strip": "frames/MI01.jpg"
  },
  "LC01": {
   "ep": "Life of Crime",
@@ -541,112 +1287,429 @@
   "strip": "frames/ST02.jpg"
  },
  "NP01": {
-  "status": "NO_EPISODE",
-  "ep": "Nasty Patty"
+  "ep": "Nasty Patty",
+  "speaker": "Officer Nancy",
+  "script": "Step aside. You people act like you've committed a murder.",
+  "heard": "Step aside. You people act like you've committed a murder.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 653.98,
+  "ep_end": 657.1,
+  "disc": "discs/S3_D1.mp4",
+  "disc_start": 4663.98,
+  "disc_end": 4667.1,
+  "strip": "frames/NP01.jpg"
  },
  "NP02": {
-  "status": "NO_EPISODE",
-  "ep": "Nasty Patty"
+  "ep": "Nasty Patty",
+  "speaker": "Mr. Krabs",
+  "script": "Okay! I confess! SpongeBob killed him!",
+  "heard": "Okay, I confess, SpongeBob killed him!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 659.0,
+  "ep_end": 662.32,
+  "disc": "discs/S3_D1.mp4",
+  "disc_start": 4669.0,
+  "disc_end": 4672.32,
+  "strip": "frames/NP02.jpg"
  },
  "NP03": {
-  "status": "NO_EPISODE",
-  "ep": "Nasty Patty"
+  "ep": "Nasty Patty",
+  "speaker": "SpongeBob",
+  "script": "What?! You can't pin this whole rap on me!",
+  "heard": "What?! You can't pin this whole rap on me!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 662.46,
+  "ep_end": 664.28,
+  "disc": "discs/S3_D1.mp4",
+  "disc_start": 4672.46,
+  "disc_end": 4674.28,
+  "strip": "frames/NP03.jpg"
  },
  "KR01": {
-  "status": "NO_EPISODE",
-  "ep": "Krabby Road"
+  "ep": "Krabby Road",
+  "speaker": "Police Officer",
+  "script": "Why? What he'd do? Rob a bank?",
+  "heard": "gig. We're in a band. A band,",
+  "score": 49.056603773584904,
+  "diff": [
+   "replace: script 'why what he'd do rob' / audio 'gig we're in'",
+   "replace: script 'bank' / audio 'band a band'"
+  ],
+  "status": "CHECK",
+  "ep_start": 514.84,
+  "ep_end": 517.72,
+  "disc": "discs/PAL_101-108.mp4",
+  "disc_start": 2544.84,
+  "disc_end": 2547.72,
+  "strip": "frames/KR01.jpg"
  },
  "KR02": {
-  "status": "NO_EPISODE",
-  "ep": "Krabby Road"
+  "ep": "Krabby Road",
+  "speaker": "Frank",
+  "script": "Worse! He'd tried to steal the Krabby Patty formula.",
+  "heard": "Worse, he tried to steal the Krabby Patty formula.",
+  "score": 97.95918367346938,
+  "diff": [
+   "replace: script 'he'd' / audio 'he'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 0.0,
+  "ep_end": 3.96,
+  "disc": "discs/PAL_101-108.mp4",
+  "disc_start": 2030.0,
+  "disc_end": 2033.96,
+  "strip": "frames/KR02.jpg"
  },
  "KR03": {
-  "status": "NO_EPISODE",
-  "ep": "Krabby Road"
+  "ep": "Krabby Road",
+  "speaker": "Frank",
+  "script": "Since this is your first day, I'll let you peek at our number one inmate.",
+  "heard": "Yeah, they're always after me What are you kids up to this late",
+  "score": 42.10526315789473,
+  "diff": [
+   "replace: script 'since' / audio 'yeah they're always after me what are you kids up to'",
+   "replace: script 'is your first day i'll let you peek at our number one inmate' / audio 'late'"
+  ],
+  "status": "CHECK",
+  "ep_start": 505.56,
+  "ep_end": 513.18,
+  "disc": "discs/PAL_101-108.mp4",
+  "disc_start": 2535.56,
+  "disc_end": 2543.18,
+  "strip": "frames/KR03.jpg"
  },
  "SS01": {
-  "status": "NO_EPISODE",
-  "ep": "Sweet and Sour Squid"
+  "ep": "Sweet and Sour Squid",
+  "speaker": "Mr. Krabs",
+  "script": "There, there, laddie. Just let the legal system run its course.",
+  "heard": "Hey there, laddie. Just let the legal system run its course.",
+  "score": 96.55172413793103,
+  "diff": [
+   "replace: script 'there' / audio 'hey'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 588.86,
+  "ep_end": 592.86,
+  "disc": "discs/S8_D1.mp4",
+  "disc_start": 7268.86,
+  "disc_end": 7272.86,
+  "strip": "frames/SS01.jpg"
  },
  "SS02": {
-  "status": "NO_EPISODE",
-  "ep": "Sweet and Sour Squid"
+  "ep": "Sweet and Sour Squid",
+  "speaker": "SpongeBob",
+  "script": "He's right, officer. Plankton doesn't even play clar\u2014",
+  "heard": "he's right officer plankton doesn't even play",
+  "score": 94.73684210526316,
+  "diff": [
+   "delete: script 'clar' / audio ''"
+  ],
+  "status": "CLOSE",
+  "ep_start": 586.0,
+  "ep_end": 588.12,
+  "disc": "discs/S8_D1.mp4",
+  "disc_start": 7266.0,
+  "disc_end": 7268.12,
+  "strip": "frames/SS02.jpg"
  },
  "FI01": {
-  "status": "NO_EPISODE",
-  "ep": "Fiasco!"
+  "ep": "Fiasco!",
+  "speaker": "Incidental 117",
+  "script": "Thanks for clearing this whole mess up, Mr. Krabs.",
+  "heard": "Thanks for clearing this whole mess up, Mr. Krabs.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 647.9,
+  "ep_end": 650.52,
+  "disc": "discs/S8_D3.mp4",
+  "disc_start": 3947.9,
+  "disc_end": 3950.52,
+  "strip": "frames/FI01.jpg"
  },
  "FI02": {
-  "status": "NO_EPISODE",
-  "ep": "Fiasco!"
+  "ep": "Fiasco!",
+  "speaker": "Incidental 117",
+  "script": "Well, well, well. If it isn't the art thief himself.",
+  "heard": "well well well if it isn't the art thief himself",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 628.5,
+  "ep_end": 632.5,
+  "disc": "discs/S8_D3.mp4",
+  "disc_start": 3928.5,
+  "disc_end": 3932.5,
+  "strip": "frames/FI02.jpg"
  },
  "GS01": {
-  "status": "NO_EPISODE",
-  "ep": "Growth Spout"
+  "ep": "Growth Spout",
+  "speaker": "Mr. Krabs",
+  "script": "No, if I go to prison, who's gonna feed Pearl?",
+  "heard": "Now if I go to prison, who's gonna feed Pearl?",
+  "score": 98.85057471264368,
+  "diff": [
+   "replace: script 'no' / audio 'now'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 472.22,
+  "ep_end": 475.24,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 1902.22,
+  "disc_end": 1905.24,
+  "strip": "frames/GS01.jpg"
  },
  "GS02": {
-  "status": "NO_EPISODE",
-  "ep": "Growth Spout"
+  "ep": "Growth Spout",
+  "speaker": "Squidward",
+  "script": "You'll what? You'll give me your golden tooth?",
+  "heard": "You'll what? You'll give me your golden tooth?",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 479.98,
+  "ep_end": 483.4,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 1909.98,
+  "disc_end": 1913.4,
+  "strip": "frames/GS02.jpg"
  },
  "GG01": {
   "status": "NO_EPISODE",
   "ep": "Goo Goo Gas"
  },
  "JB01": {
-  "status": "NO_EPISODE",
-  "ep": "Jailbreak!"
+  "ep": "Jailbreak!",
+  "speaker": "French Narrator",
+  "script": "Bikini Bottom Prison. Home of the worst of the worst",
+  "heard": "Bikini Bottom police force in me safe come",
+  "score": 60.215053763440864,
+  "diff": [
+   "replace: script 'prison home of the worst of the worst' / audio 'police force in me safe come'"
+  ],
+  "status": "CHECK",
+  "ep_start": 585.74,
+  "ep_end": 589.02,
+  "disc": "discs/S9_D1.mp4",
+  "disc_start": 7265.74,
+  "disc_end": 7269.02,
+  "strip": "frames/JB01.jpg"
  },
  "GN01": {
-  "status": "NO_EPISODE",
-  "ep": "Girls' Night Out"
+  "ep": "Girls' Night Out",
+  "speaker": "Plankton",
+  "script": "If I wasn't on probation, I'd call the cops!",
+  "heard": "if I wasn't on probation I'd call the cops",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 131.52,
+  "ep_end": 135.04,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 8831.52,
+  "disc_end": 8835.04,
+  "strip": "frames/GN01.jpg"
  },
  "KP03": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Sponge"
+  "ep": "The Krusty Sponge",
+  "speaker": "Judge Horace",
+  "script": "Oh, why, yes. It's my prized possession. I am a huge SpongeBob fan.",
+  "heard": "to work, SpongeBob! I'll be in me SpongeBob if you SpongeBob me! Ha!",
+  "score": 52.38095238095239,
+  "diff": [
+   "replace: script 'oh why yes it's my prized possession i am a huge' / audio 'to work'",
+   "replace: script 'fan' / audio 'i'll be in me spongebob if you spongebob me ha'"
+  ],
+  "status": "CHECK",
+  "ep_start": 435.24,
+  "ep_end": 443.58,
+  "disc": "discs/S5_D2.mp4",
+  "disc_start": 4415.24,
+  "disc_end": 4423.58,
+  "strip": "frames/KP03.jpg"
  },
  "KP04": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Sponge"
+  "ep": "The Krusty Sponge",
+  "speaker": "Mr. Krabs",
+  "script": "Permission to approach the bench, your honor!",
+  "heard": "we send him down the river? No, your honor.",
+  "score": 57.831325301204814,
+  "diff": [
+   "replace: script 'permission to approach' / audio 'we send him down'",
+   "replace: script 'bench' / audio 'river no'"
+  ],
+  "status": "CHECK",
+  "ep_start": 600.68,
+  "ep_end": 604.08,
+  "disc": "discs/S5_D2.mp4",
+  "disc_start": 4580.68,
+  "disc_end": 4584.08,
+  "strip": "frames/KP04.jpg"
  },
  "KP05": {
-  "status": "NO_EPISODE",
-  "ep": "The Krusty Sponge"
+  "ep": "The Krusty Sponge",
+  "speaker": "Mr. Krabs",
+  "script": "I love a happy ending.",
+  "heard": "wait! However, at the end",
+  "score": 59.09090909090908,
+  "diff": [
+   "replace: script 'i love a happy ending' / audio 'wait however at the end'"
+  ],
+  "status": "CHECK",
+  "ep_start": 239.96,
+  "ep_end": 241.7,
+  "disc": "discs/S5_D2.mp4",
+  "disc_start": 4219.96,
+  "disc_end": 4221.7,
+  "strip": "frames/KP05.jpg"
  },
  "SS03": {
-  "status": "NO_EPISODE",
-  "ep": "Sweet and Sour Squid"
+  "ep": "Sweet and Sour Squid",
+  "speaker": "Police fish #1",
+  "script": "We've received hundreds of reports of an excruciating musical disturbance and you're the only one holding an instrument.",
+  "heard": "we've received hundreds of reports of an excruciating musical disturbance, and you're the only one holding an instrument",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 577.02,
+  "ep_end": 582.4,
+  "disc": "discs/S8_D1.mp4",
+  "disc_start": 7257.02,
+  "disc_end": 7262.4,
+  "strip": "frames/SS03.jpg"
  },
  "SS04": {
-  "status": "NO_EPISODE",
-  "ep": "Sweet and Sour Squid"
+  "ep": "Sweet and Sour Squid",
+  "speaker": "Plankton",
+  "script": "Wait a minute, I've never seen this instrument before in my life.",
+  "heard": "wait a minute I've never seen this instrument before in my life",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 582.36,
+  "ep_end": 586.02,
+  "disc": "discs/S8_D1.mp4",
+  "disc_start": 7262.36,
+  "disc_end": 7266.02,
+  "strip": "frames/SS04.jpg"
  },
  "GS03": {
-  "status": "NO_EPISODE",
-  "ep": "Growth Spout"
+  "ep": "Growth Spout",
+  "speaker": "Mr. Krabs",
+  "script": "It's, uh... I'm, uh, practicing to be Santy Claws for the holidays.",
+  "heard": "It's, uh, I'm practicing to be Sandy Claws for the holidays.",
+  "score": 95.72649572649573,
+  "diff": [
+   "delete: script 'uh' / audio ''",
+   "replace: script 'santy' / audio 'sandy'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 369.8,
+  "ep_end": 375.62,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 1799.8,
+  "disc_end": 1805.62,
+  "strip": "frames/GS03.jpg"
  },
  "GS04": {
-  "status": "NO_EPISODE",
-  "ep": "Growth Spout"
+  "ep": "Growth Spout",
+  "speaker": "Officer",
+  "script": "Okay, you have a safe night now.",
+  "heard": "Okay, you have a safe night now.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 381.6,
+  "ep_end": 383.18,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 1811.6,
+  "disc_end": 1813.18,
+  "strip": "frames/GS04.jpg"
  },
  "GS05": {
-  "status": "NO_EPISODE",
-  "ep": "Growth Spout"
+  "ep": "Growth Spout",
+  "speaker": "Squidward",
+  "script": "Not so fast! That crab is a food thief!",
+  "heard": "Not so fast. That crab is a food thief.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 443.84,
+  "ep_end": 448.2,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 1873.84,
+  "disc_end": 1878.2,
+  "strip": "frames/GS05.jpg"
  },
  "GS06": {
-  "status": "NO_EPISODE",
-  "ep": "Growth Spout"
+  "ep": "Growth Spout",
+  "speaker": "Officer",
+  "script": "Be seeing you in a couple months. Happy Holidays.",
+  "heard": "seen you in a couple months. Happy holidays.",
+  "score": 94.3820224719101,
+  "diff": [
+   "replace: script 'be seeing' / audio 'seen'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 384.84,
+  "ep_end": 387.9,
+  "disc": "discs/PAL_127-133.mp4",
+  "disc_start": 1814.84,
+  "disc_end": 1817.9,
+  "strip": "frames/GS06.jpg"
  },
  "CC12": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Incidental 118A",
+  "script": "I don't know what you two are doing, but it looks illegal.",
+  "heard": "I don't know what you two are doing, but it looks illegal.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 666.04,
+  "ep_end": 669.62,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 3296.04,
+  "disc_end": 3299.62,
+  "strip": "frames/CC12.jpg"
  },
  "CC13": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "Incidental 118A",
+  "script": "Zip it, kid! I get it. You're a criminal mastermind.",
+  "heard": "Zip it, kid. I get it, you're a criminal mastermind.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 681.88,
+  "ep_end": 685.14,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 3311.88,
+  "disc_end": 3315.14,
+  "strip": "frames/CC13.jpg"
  },
  "CC14": {
-  "status": "NO_EPISODE",
-  "ep": "Call the Cops"
+  "ep": "Call the Cops",
+  "speaker": "SpongeBob",
+  "script": "Guilty! Yay!",
+  "heard": "guys. Okay,",
+  "score": 63.1578947368421,
+  "diff": [
+   "replace: script 'guilty yay' / audio 'guys okay'"
+  ],
+  "status": "CHECK",
+  "ep_start": 443.24,
+  "ep_end": 447.78,
+  "disc": "discs/PAL_234-241.mp4",
+  "disc_start": 3073.24,
+  "disc_end": 3077.78,
+  "strip": "frames/CC14.jpg"
  },
  "SP03": {
   "ep": "The Smoking Peanut",
@@ -679,7 +1742,18 @@
   "strip": "frames/SP04.jpg"
  },
  "SD03": {
-  "status": "NO_EPISODE",
-  "ep": "Squid Defense"
+  "ep": "Squid Defense",
+  "speaker": "Man",
+  "script": "I was just trying to give you back your groceries you dropped!",
+  "heard": "I was just trying to give you back your groceries you dropped!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 642.08,
+  "ep_end": 644.84,
+  "disc": "discs/S9_D1.mp4",
+  "disc_start": 6572.08,
+  "disc_end": 6574.84,
+  "strip": "frames/SD03.jpg"
  }
 }

@@ -4,3 +4,70 @@ PP03 EXACT 100  heard: All night in the stony lonesome, in a bunny outfit,
 PP04 CLOSE 97  heard: boy for a second there I thought I was gonna be arrested for breaking into my own house what an ironic twist that would have been
 ST01 EXACT 100  heard: Oh, yeah, he's going to jail for a long time.
 ST02 EXACT 100  heard: oops not again
+DT01 EXACT 100  heard: Alright, put the money in the bag!
+DT02 CLOSE 99  heard: Um, you're facing the wrong way, sir.
+DT03 EXACT 100  heard: Freeze! You're under arrest!
+DT04 EXACT 100  heard: hold it you can't arrest him he's just a student driver
+DT05 EXACT 100  heard: We're not talking about him!
+DT06 EXACT 100  heard: But I don't belong here! It's all a big mistake!
+DT07 EXACT 100  heard: Mrs. Puff's in jail and it's all because of me!
+DR01 CLOSE 97  heard: Ha! Litterbugs! This is why I joined the force.
+DR02 EXACT 100  heard: 90 days, and I hope you learned a valuable lesson about littering.
+DR03 EXACT 100  heard: Patrick's innocent! I tore up Patrick's license and threw it out the window! I'm the litterbug. Take me instead.
+DR04 CLOSE 99  heard: well considering there's no legal precedent oh what the heck 90 days
+KP01 CLOSE 99  heard: We, the jury, find the defendant, Eugene A. Krabs, guilty of all charges.
+KP02 EXACT 100  heard: Tell it to the judge, Krabs!
+NP01 EXACT 100  heard: Step aside. You people act like you've committed a murder.
+NP02 EXACT 100  heard: Okay, I confess, SpongeBob killed him!
+NP03 EXACT 100  heard: What?! You can't pin this whole rap on me!
+KP03 CHECK 52  heard: to work, SpongeBob! I'll be in me SpongeBob if you SpongeBob me! Ha!
+KP04 CHECK 58  heard: we send him down the river? No, your honor.
+KP05 CHECK 59  heard: wait! However, at the end
+OR01 CLOSE 97  heard: Under penal code 26 -1, quote, the bowling instructor is responsible
+OR02 CLOSE 98  heard: for any minor's delinquent actions under that teacher's care."
+OR03 CLOSE 91  heard: quote I'm afraid we're gonna have to take you in
+MI01 EXACT 100  heard: No! Stay away! I can't afford to go back in the slammer!
+SS01 CLOSE 97  heard: Hey there, laddie. Just let the legal system run its course.
+SS02 CLOSE 95  heard: he's right officer plankton doesn't even play
+SS03 EXACT 100  heard: we've received hundreds of reports of an excruciating musical disturbance, and you're the only one holding an instrument
+SS04 EXACT 100  heard: wait a minute I've never seen this instrument before in my life
+BB01 CLOSE 100  heard: Well, you crossed the county line three miles back. You, ma 'am, are a parole violator, which makes this test null and void.
+JB01 CHECK 60  heard: Bikini Bottom police force in me safe come
+PC01 CLOSE 87  heard: It's simple! $1 .99 is a lot to pay for the secret ingredient every time I get a delivery. So I... took it! To avoid paying, you know. I think
+PC02 EXACT 100  heard: as punishment for committing the crime of grand theft, I sentence you to give away Krabby Patties for free all day tomorrow.
+KR01 CHECK 49  heard: gig. We're in a band. A band,
+KR02 CLOSE 98  heard: Worse, he tried to steal the Krabby Patty formula.
+KR03 CHECK 42  heard: Yeah, they're always after me What are you kids up to this late
+PS01 CHECK 62  heard: Squidward Q. Tentacles? It is. No, I mean, uh, no!
+SD01 CLOSE 98  heard: OK, already I get it. What? Wait a second. Am I under arrest?
+SD02 CLOSE 97  heard: You sure are. And you have the right to remain silent. Ahh! Or not silent.
+SD03 EXACT 100  heard: I was just trying to give you back your groceries you dropped!
+DI01 EXACT 100  heard: Johnny law finally caught up to me for ditching jury duty
+GS01 CLOSE 99  heard: Now if I go to prison, who's gonna feed Pearl?
+GS02 EXACT 100  heard: You'll what? You'll give me your golden tooth?
+GS03 CLOSE 96  heard: It's, uh, I'm practicing to be Sandy Claws for the holidays.
+GS04 EXACT 100  heard: Okay, you have a safe night now.
+GS05 EXACT 100  heard: Not so fast. That crab is a food thief.
+GS06 CLOSE 94  heard: seen you in a couple months. Happy holidays.
+SK01 EXACT 100  heard: We'll take that sicko off your hands.
+SK02 CLOSE 97  heard: Cops! Thank goodness you're here! Take the sicko away!
+SK03 CLOSE 99  heard: Actually, we're referring to you ma 'am public nudity is against the law in this county,
+SK04 EXACT 100  heard: but don't fret you'll look just fine in prison orange
+SK05 EXACT 100  heard: Some low -life varmint stole my things and broke into my home. My home!
+SJ01 EXACT 100  heard: Oh no! Not again!
+SJ02 CLOSE 99  heard: no problem officer time by myself in the stony lonesome is just what I need
+ML01 EXACT 100  heard: For operating a danger to public safety I can, and I will! Honestly, I think you'll be safer in prison.
+CC01 EXACT 100  heard: You're under arrest
+CC02 EXACT 100  heard: But I'm innocent!
+CC03 EXACT 100  heard: No one is innocent!
+CC04 EXACT 100  heard: Whoa, things got dark fast.
+CC05 EXACT 100  heard: Well, now it's EVIDENCE!
+CC06 EXACT 100  heard: One too many goofy goobers again, eh, Patrick?
+CC07 EXACT 100  heard: Isn't it a crime to impersonate a police officer?
+CC08 CLOSE 94  heard: impersonating boy oh I was in the Navy and the Navy is sort of like the cops of the sea
+CC09 EXACT 100  heard: You're under arrest for violating penal code 4968973025D.
+CC10 EXACT 100  heard: Good work, boys. You nabbed the most notorious criminal in Bikini Bottom.
+CC11 CLOSE 80  heard: You're doing it, Jaya! You're doing it, Jaya!
+CC12 EXACT 100  heard: I don't know what you two are doing, but it looks illegal.
+CC13 EXACT 100  heard: Zip it, kid. I get it, you're a criminal mastermind.
+CC14 CHECK 63  heard: guys. Okay,
