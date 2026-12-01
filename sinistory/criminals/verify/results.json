@@ -1,56 +1,4 @@
 {
- "WN01": {
-  "ep": "Good Ol' Whatshisname",
-  "speaker": "Incidental 118",
-  "script": "Tell it to the judge, lawbreaker.",
-  "heard": "Tell it to the judge, law -breaker.",
-  "score": 98.41269841269842,
-  "diff": [
-   "replace: script 'lawbreaker' / audio 'law breaker'"
-  ],
-  "status": "CLOSE",
-  "ep_start": 445.58,
-  "ep_end": 448.9,
-  "disc": "discs/S5_D1.mp4",
-  "disc_start": 5245.58,
-  "disc_end": 5248.9,
-  "strip": "frames/WN01.jpg",
-  "heard_large": "I didn't intentionally do anything wrong! Tell it to the judge, lawbreaker!"
- },
- "WN02": {
-  "ep": "Good Ol' Whatshisname",
-  "speaker": "Squidward",
-  "script": "Only 364 days and 9 years left until I exchange this concrete tomb for a multi-story ocean liner cruise.",
-  "heard": "Only 364 days and 9 years left until I exchange this concrete tomb for a multi -story ocean liner cruise.",
-  "score": 100.0,
-  "diff": [],
-  "status": "EXACT",
-  "ep_start": 453.4,
-  "ep_end": 462.7,
-  "disc": "discs/S5_D1.mp4",
-  "disc_start": 5253.4,
-  "disc_end": 5262.7,
-  "strip": "frames/WN02.jpg"
- },
- "WN03": {
-  "ep": "Good Ol' Whatshisname",
-  "speaker": "Squidward",
-  "script": "But-but-but, I-I-I didn't intentionally do anything wrong!",
-  "heard": "Ballyhoo but I didn't intentionally do anything wrong",
-  "score": 84.40366972477065,
-  "diff": [
-   "insert: script '' / audio 'ballyhoo'",
-   "delete: script 'but but i i' / audio ''"
-  ],
-  "status": "CLOSE",
-  "ep_start": 441.56,
-  "ep_end": 446.6,
-  "disc": "discs/S5_D1.mp4",
-  "disc_start": 5241.56,
-  "disc_end": 5246.6,
-  "strip": "frames/WN03.jpg",
-  "heard_large": "That's enough of that, Ballyhoo. But, but, but, I didn't intentionally do anything wrong!"
- },
  "SD01": {
   "ep": "Squid Defense",
   "speaker": "Squidward",
@@ -86,87 +34,6 @@
   "disc_end": 6630.52,
   "strip": "frames/SD02.jpg",
   "heard_large": "You sure are, and you have the right to remain silent. Or not silent."
- },
- "SK01": {
-  "ep": "Someone's in the Kitchen with Sandy",
-  "speaker": "Incidental 118",
-  "script": "We'll take that sicko off your hands.",
-  "heard": "We'll take that sicko off your hands.",
-  "score": 100.0,
-  "diff": [],
-  "status": "EXACT",
-  "ep_start": 688.84,
-  "ep_end": 690.86,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 3318.84,
-  "disc_end": 3320.86,
-  "strip": "frames/SK01.jpg"
- },
- "SK02": {
-  "ep": "Someone's in the Kitchen with Sandy",
-  "speaker": "Sandy",
-  "script": "Cops! Thank goodness you're here. Take this sicko away!",
-  "heard": "Cops! Thank goodness you're here! Take the sicko away!",
-  "score": 97.0873786407767,
-  "diff": [
-   "replace: script 'this' / audio 'the'"
-  ],
-  "status": "CLOSE",
-  "ep_start": 690.64,
-  "ep_end": 695.62,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 3320.64,
-  "disc_end": 3325.62,
-  "strip": "frames/SK02.jpg",
-  "heard_large": "your hands cops thank goodness you're here take the sicko away actually"
- },
- "SK03": {
-  "ep": "Someone's in the Kitchen with Sandy",
-  "speaker": "Incidental 118",
-  "script": "Actually, we're referring to you, ma'am. Public nudity is against the law in this county.",
-  "heard": "Actually, we're referring to you ma 'am public nudity is against the law in this county,",
-  "score": 99.41520467836258,
-  "diff": [
-   "replace: script 'ma'am' / audio 'ma 'am'"
-  ],
-  "status": "CLOSE",
-  "ep_start": 695.36,
-  "ep_end": 701.56,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 3325.36,
-  "disc_end": 3331.56,
-  "strip": "frames/SK03.jpg",
-  "heard_large": "go away actually we're referring to you ma'am public nudity is against the law in this county"
- },
- "SK04": {
-  "ep": "Someone's in the Kitchen with Sandy",
-  "speaker": "Incidental 118",
-  "script": "But don't fret. You'll look just fine in prison orange.",
-  "heard": "but don't fret you'll look just fine in prison orange",
-  "score": 100.0,
-  "diff": [],
-  "status": "EXACT",
-  "ep_start": 701.48,
-  "ep_end": 706.32,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 3331.48,
-  "disc_end": 3336.32,
-  "strip": "frames/SK04.jpg"
- },
- "SK05": {
-  "ep": "Someone's in the Kitchen with Sandy",
-  "speaker": "Sandy",
-  "script": "Some low-life varmint stole my things and broke into my home! My home!",
-  "heard": "Some low -life varmint stole my things and broke into my home. My home!",
-  "score": 100.0,
-  "diff": [],
-  "status": "EXACT",
-  "ep_start": 221.22,
-  "ep_end": 226.76,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 2851.22,
-  "disc_end": 2856.76,
-  "strip": "frames/SK05.jpg"
  },
  "SP01": {
   "ep": "The Smoking Peanut",
@@ -596,39 +463,6 @@
   "disc_end": 3968.06,
   "strip": "frames/DI01.jpg"
  },
- "SJ01": {
-  "ep": "Summer Job",
-  "speaker": "Mrs. Puff",
-  "script": "Oh no! Not again!",
-  "heard": "Oh no! Not again!",
-  "score": 100.0,
-  "diff": [],
-  "status": "EXACT",
-  "ep_start": 120.4,
-  "ep_end": 122.16,
-  "disc": "discs/PAL_134-139.mp4",
-  "disc_start": 3500.4,
-  "disc_end": 3502.16,
-  "strip": "frames/SJ01.jpg"
- },
- "SJ02": {
-  "ep": "Summer Job",
-  "speaker": "Mrs. Puff",
-  "script": "No problem, officer, time by myself in the stoney lonesome is just what I need!",
-  "heard": "no problem officer time by myself in the stony lonesome is just what I need",
-  "score": 99.33774834437085,
-  "diff": [
-   "replace: script 'stoney' / audio 'stony'"
-  ],
-  "status": "CLOSE",
-  "ep_start": 577.28,
-  "ep_end": 583.64,
-  "disc": "discs/PAL_134-139.mp4",
-  "disc_start": 3957.28,
-  "disc_end": 3963.64,
-  "strip": "frames/SJ02.jpg",
-  "heard_large": "rest now no problem officer time by myself in the stony lonesome is just what i need tell it"
- },
  "OR01": {
   "ep": "Oral Report",
   "speaker": "Police Officer",
@@ -936,39 +770,6 @@
   "disc_end": 3932.5,
   "strip": "frames/FI02.jpg"
  },
- "GS01": {
-  "ep": "Growth Spout",
-  "speaker": "Mr. Krabs",
-  "script": "No, if I go to prison, who's gonna feed Pearl?",
-  "heard": "Now if I go to prison, who's gonna feed Pearl?",
-  "score": 98.85057471264368,
-  "diff": [
-   "replace: script 'no' / audio 'now'"
-  ],
-  "status": "CLOSE",
-  "ep_start": 472.22,
-  "ep_end": 475.24,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 1902.22,
-  "disc_end": 1905.24,
-  "strip": "frames/GS01.jpg",
-  "heard_large": "No, if I go to prison, who's gonna feed Pearl?"
- },
- "GS02": {
-  "ep": "Growth Spout",
-  "speaker": "Squidward",
-  "script": "You'll what? You'll give me your golden tooth?",
-  "heard": "You'll what? You'll give me your golden tooth?",
-  "score": 100.0,
-  "diff": [],
-  "status": "EXACT",
-  "ep_start": 479.98,
-  "ep_end": 483.4,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 1909.98,
-  "disc_end": 1913.4,
-  "strip": "frames/GS02.jpg"
- },
  "GG01": {
   "ep": "Goo Goo Gas",
   "speaker": "Plankton",
@@ -1017,73 +818,6 @@
   "disc_start": 7262.36,
   "disc_end": 7266.02,
   "strip": "frames/SS04.jpg"
- },
- "GS03": {
-  "ep": "Growth Spout",
-  "speaker": "Mr. Krabs",
-  "script": "It's, uh... I'm, uh, practicing to be Santy Claws for the holidays.",
-  "heard": "It's, uh, I'm practicing to be Sandy Claws for the holidays.",
-  "score": 95.72649572649573,
-  "diff": [
-   "delete: script 'uh' / audio ''",
-   "replace: script 'santy' / audio 'sandy'"
-  ],
-  "status": "CLOSE",
-  "ep_start": 369.8,
-  "ep_end": 375.62,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 1799.8,
-  "disc_end": 1805.62,
-  "strip": "frames/GS03.jpg",
-  "heard_large": "that sack it's uh i'm practicing to be sandy claus for the holidays"
- },
- "GS04": {
-  "ep": "Growth Spout",
-  "speaker": "Officer",
-  "script": "Okay, you have a safe night now.",
-  "heard": "Okay, you have a safe night now.",
-  "score": 100.0,
-  "diff": [],
-  "status": "EXACT",
-  "ep_start": 381.6,
-  "ep_end": 383.18,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 1811.6,
-  "disc_end": 1813.18,
-  "strip": "frames/GS04.jpg"
- },
- "GS05": {
-  "ep": "Growth Spout",
-  "speaker": "Squidward",
-  "script": "Not so fast! That crab is a food thief!",
-  "heard": "Not so fast. That crab is a food thief.",
-  "score": 100.0,
-  "diff": [],
-  "status": "EXACT",
-  "ep_start": 443.84,
-  "ep_end": 448.2,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 1873.84,
-  "disc_end": 1878.2,
-  "strip": "frames/GS05.jpg"
- },
- "GS06": {
-  "ep": "Growth Spout",
-  "speaker": "Officer",
-  "script": "Be seeing you in a couple months. Happy Holidays.",
-  "heard": "seen you in a couple months. Happy holidays.",
-  "score": 94.3820224719101,
-  "diff": [
-   "replace: script 'be seeing' / audio 'seen'"
-  ],
-  "status": "CLOSE",
-  "ep_start": 384.84,
-  "ep_end": 387.9,
-  "disc": "discs/PAL_127-133.mp4",
-  "disc_start": 1814.84,
-  "disc_end": 1817.9,
-  "strip": "frames/GS06.jpg",
-  "heard_large": "Be seeing you in a couple of months. Happy holidays."
  },
  "SP03": {
   "ep": "The Smoking Peanut",
@@ -1192,57 +926,6 @@
   "disc_start": 7440.24,
   "disc_end": 7441.38,
   "strip": "frames/PO01.jpg"
- },
- "KR01": {
-  "ep": "Krabby Road",
-  "speaker": "Police Officer",
-  "script": "Why? What he'd do? Rob a bank?",
-  "heard": "why what he do rob a bank",
-  "score": 96.15384615384616,
-  "diff": [
-   "replace: script 'he'd' / audio 'he'"
-  ],
-  "status": "CLOSE",
-  "ep_start": 183.8,
-  "ep_end": 186.16,
-  "disc": "discs/PAL_101-108.mp4",
-  "disc_start": 2023.8,
-  "disc_end": 2026.16,
-  "strip": "frames/KR01.jpg",
-  "heard_large": "Why, what'd he do, rob a bank? Worse."
- },
- "KR02": {
-  "ep": "Krabby Road",
-  "speaker": "Frank",
-  "script": "Worse! He'd tried to steal the Krabby Patty formula.",
-  "heard": "Worse, he tried to steal the Krabby Patty formula.",
-  "score": 97.95918367346938,
-  "diff": [
-   "replace: script 'he'd' / audio 'he'"
-  ],
-  "status": "CLOSE",
-  "ep_start": 186.88,
-  "ep_end": 190.14,
-  "disc": "discs/PAL_101-108.mp4",
-  "disc_start": 2026.88,
-  "disc_end": 2030.14,
-  "strip": "frames/KR02.jpg",
-  "heard_large": "Worse. He tried to steal the Krabby Patty formula. Oh."
- },
- "KR03": {
-  "ep": "Krabby Road",
-  "speaker": "Frank",
-  "script": "Since this is your first day, I'll let you peek at our number one inmate.",
-  "heard": "Since this is your first day, I'll let you peek at our number one inmate.",
-  "score": 100.0,
-  "diff": [],
-  "status": "EXACT",
-  "ep_start": 177.9,
-  "ep_end": 180.84,
-  "disc": "discs/PAL_101-108.mp4",
-  "disc_start": 2017.9,
-  "disc_end": 2020.84,
-  "strip": "frames/KR03.jpg"
  },
  "JB01": {
   "ep": "Jailbreak!",
@@ -1826,5 +1509,318 @@
   "disc_start": 4302.83,
   "disc_end": 4306.03,
   "strip": "frames/ST05.jpg"
+ },
+ "WN01": {
+  "ep": "Good Ol' Whatshisname",
+  "speaker": "Incidental 118",
+  "script": "Tell it to the judge, lawbreaker.",
+  "heard": "Tell it to the judge, law breaker.",
+  "score": 98.41269841269842,
+  "diff": [
+   "replace: script 'lawbreaker' / audio 'law breaker'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 339.32,
+  "ep_end": 341.12,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Good_Ol_Whatshisname.mp4",
+  "disc_start": 339.32,
+  "disc_end": 341.12,
+  "strip": "frames/WN01.jpg"
+ },
+ "WN02": {
+  "ep": "Good Ol' Whatshisname",
+  "speaker": "Squidward",
+  "script": "Only 364 days and 9 years left until I exchange this concrete tomb for a multi-story ocean liner cruise.",
+  "heard": "Only 364 days and 9 years left until I exchange this concrete tomb for a multi -storied ocean liner crew.",
+  "score": 96.85039370078741,
+  "diff": [
+   "replace: script 'story' / audio 'storied'",
+   "replace: script 'cruise' / audio 'crew'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 345.78,
+  "ep_end": 355.06,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Good_Ol_Whatshisname.mp4",
+  "disc_start": 345.78,
+  "disc_end": 355.06,
+  "strip": "frames/WN02.jpg"
+ },
+ "WN03": {
+  "ep": "Good Ol' Whatshisname",
+  "speaker": "Squidward",
+  "script": "But-but-but, I-I-I didn't intentionally do anything wrong!",
+  "heard": "But, but, but, I, I, I, I didn't intentionally do anything wrong.",
+  "score": 98.24561403508771,
+  "diff": [
+   "insert: script '' / audio 'i'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 334.98,
+  "ep_end": 338.78,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Good_Ol_Whatshisname.mp4",
+  "disc_start": 334.98,
+  "disc_end": 338.78,
+  "strip": "frames/WN03.jpg"
+ },
+ "SK01": {
+  "ep": "Someone's in the Kitchen with Sandy",
+  "speaker": "Incidental 118",
+  "script": "We'll take that sicko off your hands.",
+  "heard": "We'll take that sicko off your hands.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 639.84,
+  "ep_end": 641.86,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Someone_s_in_the_Kitchen_with_Sandy.mp4",
+  "disc_start": 639.84,
+  "disc_end": 641.86,
+  "strip": "frames/SK01.jpg"
+ },
+ "SK02": {
+  "ep": "Someone's in the Kitchen with Sandy",
+  "speaker": "Sandy",
+  "script": "Cops! Thank goodness you're here. Take this sicko away!",
+  "heard": "Cops, thank goodness you're here. Take the sicko away.",
+  "score": 97.0873786407767,
+  "diff": [
+   "replace: script 'this' / audio 'the'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 642.22,
+  "ep_end": 646.6,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Someone_s_in_the_Kitchen_with_Sandy.mp4",
+  "disc_start": 642.22,
+  "disc_end": 646.6,
+  "strip": "frames/SK02.jpg"
+ },
+ "SK03": {
+  "ep": "Someone's in the Kitchen with Sandy",
+  "speaker": "Incidental 118",
+  "script": "Actually, we're referring to you, ma'am. Public nudity is against the law in this county.",
+  "heard": "Actually, we're referring to you ma 'am public nudity is against the law in this county,",
+  "score": 99.41520467836258,
+  "diff": [
+   "replace: script 'ma'am' / audio 'ma 'am'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 646.38,
+  "ep_end": 652.56,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Someone_s_in_the_Kitchen_with_Sandy.mp4",
+  "disc_start": 646.38,
+  "disc_end": 652.56,
+  "strip": "frames/SK03.jpg"
+ },
+ "SK04": {
+  "ep": "Someone's in the Kitchen with Sandy",
+  "speaker": "Incidental 118",
+  "script": "But don't fret. You'll look just fine in prison orange.",
+  "heard": "but don't fret you'll look just fine in prison orange",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 652.48,
+  "ep_end": 657.3,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Someone_s_in_the_Kitchen_with_Sandy.mp4",
+  "disc_start": 652.48,
+  "disc_end": 657.3,
+  "strip": "frames/SK04.jpg"
+ },
+ "SK05": {
+  "ep": "Someone's in the Kitchen with Sandy",
+  "speaker": "Sandy",
+  "script": "Some low-life varmint stole my things and broke into my home! My home!",
+  "heard": "Some lowlife varmint stole my things and broke into my home. MY. HOME.",
+  "score": 99.25925925925925,
+  "diff": [
+   "replace: script 'low life' / audio 'lowlife'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 172.54,
+  "ep_end": 177.66,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Someone_s_in_the_Kitchen_with_Sandy.mp4",
+  "disc_start": 172.54,
+  "disc_end": 177.66,
+  "strip": "frames/SK05.jpg"
+ },
+ "SJ01": {
+  "ep": "Summer Job",
+  "speaker": "Mrs. Puff",
+  "script": "Oh no! Not again!",
+  "heard": "Oh no! Not again!",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 102.66,
+  "ep_end": 104.44,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Summer_Job.mp4",
+  "disc_start": 102.66,
+  "disc_end": 104.44,
+  "strip": "frames/SJ01.jpg"
+ },
+ "SJ02": {
+  "ep": "Summer Job",
+  "speaker": "Mrs. Puff",
+  "script": "No problem, officer, time by myself in the stoney lonesome is just what I need!",
+  "heard": "No problem, officer. Time by myself in the Stony Lonesome is just what I need.",
+  "score": 99.33774834437085,
+  "diff": [
+   "replace: script 'stoney' / audio 'stony'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 560.46,
+  "ep_end": 565.78,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Summer_Job.mp4",
+  "disc_start": 560.46,
+  "disc_end": 565.78,
+  "strip": "frames/SJ02.jpg"
+ },
+ "KR01": {
+  "ep": "Krabby Road",
+  "speaker": "Police Officer",
+  "script": "Why? What he'd do? Rob a bank?",
+  "heard": "Why, what'd he do, rob a bank?",
+  "score": 92.5925925925926,
+  "diff": [
+   "replace: script 'what he'd' / audio 'what'd he'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 24.48,
+  "ep_end": 26.14,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Krabby_Road.mp4",
+  "disc_start": 24.48,
+  "disc_end": 26.14,
+  "strip": "frames/KR01.jpg"
+ },
+ "KR02": {
+  "ep": "Krabby Road",
+  "speaker": "Frank",
+  "script": "Worse! He'd tried to steal the Krabby Patty formula.",
+  "heard": "Worse, he tried to steal the Krabby Patty formula.",
+  "score": 97.95918367346938,
+  "diff": [
+   "replace: script 'he'd' / audio 'he'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 26.74,
+  "ep_end": 30.26,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Krabby_Road.mp4",
+  "disc_start": 26.74,
+  "disc_end": 30.26,
+  "strip": "frames/KR02.jpg"
+ },
+ "KR03": {
+  "ep": "Krabby Road",
+  "speaker": "Frank",
+  "script": "Since this is your first day, I'll let you peek at our number one inmate.",
+  "heard": "Since this is your first day, I'll let you peek at our number one inmate.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 17.98,
+  "ep_end": 20.94,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Krabby_Road.mp4",
+  "disc_start": 17.98,
+  "disc_end": 20.94,
+  "strip": "frames/KR03.jpg"
+ },
+ "GS01": {
+  "ep": "Growth Spout",
+  "speaker": "Mr. Krabs",
+  "script": "No, if I go to prison, who's gonna feed Pearl?",
+  "heard": "know if I go to prison who's gonna feed",
+  "score": 90.2439024390244,
+  "diff": [
+   "replace: script 'no' / audio 'know'",
+   "delete: script 'pearl' / audio ''"
+  ],
+  "status": "CLOSE",
+  "ep_start": 531.56,
+  "ep_end": 534.78,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Growth_Spout.mp4",
+  "disc_start": 531.56,
+  "disc_end": 534.78,
+  "strip": "frames/GS01.jpg"
+ },
+ "GS02": {
+  "ep": "Growth Spout",
+  "speaker": "Squidward",
+  "script": "You'll what? You'll give me your golden tooth?",
+  "heard": "You'll what? You'll give me your golden tooth?",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 540.12,
+  "ep_end": 543.54,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Growth_Spout.mp4",
+  "disc_start": 540.12,
+  "disc_end": 543.54,
+  "strip": "frames/GS02.jpg"
+ },
+ "GS03": {
+  "ep": "Growth Spout",
+  "speaker": "Mr. Krabs",
+  "script": "It's, uh... I'm, uh, practicing to be Santy Claws for the holidays.",
+  "heard": "It's, uh, I'm practicing to be Sandy Claws for the holidays.",
+  "score": 95.72649572649573,
+  "diff": [
+   "delete: script 'uh' / audio ''",
+   "replace: script 'santy' / audio 'sandy'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 430.36,
+  "ep_end": 435.76,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Growth_Spout.mp4",
+  "disc_start": 430.36,
+  "disc_end": 435.76,
+  "strip": "frames/GS03.jpg"
+ },
+ "GS04": {
+  "ep": "Growth Spout",
+  "speaker": "Officer",
+  "script": "Okay, you have a safe night now.",
+  "heard": "Okay, you have a safe night now.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 441.82,
+  "ep_end": 443.34,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Growth_Spout.mp4",
+  "disc_start": 441.82,
+  "disc_end": 443.34,
+  "strip": "frames/GS04.jpg"
+ },
+ "GS05": {
+  "ep": "Growth Spout",
+  "speaker": "Squidward",
+  "script": "Not so fast! That crab is a food thief!",
+  "heard": "Not so fast. That crab is a food thief.",
+  "score": 100.0,
+  "diff": [],
+  "status": "EXACT",
+  "ep_start": 504.0,
+  "ep_end": 508.42,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Growth_Spout.mp4",
+  "disc_start": 504.0,
+  "disc_end": 508.42,
+  "strip": "frames/GS05.jpg"
+ },
+ "GS06": {
+  "ep": "Growth Spout",
+  "speaker": "Officer",
+  "script": "Be seeing you in a couple months. Happy Holidays.",
+  "heard": "seen you in a couple of months. Happy holidays.",
+  "score": 91.30434782608697,
+  "diff": [
+   "replace: script 'be seeing' / audio 'seen'",
+   "insert: script '' / audio 'of'"
+  ],
+  "status": "CLOSE",
+  "ep_start": 444.98,
+  "ep_end": 448.04,
+  "disc": "/home/user/main/sinistory/criminals/footage/clean/Growth_Spout.mp4",
+  "disc_start": 444.98,
+  "disc_end": 448.04,
+  "strip": "frames/GS06.jpg"
  }
 }

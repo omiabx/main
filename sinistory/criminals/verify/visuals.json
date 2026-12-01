@@ -1,59 +1,4 @@
 {
- "V09": {
-  "found": true,
-  "ep": "Someone's in the Kitchen with Sandy",
-  "desc": "Sandy showers; fur pelt taken off",
-  "anchor_score": 100.0,
-  "t": 124.0,
-  "range": [
-   124.0,
-   134.0
-  ]
- },
- "V10": {
-  "found": true,
-  "ep": "Someone's in the Kitchen with Sandy",
-  "desc": "Fur hanging on hook; Plankton sees it",
-  "anchor_score": 100.0,
-  "t": 168.88,
-  "range": [
-   165.88,
-   171.88
-  ]
- },
- "V11": {
-  "found": true,
-  "ep": "Someone's in the Kitchen with Sandy",
-  "desc": "Plankton wearing Sandy's fur",
-  "anchor_score": 100.0,
-  "t": 310.34,
-  "range": [
-   308.34,
-   312.34
-  ]
- },
- "V12": {
-  "found": true,
-  "ep": "Someone's in the Kitchen with Sandy",
-  "desc": "Handcuff on Sandy",
-  "anchor_score": 100.0,
-  "t": 698.98,
-  "range": [
-   698.98,
-   704.98
-  ]
- },
- "V13": {
-  "found": true,
-  "ep": "Someone's in the Kitchen with Sandy",
-  "desc": "Episode ending: does anything happen to Plankton?",
-  "anchor_score": 100.0,
-  "t": 704.96,
-  "range": [
-   705.96,
-   729.96
-  ]
- },
  "V14": {
   "found": true,
   "ep": "Doing Time",
@@ -120,39 +65,6 @@
    180.41
   ]
  },
- "V27": {
-  "found": true,
-  "ep": "Growth Spout",
-  "desc": "Krabs with sack, cop",
-  "anchor_score": 66.66666666666667,
-  "t": 373.04,
-  "range": [
-   366.04,
-   373.04
-  ]
- },
- "V28": {
-  "found": true,
-  "ep": "Growth Spout",
-  "desc": "Police drop Krabs at home",
-  "anchor_score": 100.0,
-  "t": 382.06,
-  "range": [
-   377.06,
-   383.06
-  ]
- },
- "V29": {
-  "found": true,
-  "ep": "Growth Spout",
-  "desc": "Tooth handed over",
-  "anchor_score": 100.0,
-  "t": 481.86,
-  "range": [
-   481.86,
-   487.86
-  ]
- },
  "V30": {
   "found": true,
   "ep": "Sweet and Sour Squid",
@@ -186,28 +98,6 @@
    584.86
   ]
  },
- "V35": {
-  "found": true,
-  "ep": "Good Ol' Whatshisname",
-  "desc": "Wallet tug of war, cop",
-  "anchor_score": 100.0,
-  "t": 405.58,
-  "range": [
-   403.58,
-   409.58
-  ]
- },
- "V36": {
-  "found": true,
-  "ep": "Good Ol' Whatshisname",
-  "desc": "Squidward in cell with calendar",
-  "anchor_score": 100.0,
-  "t": 458.62,
-  "range": [
-   456.62,
-   459.62
-  ]
- },
  "V37": {
   "found": true,
   "ep": "Doing Time",
@@ -217,17 +107,6 @@
   "range": [
    184.44,
    188.44
-  ]
- },
- "V38": {
-  "found": true,
-  "ep": "Summer Job",
-  "desc": "Mrs. Puff cuffed",
-  "anchor_score": 96.55172413793103,
-  "t": 561.96,
-  "range": [
-   560.96,
-   565.96
   ]
  },
  "V39": {
@@ -307,17 +186,6 @@
    700.5
   ]
  },
- "V52": {
-  "found": true,
-  "ep": "Summer Job",
-  "desc": "Mrs. Puff crashes into Krusty Krab",
-  "anchor_score": 100.0,
-  "t": 120.0,
-  "range": [
-   116.0,
-   121.0
-  ]
- },
  "V50": {
   "found": true,
   "ep": "No Free Rides",
@@ -382,17 +250,6 @@
   "range": [
    797.88,
    802.88
-  ]
- },
- "V42": {
-  "found": true,
-  "ep": "Krabby Road",
-  "desc": "Max-security cell",
-  "anchor_score": 100.0,
-  "t": 179.94,
-  "range": [
-   179.94,
-   186.94
   ]
  },
  "V45": {
@@ -558,6 +415,149 @@
   "range": [
    73.66,
    77.66
+  ]
+ },
+ "V09": {
+  "found": true,
+  "ep": "Someone's in the Kitchen with Sandy",
+  "desc": "Sandy showers; fur pelt taken off",
+  "anchor_score": 95.38461538461537,
+  "t": 89.86,
+  "range": [
+   89.86,
+   99.86
+  ]
+ },
+ "V10": {
+  "found": true,
+  "ep": "Someone's in the Kitchen with Sandy",
+  "desc": "Fur hanging on hook; Plankton sees it",
+  "anchor_score": 100.0,
+  "t": 119.9,
+  "range": [
+   116.9,
+   122.9
+  ]
+ },
+ "V11": {
+  "found": true,
+  "ep": "Someone's in the Kitchen with Sandy",
+  "desc": "Plankton wearing Sandy's fur",
+  "anchor_score": 100.0,
+  "t": 261.32,
+  "range": [
+   259.32,
+   263.32
+  ]
+ },
+ "V12": {
+  "found": true,
+  "ep": "Someone's in the Kitchen with Sandy",
+  "desc": "Handcuff on Sandy",
+  "anchor_score": 100.0,
+  "t": 649.96,
+  "range": [
+   649.96,
+   655.96
+  ]
+ },
+ "V13": {
+  "found": true,
+  "ep": "Someone's in the Kitchen with Sandy",
+  "desc": "Episode ending: does anything happen to Plankton?",
+  "anchor_score": 100.0,
+  "t": 655.96,
+  "range": [
+   656.96,
+   680.96
+  ]
+ },
+ "V27": {
+  "found": true,
+  "ep": "Growth Spout",
+  "desc": "Krabs with sack, cop",
+  "anchor_score": 66.66666666666667,
+  "t": 433.2,
+  "range": [
+   426.2,
+   433.2
+  ]
+ },
+ "V28": {
+  "found": true,
+  "ep": "Growth Spout",
+  "desc": "Police drop Krabs at home",
+  "anchor_score": 100.0,
+  "t": 442.3,
+  "range": [
+   437.3,
+   443.3
+  ]
+ },
+ "V29": {
+  "found": true,
+  "ep": "Growth Spout",
+  "desc": "Tooth handed over",
+  "anchor_score": 100.0,
+  "t": 542.02,
+  "range": [
+   542.02,
+   548.02
+  ]
+ },
+ "V35": {
+  "found": true,
+  "ep": "Good Ol' Whatshisname",
+  "desc": "Wallet tug of war, cop",
+  "anchor_score": 100.0,
+  "t": 297.84,
+  "range": [
+   295.84,
+   301.84
+  ]
+ },
+ "V36": {
+  "found": true,
+  "ep": "Good Ol' Whatshisname",
+  "desc": "Squidward in cell with calendar",
+  "anchor_score": 100.0,
+  "t": 350.86,
+  "range": [
+   348.86,
+   351.86
+  ]
+ },
+ "V38": {
+  "found": true,
+  "ep": "Summer Job",
+  "desc": "Mrs. Puff cuffed",
+  "anchor_score": 96.55172413793103,
+  "t": 544.22,
+  "range": [
+   543.22,
+   548.22
+  ]
+ },
+ "V42": {
+  "found": true,
+  "ep": "Krabby Road",
+  "desc": "Max-security cell",
+  "anchor_score": 100.0,
+  "t": 20.06,
+  "range": [
+   20.06,
+   27.06
+  ]
+ },
+ "V52": {
+  "found": true,
+  "ep": "Summer Job",
+  "desc": "Mrs. Puff crashes into Krusty Krab",
+  "anchor_score": 100.0,
+  "t": 101.7,
+  "range": [
+   97.7,
+   102.7
   ]
  }
 }
