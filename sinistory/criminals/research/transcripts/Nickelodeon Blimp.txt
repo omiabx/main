@@ -1,0 +1,13 @@
+{{ShortTr
+|title = Nickelodeon Blimp
+|titlecard = Spongebob Nickelodeon Blimp.jpg
+|shortnumber = 3
+|shorttype = Kids' Choice Awards shorts
+|airdate = {{Time|April 2}}, {{Time|2005}}
+}}
+{{L|SpongeBob|''[walking down the street]'' Go, SpongeBob! Go, SpongeBob!}}
+{{L|''[An orange blimp falls from the sky, which hits and goes through the top of SpongeBob's head, and ends up on his tongue.]''}}
+{{L|SpongeBob|''[picks up the blimp off his tongue]'' What's this?}}
+{{L|Gary|''[appears in front of SpongeBob]'' Meow.}}
+{{L|SpongeBob|''[gasps]'' An orange blimp...for me?! ''[sets down the blimp next to him, and starts cheering and dancing around]'' Alright! Go, SpongeBob! Yeah! Yes! ''[stops and looks confused, picks up the blimp,  then turns to Gary]'' Gary? What's a blimp?}}
+[[Category:Transcripts]]

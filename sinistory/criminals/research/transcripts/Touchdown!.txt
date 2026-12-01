@@ -1,0 +1,11 @@
+{{ShortTr
+|title = Touchdown!
+|titlecard = Touchdown!.png
+|shortnumber = 5
+|shorttype = NFL shorts
+|airdate = {{Time|January 10}}, {{Time|2021}}
+}}
+{{L|Announcer|Oh, Bikini Bottom, let's go!}}
+{{L|''[SpongeBob spins his tongue and cheers, then Sandy runs up and pushes him aside]''}}
+{{L|Sandy|Yee-haw!}}
+[[Category:Transcripts]]

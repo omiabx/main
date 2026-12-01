@@ -1,0 +1,14 @@
+{{ShortTr
+|title = Nick or Treat Sweepstakes
+|titlecard = Nick or Treat Sweepstakes.jpeg
+|shortnumber = 1
+|shorttype = Commercial shorts
+|airdate = November {{Time|2000}}
+}}
+{{L|''[The commercial begins at SpongeBob's house, where he is seen placing a banner on his wall stating "PARTY TIME."]''}}
+{{L|Narrator|This Halloween, you can win a party, with some of your favorite Nickelodeon characters and Nabisco snacks, if you enter the Nabisco Nick or Treat Sweepstakes.}}
+{{L|''[As the narrator speaks, SpongeBob sets down a punch bowl and blows up a balloon. He accidentally sucks the balloon in and floats up briefly before the screen transitions to some live action snacks and an address on the bottom]''}}
+{{L|Narrator|For free entry, send self address stamped envelope here, and look for specially marked Nabisco packages.}}
+{{L|''[Scene switches back to SpongeBob as the doorbell rings. He opens it, and many people rush in, stepping on him.]''}}
+{{L|Narrator|Many will enter, one will win.}}
+[[Category:Transcripts]]

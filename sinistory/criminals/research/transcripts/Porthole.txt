@@ -1,0 +1,14 @@
+{{Transcript-cleanup}}
+{{ShortTr
+|title = Porthole
+|titlecard = Porthole.png
+|shortnumber = 11
+|shorttype = Commercial shorts
+|airdate = {{Time|2004}}
+}}
+{{L|''[Eggoman walks until he stumbles upon a porthole with a jellyfish inside.]''}}
+{{L|''[SpongeBob waves at Eggoman.]''}}
+{{L|''[Eggoman tries to open the porthole but SpongeBob is worried and tries to make him not open the porthole, but Eggoman opens the porthole.]''}}
+{{L|''[Eggoman gets splashed with water and now SpongeBob's face is on Eggoman.]''}}
+{{L|''[A box of SpongeBob strawberry and banana waffles is shown and two waffles in a plate with butter and chocolate syrup are shown.]''}}
+[[Category:Transcripts]]

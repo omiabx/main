@@ -1,0 +1,14 @@
+{{ShortTr
+|title = Sandy Cheeks Explains a Turnover
+|titlecard = Sandy Cheeks Explains a Turnover short.png
+|shortnumber = 6
+|shorttype = NFL shorts
+|airdate = {{Time|January 10}}, {{Time|2021}}
+}}
+{{L|''[The scene begins with SpongeBob holding the Krabby Patty.]''}}
+{{L|SpongeBob|What's a turnover?}}
+{{L|Patrick|They're made with apples and they're delicious. Mmmm... ''[drools]''}}
+{{L|Sandy|Ah-ah-ah. It's like this. ''[points to Patrick with her foam finger]'' Patrick, you're one team. SpongeBob, you're the other team, and your Krabby Patty is the ball. ''[steals the Krabby Patty]'' If you lose position, you've turned over the ball ''[gives the Krabby Patty to Patrick]'' to Patrick's team.}}
+{{L|SpongeBob|I get it. Can I get my patty back?}}
+{{L|Patrick|''[after eating the Krabby Patty]'' What patty?}}
+[[Category:Transcripts]]

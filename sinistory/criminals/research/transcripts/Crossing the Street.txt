@@ -1,0 +1,17 @@
+{{ShortTr
+|prev = Shanghaied: Squidward's ending
+|title = Crossing the Street
+|next = Anything for Baby
+|titlecard = Crossing the Street.jpg
+|shortnumber = 1
+|shorttype = Best Day Ever shorts
+|airdate = {{Time|November 2}}, {{Time|2006}}
+}}
+{{L|SpongeBob|SpongeBob SquarePants at your service, for I am an honorary crossing guard. ''[takes the Incidental 93's hand and begins leading her across the street, with a stop sign in his other hand. Cars crash into each other]''}}
+{{L|Incidental 93|I don't...}}
+{{L|SpongeBob|You're safe with me.}}
+{{L|Incidental 93|You made me miss my bus!}}
+{{L|SpongeBob|We'll see about that! ''[gets the Incidental 93 on his back and runs after the bus. He trips and the Incidental 93 is sent flying. Eventually, she lands on the bus]''}}
+{{L|Incidental 93|Thank you, SpongeBob!}}
+{{L|SpongeBob|Oh, you're- ''[gets run over by another bus]'' ...welcome.}}
+[[Category:Transcripts]]

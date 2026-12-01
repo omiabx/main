@@ -1,0 +1,19 @@
+{{ShortTr
+|prev = Juice Man
+|title = Traffic
+|next = The Outfit
+|titlecard = Traffic Titlecard.jpg
+|shortnumber = 3
+|shorttype = Truth or Square shorts
+|airdate = {{Time|December 8}}, {{Time|2009}}
+}}{{L|''[SpongeBob riding his unicycle, whistling. Runs into a boat and flips over and over through a long line of boat mobiles.]''}}
+{{L|SpongeBob|Ow, beg your pardon, aw, excuse me, sorry.}}
+{{L|Squidward|Could this day get any worse? ''[SpongeBob crashes into the back of the truck in front of Squidward]'' Wha...? Of course it can.}}
+{{L|SpongeBob|Hi, Squidward, why is everyone so honking mad?}}
+{{L|Squidward|Because they've been stuck in this traffic with nothing to do for hours.}}
+{{L|SpongeBob|Nothing to do, eh? ''[jumps on top of the truck and puts a winding device in the side of his shorts]''}}
+{{L|Squidward|What the...? ''[a pair of speakers comes out of SpongeBob's head and plays surf music]'' Oh, like that's gonna make anybody feel bet... ''[everyone starts dancing and whistling]'' ...ter.}}
+{{L|SpongeBob|Come on, Squidward, shake a tail fin.}}
+{{L|Squidward| I'm gonna be stuck here forever. ''[rhythmic honking]''}}
+{{L|SpongeBob|Hey, nice rhythms, Squidward!}}
+[[Category:Transcripts]]

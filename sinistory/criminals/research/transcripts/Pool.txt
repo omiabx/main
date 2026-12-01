@@ -1,0 +1,13 @@
+{{ShortTr
+|title = Pool
+|titlecard = Pool 008.png
+|shortnumber = 7
+|airdate = {{Time|2002}}
+|watch = COMMERCIALS
+|briefsummary = SpongeBob dives into Squidward's pool and absorbs all the water.
+}}
+{{L|Patrick|Ready, SpongeBob?}}
+{{L|SpongeBob|''[jumping up and down on a diving board]'' I'm ready! I'm ready! I'm ready, ready, ready!}}
+{{L|Squidward|Oh, puh-lease.}}
+{{L|SpongeBob|I'm ready! ''[he dives into the pool, soaks up all of the water inside, and then laughs.]''}}
+{{L|Gary|Meow.}}

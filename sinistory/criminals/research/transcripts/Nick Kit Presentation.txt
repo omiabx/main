@@ -1,0 +1,15 @@
+{{Transcript-cleanup}}
+{{ShortTr
+|title = Nick Kit Presentation 
+|titlecard = SpongeBob Nick Kit.png
+|shortnumber = 6
+|shorttype = Commercial shorts
+|airdate = {{Time|2009}}
+}}
+{{L|SpongeBob|''[breathing]'' Come on Patrick, we're already late for the presentation!}}
+{{L|Patrick|''[gets caught in a bucket]'' Ow. Ow. Ow. ''[gets caught in a clam]'' Ow! Ow! Ow! Ow! Ow! Ow! Ow!}}
+{{L|SpongeBob|''[looks back]'' Hurry Patrick, Hurry!}}
+{{L|Patrick|''[trips on a log and gets stuck in a shell]'' SpongeBob!}}
+{{L|SpongeBob|Huh? Patrick! Wait for me!}}
+{{L|Patrick|I can't wait to get to the meeting!}}
+[[Category:Transcripts]]

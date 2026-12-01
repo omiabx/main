@@ -1,0 +1,19 @@
+{{ShortTr
+|prev = GumShoe SquarePants
+|title = SpongeLock Holmes and Dr. Patson
+|next = What if the Mystery Ended This Way?
+|titlecard = SpongeLock Holmes and Dr. Patson Title Card.jpg
+|shortnumber = 2
+|shorttype = The Great Patty Caper shorts
+|airdate = {{Time|March 8}}, {{Time|2011}}
+}}
+{{L|''[The short begins as SpongeBob and Patrick are running out of SpongeBob's house with bathers on and surfboards.]''}}
+{{L|SpongeBob|Surf's up! ''[stops and Patrick collides with him]'' Ow! I don't have my keys!}}
+{{L|Patrick|Well, where could they be?}}
+{{L|SpongeBob|''[in a British accent]'' Patrick, this looks like a job for SpongeLock Holmes and Dr. Patson.}} 
+{{L|''[They change into detective clothes, then SpongeLock pulls out a magnifying glass while Dr. Patson pulls out a lollipop. They start searching the house and upstairs in the bathroom where both of them look around and their heads pop out of the toilet. SpongeLock pulls the keys out of the tub.]''}}
+{{L|SpongeLock|The keys are found.}}
+{{L|Dr. Patson|How?}}
+{{L|SpongeLock|Elementary, my dear Patson! ''[rips off Dr. Patson's coat and holds out his magnifying glass]'' Behold! 'Twas your sticky buns that found them. But how did Patrick get all sticky?}}
+{{L|Dr. Patson|''[still in the toilet but with a lollipop]'' Intriguing.}}
+[[Category:Transcripts]]

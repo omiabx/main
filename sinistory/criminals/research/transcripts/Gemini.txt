@@ -1,0 +1,10 @@
+{{ShortTr
+|title = Gemini
+|titlecard = Astrology with Squidward - Gemini.png
+|shortnumber = 2
+|shorttype = Astrology with Squidward shorts
+|airdate = {{Time|2000}} - {{Time|2001}}
+}}
+{{L|Narrator|And now, Astrology with Squidward.}}
+{{L|Squidward|''[plays clarinet]'' Let's look at Gemini, sign of the twins. If you're a Gemini, you've probably experienced deja vu, the feeling that this moment has happened before. And you also experience deja vu, the feeling that this moment has happened before. This month, Gemini's moon is in Uranus, so, you smell funny. My prediction for Gemini: you'll experience deja vu. ''[gong crashes]'' Meaning that this moment has happened before. I'm Squidward, your Nicktoon astrologer, reminding you not to touch my stuff.}}
+[[Category:Transcripts]]

@@ -1,0 +1,21 @@
+{{ShortTr
+|title = Trampoline
+|titlecard = Trampoline.png
+|shortnumber = 
+|shorttype = commercial shorts
+|airdate = {{Time|2004}}
+}}
+{{L|''[A boy places down a box of SpongeBob cereal on a table with a bowl filled with the cereal, then leaves the kitchen.]''}}
+{{L|Narrator|Introducing new SpongeBob SquarePants cereal!}}
+{{L|''[A SpongeBob marshmallow and a Patrick marshmallow repeatedly jump out of the bowl, which a dog curiously watches. The scene cuts to Bikini Bottom, where SpongeBob and Patrick are jumping on a trampoline.]''}}
+{{L|Patrick|Whoop-ee! ''[lands on trampoline]'' Go, SpongeBob, go!}}
+{{L|SpongeBob|''[jumps very high]'' I'm flying, Patrick! Wee-hee!}}
+{{L|''[SpongeBob flies away from the bowl and lands inside a glass of water. The dog watches him float in it as the scene cuts to a top view of the cereal.]''}}
+{{L|Narrator|It's the nautical nonsense of Bikini Bottom in your cereal bowl! New SpongeBob cereal.}}
+{{L|''[The boy returns with milk and a spoon then prepares to eat the cereal until the dog barks at SpongeBob. He looks at his dog, confused.]''}}
+{{L|Boy|What?}}
+{{L|''[While the narrator talks, another shot of the cereal is shown, then it bubble transitions to a slide showing other Kellogg's SpongeBob products hanging on hooks.]''}}
+{{L|Narrator|With SpongeBob, Patrick, and pineapple marshmallows. It's part of a complete breakfast. And look for these other great SpongeBob products.}}
+{{L|''[The scene cuts back to Bikini Bottom.]''}}
+{{L|Patrick|SpongeBob!}}
+[[Category:Transcripts]]

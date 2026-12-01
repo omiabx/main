@@ -1,0 +1,16 @@
+{{ShortTr
+|title = Pumpkin Carving
+|titlecard = Pumpkin Carving.png
+|shortnumber = 2
+|shorttype = The Patrick Star Show shorts
+|airdate = {{Time|October 15}}, {{Time|2021}}
+}}
+{{L|''[Patrick is seen yawning on the couch in front of the TV. He then changes the channel until it changes to SpongeMonster, Patgor, and Dr. Plankenstein carving a pumpkin.]''}}
+{{L|Patrick|Hey! ''[laughs excitedly]''}}
+{{L|''[The scene then changes to what is on the TV; SpongeMonster is carving the pumpkin, Patgor is saying gibberish, and Dr. Plankenstein is watching them.]''}}
+{{L|SpongeMonster|There! ''[close-up of the carved pumpkin]'' Now it's a scary jack-o'-lantern. It just needs a candle to bring it to life.}}
+{{L|Patgor|''[eating several candles at once, and pokes his hand through the bag to grab Dr. Plankenstein]'' Found one! ''[laughs]''}}
+{{L|''[Patgor brings Dr. Plankenstein up to a machine, which causes him to become electrocuted and scream. He is then flung into the jack-o'-lantern, screaming in pain. This lights up the jack-o'-lantern.]''}}
+{{L|Patgor|I think the screaming makes it scarier.}}
+{{L|SpongeMonster|Definitely.}}
+[[Category:Transcripts]]

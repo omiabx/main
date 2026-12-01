@@ -1,0 +1,21 @@
+{{ShortTr
+|prev = Documenting Our Road Trip
+|title = Sea Horse Riding Made Easy
+|next = Spurskate
+|titlecard = Sea Horse Riding Made Easy.png
+|shortnumber = 1
+|shorttype = Pest of the West shorts
+|airdate = {{Time|April 15}}, {{Time|2008}}
+}}
+{{L|''[Incidental 41 rides on a seahorse while the camera pans to SpongeBuck and a seahorse.]''}}
+{{L|Announcer|In the old west, it's essential to understand the basics of riding a seahorse. Are you ready, SpongeBuck?}}
+{{L|SpongeBuck|I sure am.}}
+{{L|Announcer|Fine. To start, ''[SpongeBuck is shown on the screen while the arrows are also shown]'' we place the right hand on the saddle horn. Then place your right foot in the stirrup located here while placing your hand there.}}
+{{L|SpongeBuck|Okay. Right foot here. ''[puts his right foot on the saddle horn]''}}
+{{L|Announcer|Keeping your left leg balanced in ready here.}}
+{{L|SpongeBuck|Left foot here. ''[puts his left foot on the saddle horn]'' Right arm there. ''[puts his hand on the seahorse's tail]''}}
+{{L|Announcer|Well, sliding your index finger there with that left toe push up over to the upright mounting position with the foot ending on the opposite side of the back front.}}
+{{L|SpongeBuck|Left there and ''[hops on the seahorse]'' voila!}}
+{{L|Announcer|Well, all right. You're ready to ride.}}
+{{L|''[SpongeBuck falls down and the seahorse rides off.]''}}
+[[Category:Transcripts]]

@@ -1,0 +1,17 @@
+{{ShortTr
+|title = Ghost
+|titlecard = Ghost TPSSshort.png
+|shortnumber = 1
+|shorttype = The Patrick Star Show shorts
+|airdate = {{Time|October 15}}, {{Time|2021}}
+}}
+{{L|''[Patrick is seen eating potato chips while sitting on the couch in front of the TV along with Ouchie. He then runs out of chips.]''}}
+{{L|Patrick|Hmm? ''[switches between channels a few times until Dr. Plankenstein shows up on screen, which causes Patrick to get excited]''}}
+{{L|Dr. Plankenstein|There. The coffee maker has been repaired! ''[laughs evilly, but then the coffee maker squirts coffee on him]'' Ow.}}
+{{L|''[A ghost then appears on the scene.]''}}
+{{L|Dr. Plankenstein|Nice costume, SpongeMonster. Now knock it off, I'm trying to work.}}
+{{L|SpongeMonster|''[actually shows up]'' You called, Doctor?}}
+{{L|Dr. Plankenstein|I said take off that stupid- ''[screams]''}}
+{{L|Dr. Plankenstein and SpongeMonster|G-g-g-g-ghost! ''[both scream and run away, breaking through the wall of their house]''}}
+{{L|Patgor|''[taking off the ghost costume]'' Hello? Can someone show me how to make a toga costume?}}
+[[Category:Transcripts]]

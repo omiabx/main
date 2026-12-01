@@ -1,0 +1,18 @@
+{{ShortTr
+|title = Slime Time!
+|titlecard = Slime Time!.png
+|shortnumber = 4
+|shorttype = NFL shorts
+|airdate = {{Time|January 10}}, {{Time|2021}}
+}}
+{{L|Deion Sanders|It's your man Deion Sanders, Prime Time!}}
+{{L|SpongeBob|Mr. Sanders, sir, uh, what team did you play for?}}
+{{L|Deion Sanders|Well I actually played for the Dallas Cowboys ''and'' the San Francisco 49ers.}}
+{{L|Patrick|How could you play on both teams at the same time?}}
+{{L|SpongeBob|Don't be silly, Patrick! He's Slime Time!}}
+{{L|Deion Sanders|I'm actually Prime Time. And I was the best thing since peanut butter jelly, how about that, guys? But, for you guess what? I would consider changing my name to... Slime Time.}}
+{{L|SpongeBob|Yes!}}
+{{L|Patrick|Hooray!}}
+{{L|SpongeBob|The old Slime Time Sanders everybody!}}
+{{L|Deion Sanders|Bye fellas.}}
+[[Category:Transcripts]]

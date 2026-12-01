@@ -1,0 +1,8 @@
+{{ShortTr
+|titlecard = 2022 Kids' Choice Awards short 005.png
+|shortnumber = 6
+|airdate = {{Time|April 9}}, {{Time|2022}}
+|title = 2022 Kids' Choice Awards short
+}}
+{{L|SpongeBob|Ooh, an award! So many people to thank! Uh, I wanna thank Patrick, and Squidward, and Sandy, Mr. Krabs, Gary, my mom and dad, the bus driver, the clam I saw this morning, my pineapple, you're a great house. Um, Squidward again, and- ''[cut off by a bubble transition]''}}
+[[Category:Transcripts]]

@@ -1,0 +1,36 @@
+{{DISPLAYTITLE:''Operation Krabby Patty''/transcript}}
+{{VTab}}
+{{Transcript-incomplete}}
+==AWE Games Logo==
+{{L|Plankton|Yes. ''[turns page]'' This stinks. ''[turns page]'' What? ''[laughs]''}}
+
+==Intro==
+{{L|''[SpongeBob is sleeping.]''}}
+{{L|Plankton|Yes, I have constructed an exact replica of Mr. Krabs.}}
+{{L|Squidward|Good morning, ladies.}}
+{{L|SpongeBob|Hooks, why'd it have to be hooks?}}
+{{L|''[SpongeBob is riding the jellyfish.]''}}
+{{L|Eye Doctor|Okay, now place your left hand over your left eye, and read the letters on the wall.}}
+{{L|Plankton|Great, now I can't see anything.}}
+{{L|''[The sea ants carries the Patties from the Krusty Krab, and past the Chum Bucket.]''}}
+{{L|Plankton|''[off-screen]'' I went to college!}}
+{{L|Squidward|How did I get surrounded by such losers?}}
+{{L|''[Plankton plays the record.]''}}
+{{L|Singer|a, b, c, d, e, f, g, h, i...}}
+{{L|Plankton|Whoops, uh... Just a moment.}}
+{{L|''[Plankton stops and flips the record and plays again and SpongeBob wakes up.]''}}
+
+==Before choosing the side==
+{{L|French Narrator|Here we are at Bikini Bottom, and today we will be following my favorite creature SpongeBob SquarePants on his adventures around Bikini Bottom.}}
+(if booting up the game)
+{{L|SpongeBob|Let me just grab some pants.}}
+
+==Right Side==
+{{L|Sea ant|Popcorn! Get your popcorn here! Popcorn! Get your popcorn here!}}
+{{L|Plankton|Silence! The time has come to witness-- ''[realizes the camera is not on him]'' Down here, you moron! ''[the camera moves to the bottom left]'' No, here. ''[the camera moves to the right]'' No. ''[the camera moves center left]'' No fool, I'm right here. ''[the camera finally centers on him]'' Good. The time has come to witness my greatest creation. Feast your eyes on this. ''[the sea ants laugh at his appearance on The Date Show]'' Uh...wait, wrong part. ''[the sea ants boo at the police lineup]'' Whoops, uh... Just a moment. Yes, I have constructed an exact replica of Mr. Krabs.}}
+{{L|Sea ants|Ooh! ''[Plankton activates the elevator. The elevator doors open; there's nothing inside, then RoboKrabs silhouette prints itself on the wall]''}}
+{{L|Plankton|Can you please draw the elevator in the correct location? ''[the elevator doors close; the animator erases the elevator and puts in on the silhouette with a paintbrush, then RoboKrabs comes out]'' Your job will be to assist RoboKrabs and collect as many Krabby Patty ingredients as possible.}}
+
+==Wrong Side==
+
+[[Category:Transcripts]]

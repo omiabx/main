@@ -1,0 +1,16 @@
+{{ShortTr
+|titlecard = 2019 Kids' Choice Awards short 012.png
+|shortnumber = 4
+|airdate = {{Time|March 23}}, {{Time|2019}} 
+|briefsummary = {{Link|SpongeBob}} wins a Nickelodeon blimp, but he and {{Link|Patrick}} do not know what it is
+|title = 2019 Kids' Choice Awards short
+}}
+{{L|''[An orange Nickelodeon blimp falls from above and hits Patrick on the head.]''}}
+{{L|Patrick|Oh! A fancy sandwich! ''[inhales the blimp]'' Smells like salami.}}
+{{L|SpongeBob|No, Patrick! ''[takes the blimp out of Patrick's nose]'' Orange, blimp shaped, it's obviously... A visitor from beyond! Tell us your secrets!}}
+{{L|''[A hatch opens, revealing some microphones.]''}}
+{{L|French Narrator|Here are more of tonight's winners.}}
+{{L|''[He announces some of the winners.]''}}
+{{L|SpongeBob|I don't understand.}}
+{{L|Patrick|Me neither. ''[it is revealed that he was eating the blimp]'' Why don't you taste like salami?}}
+[[Category:Transcripts]]

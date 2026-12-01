@@ -1,0 +1,19 @@
+{{ShortTr
+|titlecard = 2000 Kids' Choice Awards short 004.png
+|shortnumber = 1
+|airdate = {{Time|April 15}}, {{Time|2000}}
+|briefsummary = {{Link|SpongeBob}} and {{Link|Patrick}} announces the nominees and winner for Favorite Cartoon
+|title = 2000 Kids' Choice Awards short
+}}
+{{L|''[At the Kids' Choice Awards, SpongeBob is introducing the next category while Patrick is crying.]''}}
+{{L|SpongeBob|Hey, everybody! It's time to... uh... what's wrong, Patrick?}}
+{{L|Patrick|I wanted to give out the next award! ''[continues to cry]''}}
+{{L|SpongeBob|You're just in time, Patrick! We're announcing it now. Can you guess what this award is for?}}
+{{L|Patrick|The pinkest starfish in an animated series?}}
+{{L|SpongeBob|Guess again.}}
+{{L|Patrick|Oh... prettiest shorts?}}
+{{L|SpongeBob|Actually, it's Favorite Cartoon! Let's look at the nominees.}}
+{{L|Patrick|Ooh, nominees, nominees!}}
+{{L|''[The nominees for Favorite Cartoon are shown, then it transitions back to SpongeBob.]''}}
+{{L|SpongeBob|I'm nervous. Let's see who got your vote in this category! ''[transitions to a shot of the stage]'' Hand that blimp for Favorite Cartoon to... the Rugrats!}}
+[[Category:Transcripts]]

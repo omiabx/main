@@ -1,0 +1,15 @@
+{{ShortTr
+|title = Watch 
+|titlecard = SBMovie Watch short.png
+|shortnumber = 4
+|shorttype = The SpongeBob SquarePants Movie shorts
+|airdate = {{Time|2004}}
+}}
+{{L|SpongeBob|''[runs to Patrick]'' Hey Patrick, do you like my watch?}}
+{{L|Patrick|No. ''[walks away]''}}
+{{L|SpongeBob|''[runs to Patrick]'' Hey Patrick, do you like my watch?}}
+{{L|Patrick|No. ''[walks away]''}}
+{{L|''[SpongeBob stops and thinks, and puts the watch on his right arm.]''}}
+{{L|SpongeBob|''[runs to Patrick]'' Hey Patrick, do you like my watch?}}
+{{L|Patrick|''[looks at the watch]'' Ooohhh!}}
+[[Category:Transcripts]]

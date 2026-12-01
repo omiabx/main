@@ -1,0 +1,12 @@
+{{ShortTr
+|prev = SpongeBob Cheese Nips
+|title = Shrek
+|next = New Home
+|titlecard = SpongeBob with Katzenberg.jpg
+|shortnumber = 4
+|shorttype = Commercial shorts
+|airdate = Between {{Time|May 6}}, {{Time|2001}} and {{Time|April 20}}, {{Time|2002}}
+}}
+{{L|SpongeBob|''[gasps]'' Oh no. Cats-in-Burger. Cats-in-Burger... Cats-in-Burger! You put cats in your burgers? I'll have you shut down! Restaurant commission! Restaurant commission! ''[yells as he runs away]''}}
+{{L|Jeffrey Katzenberg|This is not that complicated. ''Katz-en-berg.''}}
+[[Category:Transcripts]]

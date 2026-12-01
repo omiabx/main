@@ -1,0 +1,14 @@
+{{ShortTr
+|title = Super Bowl LIII Halftime Show short
+|titlecard = Super Bowl LIII Halftime Show short.jpg
+|shortnumber = 2
+|shorttype = Miscellaneous shorts
+|airdate = {{Time|February 3}}, {{Time|2019}}
+|briefsummary = {{Link|Squidward}} introduces the {{W|Super Bowl LIII}}'s halftime show right before the song "{{W|Sicko Mode}}" plays
+}} 
+{{L|Squidward|''[happy]'' And now, a true musical genius, who needs no introduction!}}
+{{L|''[The scene changes to show Squidward's band, with SpongeBob doing his eager face. The scene changes back to Squidward.]''}}
+{{L|Squidward|''[grumpy]'' Ugh....}}
+{{L|Voiceover|It's lit!}}
+{{L|''[The scene changes to a couple of fish playing their trumpets, taken from a scene in the episode "Band Geeks." The short ends and "Sicko Mode" begins.]''}}
+[[Category:Transcripts]]

@@ -1,0 +1,20 @@
+{{ShortTr
+|title = Digital Cable
+|titlecard = Digital Cable.png
+|shortnumber = 1
+|airdate = {{Time|2003}}
+}}
+{{L|''[The Nicktoons logo is shown.]''}}
+{{L|Announcer|And now, Jimmy Neutron demonstrates digital cable on... uh, I mean, with, Squidward Tentacles.}}
+{{L|''[The Nicktoons logo opens up.]''}}
+{{L|Jimmy|Hi there, I'm Jimmy Neutron.}}
+{{L|Squidward|And I'm Squidward.}}
+{{L|Jimmy|And if you're watching this, then you're watching ''[tapping numbers]'' digital cable.}}
+{{L|Squidward|Ooh, digital.}}
+{{L|Jimmy|When you watch digital cable, you'll see things that you won't see on regular cable, like a stat moxi.}}
+{{L|Squidward|A who moxi?}}
+{{L|Jimmy|A stat moxi. It's a glitch or an interruption in the digital signal, so on regular cable, Squidward might look like this. ''[presses a button]''}}
+{{L|Squidward|Can I leave now? ''[freezes up]''}}
+{{L|Jimmy|But if we were watching digital cable and there were a stat moxi, then Squidward might look like this. ''[presses the stat moxi thing]''}}
+{{L|Squidward|I still don't see what you ''[glitching]'' mean. ''[slaps his forehead]'' Ugh, that's a whole new kind of pain.}}
+[[Category:Transcripts]]

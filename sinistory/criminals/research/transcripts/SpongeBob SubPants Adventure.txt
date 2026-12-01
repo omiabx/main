@@ -1,0 +1,11 @@
+{{Transcript-incomplete}}
+{{RideTr
+|title = SpongeBob SubPants Adventure
+|image = SpongeBob SubPants Adventure.png
+|ridenumber = 4
+|opened = {{Time|May 23}}, {{Time|2015}}
+}}
+{{L|''[the [[SpongeBob SquarePants Theme Song]] plays.]''}}
+{{L|SpongeBob|Oh hello there. You don't look like from round there. Oh, yeah. You're the visitors.}}
+{{L|Patrick|Oh hello.}}
+[[Category:Transcripts]]

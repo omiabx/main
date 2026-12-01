@@ -1,0 +1,12 @@
+{{ShortTr
+|titlecard = PatBlimp KCA 2021 short.jpg
+|shortnumber = 5
+|airdate = {{Time|March 13}}, {{Time|2021}} 
+|briefsummary = {{Link|SpongeBob}} wins a Nickelodeon blimp, which he and {{Link|Patrick}} both mistake for as a rock
+|title = 2021 Kids' Choice Awards short
+}}
+{{L|''[An orange Nickelodeon blimp falls onto Patrick's head.]''}}
+{{L|Patrick|Hey, this weird-shaped rock just hit me in the head. ''[hits his head with the blimp]'' Yep. Definitely a rock.}}
+{{L|SpongeBob|I wish I had a rock. ''[Patrick hands the blimp to him]'' Whoa. Patrick, for me? ''[grabs the blimp and spins around with it]'' This is the best weird rock you've ever given me! Thank you!}}
+{{L|Patrick|''[claps]'' Congratulations!}}
+[[Category:Transcripts]]

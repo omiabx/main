@@ -1,0 +1,17 @@
+{{ShortTr
+|title = Wild Cod
+|titlecard = Wild Cod.png
+|shortnumber = 8
+|shorttype = NFL shorts
+|airdate = {{Time|January 16}}, {{Time|2022}}
+}}
+{{L|''[The short starts with SpongeBob and Patrick running in fear.]''}}
+{{L|SpongeBob|Wild cod! Wild cod!}}
+{{L|Patrick|Wild cod! Wild cod!}}
+{{L|SpongeBob and Patrick|Wild cod! Wild cod! ''[both run into Sandy]''}}
+{{L|Sandy|What in tarnation's goin' on?}}
+{{L|SpongeBob|We heard Perch Perkins say something about wild cod, eliminations, and large creatures.}}
+{{L|Patrick|Yeah, large creatures!}}
+{{L|Sandy|Huh? Ohhh... the game is called ''football''. Perch Perkins was sayin' wild ''card'', and it's a game. One team is about to be eliminated, and those large creatures are football players. We should all go watch the game!}}
+{{L|Patrick|Football? Is that a smelly ball made of feet? Yuck!}}
+[[Category:Transcripts]]

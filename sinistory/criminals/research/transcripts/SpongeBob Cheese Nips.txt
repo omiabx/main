@@ -1,0 +1,12 @@
+{{ShortTr
+|title = SpongeBob Cheese Nips
+|titlecard = SpongeBob Cheese Nips Commercial.png
+|shortnumber = 3
+|airdate = {{Time|2001}}
+}}
+{{L|''[The SpongeBob SquarePants Cheese Nips box is on the tsunami.]''}}
+{{L|Narrator|Introducing new SpongeBob SquarePants Cheese Nips.}}
+{{L|''[The tsunami removing, making it splash the SpongeBob SquarePants Cheese Nips box.]''}}
+{{L|SpongeBob|''[pulls the drain, making it drain the whole ocean]'' Uh oh.}}
+{{L|''[The sun appears, making everyone turning into a variety of a snack.]''}}
+[[Category:Transcripts]]

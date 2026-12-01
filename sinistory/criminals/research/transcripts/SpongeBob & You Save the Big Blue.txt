@@ -1,0 +1,26 @@
+{{ShortTr
+|title = SpongeBob & You Save the Big Blue
+|titlecard = SpongeBob & You Save the Big Blue.png
+|shortnumber = 1
+|shorttype = The Big Green Help shorts
+|airdate = {{Time|April 22}}, {{Time|2009}}
+}}
+{{L|Johnny|And now a special message from SpongeBob SquarePants}}
+{{L|''[scene cuts to SpongeBob watering flowers]''}}
+{{L|SpongeBob|Dee, dee, doo, doo... Here is some for you. And here is a little for you. And, that should do it for today. ''[his eyes goes out and then it cuts to Patrick's rock where he left the garden hose on. Cuts back to SpongeBob]'' Patrick's wasting water! ''[he leaves and left the watering can rotating in the air. He then comes back and puts it down, walks down to Patrick's rock, turns the water off and knocks on it]''}}
+{{L|Patrick|''[gets out]'' Hey, SpongeBob! What's up?}}
+{{L|SpongeBob|Patrick, did you know you left this hose on?}}
+{{L|Patrick|Yeah, I was leaving it on to water my plant.}}
+{{L|SpongeBob|Well, leaving a hose running can waste ''[his face turns wise and the voice changes]'' thousands of gallons of water per month.}}
+{{L|Patrick|Really?! ''[SpongeBob turns normal]'' Well how many gallons are wasted when you leave the sink and shower running?}}
+{{L|SpongeBob|Daaaaaaaaah!}}
+{{L|''[SpongeBob jumps into Patrick's house and sucks the water up]''}}
+{{L|Patrick|Now what, SpongeBob?}}
+{{L|SpongeBob|Now, we put this captured water to good use.}}
+{{L|''[scene cuts to Patrick watering Mrs. Puff's flowers by using SpongeBob as a watering can]''}}
+{{L|Mrs. Puff|''[from the window]'' Thanks for watering my flowers, boys.}}
+{{L|SpongeBob & Patrick|Sure thing, Mrs. Puff!}}
+{{L|SpongeBob|See Patrick, saving a little water goes a long way.}}
+{{L|''[outro starts]''}}
+{{L|Johnny|For more ways SpongeBob and you can save the Big Blue go to nick.com/biggreenhelp.}}
+[[Category:Transcripts]]

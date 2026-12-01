@@ -1,0 +1,9 @@
+# Large media stays out of git (GitHub 100 MB limit); files are sent directly instead
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.m4a
+*.zip
+criminals/ref/grid/
+criminals/footage/

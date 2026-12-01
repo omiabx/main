@@ -1,0 +1,15 @@
+{{ShortTr
+|prev = Sandy Cheeks Explains a Turnover 
+|title = A Football is a Seed
+|next = Touchdown 1
+|titlecard = A Football is a Seed 005.png
+|shortnumber = 7
+|shorttype = NFL shorts
+|airdate = {{Time|January 10}}, {{Time|2021}}
+}}
+{{L|''[The scene starts with SpongeBob walking out of the Krusty Krab kitchen with a tray containing a Krabby Patty with fries and a drink.]''}}
+{{L|SpongeBob|Boy, that sure was a great touchdown, huh, Patrick? ''[presents the meal to Patrick]'' They finally got the ball right where they wanted it.}}
+{{L|Patrick|It's not a ball, SpongeBob. It's a seed. ''[a thought bubble appears with a younger Patrick planting the football as a seed]'' When you get a touchdown, they let you plant it in the end zone, ''[it grows into a goalpost, with several footballs passing through]'' and that's how you grow your goalpost!}}
+{{L|SpongeBob|You must be the smartest guy I know.}}
+{{L|Patrick|Indubitably. ''[attempts to drink from the cup, but its drinking straw pokes his left eye]'' Ow!}}
+[[Category:Transcripts]]

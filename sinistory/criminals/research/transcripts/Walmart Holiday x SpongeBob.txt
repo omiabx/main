@@ -1,0 +1,13 @@
+{{ShortTr
+|title = Walmart Holiday x SpongeBob
+|titlecard = Walmart Holiday x SpongeBob 004.png
+|airdate = {{Time|December 3}}, {{Time|2024}}
+}}
+{{L|''[The commercial opens with an outside shot of SpongeBob's house, with a Walmart box floating down and landing at his front door. The scene then cuts to a brief shot of the box before the camera pans to SpongeBob's upper window, with him peeking at said box. He slides down and collects the box off-screen, with the sounds of his door opening and closing. He then enters the living room with said box, where Gary is waiting for him.]''}}
+{{L|SpongeBob|Gary! For me?}}
+{{L|Gary|''[as SpongeBob opens the box]'' Meow!}}
+{{L|''[SpongeBob reaches inside the box and pulls out a jellyfish lamp post. He gasps in excitement.]''}}
+{{L|SpongeBob|Now I can really party with the jellies!}}
+{{L|''[Gary taps the top of the lamp post with one of his eyestalks, making the jellyfish inside move and emit glowing lights with transitioning colors. He and SpongeBob start dancing while the narrator talks.]''}}
+{{L|Narrator|With Walmart gifts they'll love at $25 and under, give the gift that shows you get them.}}
+[[Category:Transcripts]]

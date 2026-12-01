@@ -1,0 +1,14 @@
+{{ShortTr
+|title = Splash
+|titlecard = Splash.png
+|shortnumber = 6
+|shorttype = Commercial shorts
+|airdate = {{Time|2004}}
+}}
+{{L|Eggoman|Ah... the sea.}}
+{{L|SpongeBob|Another beautiful day!}}
+{{L|''[Eggoman falls into the sea, and it gets dark.]''}}
+{{L|Patrick|Ooh, it's getting dark!}}
+{{L|Squidward|Relax, it's just a solar eclipse.}}
+{{L|''[Footage of the waffles and the box are shown.]''}}
+[[Category:Transcripts]]

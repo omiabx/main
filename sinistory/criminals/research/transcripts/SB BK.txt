@@ -1,0 +1,13 @@
+{{ShortTr
+|prev = SpongeBoard
+|title = SB BK
+|titlecard = SB BK FINAL.png
+|shortnumber = 1
+|shorttype = SpongeBob SquarePants vs. The Big One shorts
+|airdate = {{Time|March 11}}, {{Time|2009}}
+}}
+{{L|''[At first glance, we see SpongeBob and Patrick both staring at a surfboard wedged into the sand, as a small portion of waves appear on-screen.]''}}
+{{L|Patrick|So surfboards like waves?}}
+{{L|SpongeBob|They sure do!}}
+{{L|''[SpongeBob and Patrick then begin waving at the surfboard while laughing simultaneously as the short ends.]''}}
+[[Category:Transcripts]]

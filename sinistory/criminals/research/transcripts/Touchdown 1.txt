@@ -1,0 +1,11 @@
+{{ShortTr
+|prev = A Football is a Seed
+|title = Touchdown 1
+|next = Touchdown 2
+|titlecard = Spongebob touchdown.png
+|shortnumber = 8
+|shorttype = NFL shorts
+|airdate = {{Time|January 10}}, {{Time|2021}}
+}}
+{{L|''[The scene opens with everyone celebrating at the Krusty Krab. SpongeBob rips himself in half, and the sponge parts spin around and reunite back to his original self.]''}}
+[[Category:Transcripts]]

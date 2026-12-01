@@ -1,0 +1,14 @@
+{{ShortTr
+|prev = What if SpongeBob Was Gone? (Patrick)
+|title = Separation Anxiety
+|next = Surfing Dreams
+|titlecard = Separation Anxiety.jpg
+|shortnumber = 2
+|shorttype = SpongeBob SquarePants vs. The Big One shorts
+|airdate = {{Time|April 22}}, {{Time|2009}}
+}}
+{{L|''[SpongeBob is surfing until he wipes out.]''}}
+{{L|Patrick|Tsk, tsk, tsk. ''[holds the glue and sticks it on the surfboard]'' Apply the sauce. ''[cuts to him surfing the waves]'' I... will not... be separated... from... this... surfboard! ''[looks at rock]'' Rock! Separate, separate! ''[a skeleton of Patrick pops out of his skin and lands on the sand, while Patrick's skin is washed up on the sand]''}}
+{{L|Patrick's skeleton|I like your sandals.}}
+{{L|Patrick's skin|Thanks. We're inseparable.}}
+[[Category:Transcripts]]

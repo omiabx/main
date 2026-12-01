@@ -1,0 +1,11 @@
+{{Transcript-incomplete}}
+{{ShortTr
+|title = Intelligent Financial Life
+|titlecard = 0QWDUF05Q9YKVOY HeyLetsGo for Envestnet 1.png
+|shortnumber = 14
+|airdate = {{Time|2022}}
+}}
+{{L|Megan Greene|As a financial advisor, I use Envestnet to track everything ''[shows the stats in Envestnet]'' all in one place to help clients live in Intelligent Financial Life. This one guy. Eugene. Very complex finances.}}
+{{L|''[Envestnet opens up Mr. Krabs.]''}}
+{{L|Megan Greene|Hey, Mr. Krabs, how's it going?}}
+[[Category:Transcripts]]

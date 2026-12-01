@@ -1,0 +1,17 @@
+{{ShortTr
+|prev = Super Bowl LIII Halftime Show short 
+|title = What is Football?
+|next = Slime Time!
+|titlecard = What is Football 001.png
+|shortnumber = 3
+|shorttype = NFL shorts
+|airdate = {{Time|January 10}}, {{Time|2021}}
+}}
+{{L|''[The scene starts at the Krusty Krab with the customers cheering and waiting to watch a football game.]''}}
+{{L|SpongeBob|Oh boy! I can't wait to watch football!}}
+{{L|Patrick|Me either, but uhh... what is football, SpongeBob?}}
+{{L|SpongeBob|I have no idea, but Sandy sure seems excited. Maybe she can explain it.}}
+{{L|Sandy|''[wearing a football jersey and a foam finger on her right hand]'' Yee-haw! ''[slaps and twirls the football]'' Let's slap the old pigskin around the gridiron! ''[squeezes the football, revealing a cowboy boot. A tiny flea appears atop the football]'' Bootleg! Flea flicker! ''[flicks the flea]'' Hot dogie! ''[shows a hot dog with the football as its weenie]'' It's playoff football time! Woo! }}
+{{L|SpongeBob and Patrick|Uhhh...}}
+{{L|Sandy|Fake punt! Quarterback sneak! Texas forever! Hee-haw!}}
+[[Category:Transcripts]]

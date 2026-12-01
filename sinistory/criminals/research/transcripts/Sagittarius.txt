@@ -1,0 +1,10 @@
+{{ShortTr
+|title = Sagittarius
+|titlecard = Astrology with Squidward - Sagittarius.png
+|shortnumber = 5
+|shorttype = Astrology with Squidward shorts
+|airdate = {{Time|2000}} - {{Time|2001}}
+}}
+{{L|Narrator|And now, Astrology with Squidward.}}
+{{L|Squidward|''[plays clarinet]'' Today, we explore Sagittarius. Sign of the uh... half-horse, half-guy with a bow and arrow. The good thing about Sagittarians: they have great aim. The bad thing about them: they poop while they're walking. So never march behind them in a parade. My prediction for Sagittarius in the coming year: you won't eat enough green vegetables. ''[gong sounds]'' I'm Squidward, your Nicktoon astrologer reminding you that if you smelt it, chances are, you dealt it. ''[plays clarinet]''}}
+[[Category:Transcripts]]
