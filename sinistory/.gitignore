@@ -11,3 +11,4 @@ criminals/footage/
 *.mpg
 *.part
 *.onnx
+*.log
