@@ -27,7 +27,16 @@ if sys.argv[1] == "prepare":
     print(len(qids), "clips,", round(pos / SR, 1), "s total")
 else:
     idx = json.load(open(OUT + "batch_index.json"))
-    voc = rd(glob.glob(OUT + "batch_mix_(Vocals)*.wav")[0]); mix = rd(OUT + "batch_mix.wav"); rep = {}
+    whole = glob.glob(OUT + "batch_mix_(Vocals)*.wav")
+    if whole: voc = rd(whole[0])
+    else:   # batch was separated in parts (cut at clip gaps, see part_cuts.json): stitch them back in order
+        cuts = json.load(open(OUT + "part_cuts.json")); pv = []
+        for i in range(len(cuts) - 1):
+            p = rd(glob.glob(OUT + f"part{i + 1}_(Vocals)*.wav")[0]); L = cuts[i + 1] - cuts[i]
+            assert abs(len(p) - L) < 64, (i, len(p), L)
+            pv.append(p[:L] if len(p) >= L else np.vstack([p, np.zeros((L - len(p), 2), np.float32)]))
+        voc = np.concatenate(pv)
+    mix = rd(OUT + "batch_mix.wav"); rep = {}
     db = lambda x: round(float(20 * np.log10(np.sqrt(np.mean(x.astype(np.float64) ** 2)) + 1e-9)), 1)
     for q, v in idx.items():
         a = voc[v["start"]:v["end"]]; m = mix[v["start"]:v["end"]]; wr(OUT + f"{q}.vocals.wav", a)
