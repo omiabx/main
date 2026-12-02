@@ -1,0 +1,50 @@
+{
+ "BB01": {
+  "start": 564.18,
+  "end": 566.85,
+  "score": 1.0,
+  "heard": "you ma'am are a parole violator"
+ },
+ "DR01": {
+  "start": 582.16,
+  "end": 586.14,
+  "score": 1.0,
+  "heard": "litterbugs this is why i joined the force"
+ },
+ "KP03": {
+  "start": 808.66,
+  "end": 811.08,
+  "score": 1.0,
+  "heard": "i am a huge spongebob fan"
+ },
+ "LC01": {
+  "start": 106.98,
+  "end": 111.44,
+  "score": 1.0,
+  "heard": "there ain't nothing worse than a thief thieves need to be locked up forever"
+ },
+ "HM03": {
+  "start": 667.56,
+  "end": 671.98,
+  "score": 1.0,
+  "heard": "i'm the one who gave him the uniform in the first place he's my responsibility"
+ },
+ "SP02": {
+  "start": 585.2,
+  "end": 592.12,
+  "score": 1.0,
+  "heard": "i'm the last person i would have suspected but i was looking for me all the time it's the perfect crime"
+ },
+ "WN02": {
+  "start": 344.98,
+  "end": 349.8,
+  "score": 0.95,
+  "heard": "only three hundred sixty four days and years left"
+ },
+ "OR03": {
+  "start": 679.8,
+  "end": 681.9,
+  "score": 1.0,
+  "heard": "i'm afraid we're gonna have to take you in"
+ }
+}
