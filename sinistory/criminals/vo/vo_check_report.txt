@@ -1,1 +1,89 @@
 ===== VO_T09_10_55.mp3
+IDENTIFIED: COLD OPEN (match 100%; next PART 3: WRONG PERSON, EVERY TIME 11%)
+paragraphs:
+  0:   0.00- 21.44  In January of twenty nineteen, the Bikini Bottom police fina
+  1:  22.02- 25.00  She lets him go. She even has a slogan ready.
+  2:  25.00- 48.56  The jail in Bikini Bottom is so full that the villain walks 
+  3:  49.10- 68.28  So I pulled every SpongeBob episode transcript I could find,
+  4:  68.94- 81.18  Somewhere in the middle of this, I'll show you who has the l
+issues: none (word-for-word match)
+===== VO_T09_11_19.mp3
+IDENTIFIED: PART 1: THE USUAL SUSPECTS (match 99%; next PART 3: WRONG PERSON, EVERY TIME 9%)
+paragraphs:
+  0:   0.00- 21.50  Let's start with the mugshots. Squidward Tentacles. In Good 
+  1:  21.90- 25.44  That's a ten year sentence for reading somebody's ID.
+  2:  26.32- 47.70  Sandy Cheeks. This one is genuinely upsetting. In Someone's 
+  3:  47.90- 57.78  They cuff her. The guy who was wearing her skin as a coat do
+  4:  58.54- 78.14  Patrick Star got booked in The Smoking Peanut, after somebod
+  5:  78.14- 95.66  SpongeBob is the one you'd expect to have a clean record, an
+  6:  96.68-118.14  And then there's Mr. Krabs, who has an actual conviction. In
+  7: 118.52-124.28  Hold on to that one, because it doesn't stick, and how it do
+  8: 124.92-138.68  That's basically the whole main cast in handcuffs, and Plank
+issues:
+  @0:04.72 replace: script 'whatshisname' / heard 'what's his name'
+  @0:35.90 replace: script 'treedome' / heard 'tree dome'
+===== VO_T09_11_52.mp3
+IDENTIFIED: PART 2: BLAME THE BOMB? (match 99%; next COLD OPEN 10%)
+paragraphs:
+  0:   0.00- 19.76  Whenever Bikini Bottom gets this strange, somebody brings up
+  1:  20.52- 43.12  So the theory goes that everybody down there is a mutant, an
+  2:  44.10- 58.72  Fine. Say the bomb is canon anyway. Radiation still doesn't 
+issues:
+  @0:36.86 delete: script 'quote' / heard ''
+  @0:57.08 replace: script 'pufferfish' / heard 'puffer fish'
+===== VO_T09_12_10.mp3
+IDENTIFIED: PART 3: WRONG PERSON, EVERY TIME (match 100%; next PART 1: THE USUAL SUSPECTS 11%)
+paragraphs:
+  0:   0.00- 17.56  Mrs. Puff runs a boating school, and she has spent her whole
+  1:  18.08- 23.64  The cops take that as a confession, which, fair. And then Mr
+  2:  24.08- 30.56  So they lock her up instead. The episode ends with her teach
+  3:  31.50- 38.60  Season three, Doing Time. SpongeBob wrecks the boat during a
+  4:  38.96- 49.84  By season eight, it's written into the law. In Oral Report, 
+  5:  49.84- 67.14  Think about what that rule actually does. The most dangerous
+  6:  67.88- 76.70  And it keeps piling up. She gets cuffed outside her own scho
+  7:  77.30- 81.98  And by twenty twenty-two, in Potato Puff, the cops don't eve
+  8:  82.66-102.00  So I counted. Every time Mrs. Puff gets arrested or shows up
+  9: 102.82-113.06  Quick thing while the cops are busy with Mrs. Puff. If you'r
+issues: none (word-for-word match)
+===== VO_T09_12_42.mp3
+IDENTIFIED: PART 4: THE COURT OF "OH, WHAT THE HECK" (match 100%; next ENDING 9%)
+paragraphs:
+  0:   0.00- 16.74  If you make it as far as court, it doesn't get any better. I
+  1:  17.26- 35.10  Patrick panics and drives off a cliff, straight into the jai
+  2:  35.64- 42.56  No precedent, so whatever, lock up the sponge. SpongeBob doe
+  3:  43.26- 53.92  Now remember Mr. Krabs and the jury of sick customers. Guilt
+  4:  54.58- 71.30  Next scene, everything's back to normal, and Squidward is in
+issues: none (word-for-word match)
+===== VO_T09_13_04.mp3
+IDENTIFIED: PART 5: TO PROTECT AND SERVE (match 100%; next COLD OPEN 10%)
+paragraphs:
+  0:   0.00- 10.68  Then there are the police themselves. In SpongeBob Meets the
+  1:  11.32- 18.76  And then there's Call the Cops, where an officer arrests Pla
+  2:  19.38- 25.84  She also takes the Krabby Patty formula as evidence, so Krab
+  3:  25.84- 42.44  Meanwhile, Patrick wanders in covered in ice cream, and the 
+issues: none (word-for-word match)
+===== VO_T09_13_19.mp3
+IDENTIFIED: PART 6: FOLLOW THE MONEY (match 100%; next PART 1: THE USUAL SUSPECTS 10%)
+paragraphs:
+  0:   0.00- 15.12  So if the law in Bikini Bottom isn't really about who did wh
+  1:  15.80- 21.72  Robbing a bank is the lesser crime. Going after Mr. Krabs's 
+  2:  22.70- 35.60  Watch who it lets go, too. In Growth Spout, Krabs runs out o
+  3:  36.18- 38.18  The police give him a ride home.
+  4:  38.78- 46.26  When Squidward catches him and actually calls the police, Kr
+  5:  46.26- 55.78  In Sweet and Sour Squid, the police arrest Plankton because 
+  6:  56.48- 63.32  The horrible music was Squidward's. SpongeBob starts to expl
+  7:  63.98- 73.62  Which brings us back to the full jail. Plankton is heading f
+  8:  73.62- 78.86  Krabs takes the deal on the spot, and the Krusty Krab become
+  9:  79.56- 85.72  Then the officer comes back with a prison truck full of new 
+  10:  86.28- 94.84  Krabs starts selling the regular customers a prison-themed b
+  11:  95.40-101.36  Remember, this is the same Mr. Krabs who stood on a barrel b
+  12: 102.10-106.14  He meant it. He just didn't mention he'd be charging the tow
+issues:
+  @0:19.10 replace: script 'krabs's' / heard 'krabs''
+===== VO_T09_14_04.mp3
+IDENTIFIED: ENDING (match 100%; next PART 5: TO PROTECT AND SERVE 10%)
+paragraphs:
+  0:   0.00-  9.48  At the end of The Krusty Slammer, Plankton's sentence runs o
+  1:  10.16- 13.04  Squidward, for the record, had already reviewed the place.
+issues: none (word-for-word match)
+DONE

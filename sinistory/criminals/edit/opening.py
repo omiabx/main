@@ -139,6 +139,7 @@ board_items = [(ta - board_start, *rest) for ta, *rest in board_items]
 vo_beat(2, [
     (None, FootShot(KS, 60.3, 1.0, 1.12, cx=0.5, cy=0.45, tag=TAG, freeze=True), ("whoosh", -18)),
     ("and if you look at who's taking up the cells", FootShot(KS, 60.3, 1.4, 2.1, cx=0.40, cy=0.62, tag=TAG, freeze=True), None),
+    ("because this isn't a town full of planktons", FootShot(KS, 34.6, 1.05, 1.2, cx=0.5, cy=0.4, tag=TAG, freeze=True), ("pop", -16)),
     ("squidward has done time", SuspectBoard("BIKINI BOTTOM P.D.  ·  BOOKINGS", board_items, []), ("whoosh", -14)),
 ], tail=1.0)
 total = cur
