@@ -274,7 +274,12 @@ def clip(q, pre=0.12, post=0.30):
     global cur
     r = R[q]; ep = slug(r["ep"]); s0, e0 = (TRIM[q]["start"], TRIM[q]["end"]) if q in TRIM else (r["ep_start"], r["ep_end"])
     s, e = s0 - pre, e0 + post
-    CLIPI.append(len(audio)); audio.append((cur, load_audio(src(ep), s, e - s, 0.03), 0.0))
+    if os.environ.get("NOMUSIC"):   # speech-only stem from vocals_batch.py (music removed)
+        a = load_audio(CR + f"audio_clean/{q}.vocals.wav", 0, None, 0.03); n = int(round((e - s) * SR))
+        a = a[:n] if len(a) >= n else np.vstack([a, np.zeros((n - len(a), 2), np.float32)])
+    else:
+        a = load_audio(src(ep), s, e - s, 0.03)
+    CLIPI.append(len(audio)); audio.append((cur, a, 0.0))
     add_shot(cur, e - s, FootShot(src(ep), s, 1.0, 1.04, tag=tag(ep), **CLIPSRC_OVERRIDE.get(q, {})))
     cur += e - s
 
@@ -307,6 +312,17 @@ for i in CLIPI:
 
 if os.environ.get("DRY"):
     print("TOTAL", round(total, 2), "s =", f"{int(total//60)}:{total%60:04.1f}", "shots", len(timeline)); sys.exit()
+if os.environ.get("AUDIO_ONLY"):   # rebuild soundtrack only; reuse an existing picture (VIDEO_SRC)
+    sfx_events = []
+    for t0, d, sh, extra in sorted(timeline, key=lambda x: x[0]):
+        if not isinstance(sh, FootShot): sh.prep(d)
+        for rt, name, db in list(getattr(sh, "sfx", [])) + extra: sfx_events.append((t0 + rt, name, db))
+    cache = {}
+    for t, name, db in sfx_events:
+        if t >= total: continue
+        if name not in cache: cache[name] = load_audio(SFXD + name + ".wav", 0, None, 0.0)
+        audio.append((t, cache[name], db))
+    wav = out.replace(".mp4", ".mix.wav"); mix(audio, total, wav); print("mix written", wav, round(total, 2)); sys.exit()
 # ---------- render (lazy prep, free after use) ----------
 vid = out.replace(".mp4", ".video.mp4"); wr = Writer(vid); sfx_events = []
 timeline.sort(key=lambda x: x[0]); idx = 0; active = None

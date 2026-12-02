@@ -12,3 +12,5 @@ criminals/footage/
 *.part
 *.onnx
 *.log
+assets/sep_models/
+third_party/
