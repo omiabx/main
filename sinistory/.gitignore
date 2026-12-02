@@ -10,3 +10,4 @@ criminals/footage/
 *.mpeg
 *.mpg
 *.part
+*.onnx
