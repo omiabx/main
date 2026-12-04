@@ -1,4 +1,4 @@
-# SpongeBob Should Be BROKE.. (script v2, fact-checked)
+# SpongeBob Should Be BROKE.. (script v3, FINAL, approved)
 
 Status: every line below is ✅ verified on transcript + audio + frames (details and disc times in VERIFICATION_LOG.md). Nothing is left unverified.
 
@@ -8,7 +8,7 @@ How to read this:
 - `[GFX]` = graphic in your reference style (polaroid + red pin, paper cards, red pen). `[SFX]` = one short synthesized hit, no beds, no music.
 - Numbers are already spelled out the way Jeremy should say them.
 
-Estimated length: 1,986 narration words at your 163 wpm ≈ 12:10, plus about 3:30 of character clips (trimmed tight) ≈ **15:30 total**. That's about three minutes longer than your reference (12:11). If you want it nearer thirteen minutes, these come out cleanly without breaking anything: Skill Crane (Part 1), Plankton's Good Eye (Part 1), Pickles (Part 2), and the Jellyfish Hunter bill (Part 4). Together that's about 1:45.
+Estimated length: 1,854 narration words at your 163 wpm ≈ 11:22, plus about 3:05 of character clips ≈ **13:50 total**. Approved cuts applied: Skill Crane, Plankton's Good Eye, Pickles, Jellyfish Hunter (clip letters E, L, R, AK are retired, so the lettering skips).
 
 ---
 
@@ -61,7 +61,7 @@ Sources for the real-world lines: Hillenburg, Wikipedia (SpongeBob SquarePants c
 
 ---
 
-## 1. PART 1: THE PAYCHECK (2:35 to 7:20)
+## 1. PART 1: THE PAYCHECK (2:35 to 6:35)
 
 [PART CARD: typewriter "PART 1", condensed title "THE PAYCHECK", red underline] [SFX: typewriter + ding]
 
@@ -74,13 +74,7 @@ To be fair to Mr. Krabs, which I don't get to say much on this channel, SpongeBo
 
 And by the end of that episode Krabs really does hand him a stack of bills, plus a bonus. Then he takes the bonus back about a second later. But the paycheck is real, and I want you to remember it, because it's the most generous thing Krabs does in this whole video.
 
-Payday shows up again in Skill Crane, and the timing is suspicious. Squidward has just told Krabs he's out of money for the claw machine, and a moment later Krabs comes out of his office with good news.
-
-(CLIP E)
-
-SpongeBob gets a check. Squidward gets his as a sack of quarters, and Krabs's claw machine runs on quarters.
-
-Then there's Squid on Strike. Squidward is complaining that Krabs hardly pays them at all, and Krabs says that reminds him, he's got something for them. Squidward sniffs his envelope like it's a fine wine.
+Two years later there's Squid on Strike. Squidward is complaining that Krabs hardly pays them at all, and Krabs says that reminds him, he's got something for them. Squidward sniffs his envelope like it's a fine wine.
 
 (CLIP F)
 
@@ -105,10 +99,6 @@ In Pest of the West, Krabs finally offers him one.
 The raise is a dollar sticking out of a wallet with a steel trap behind it. Krabs pulls it back, demonstrates on his own claw, and SpongeBob asks the obvious question.
 
 (CLIP K)
-
-In Plankton's Good Eye, SpongeBob even gets promoted. We only catch the end of that conversation, which is honestly enough.
-
-(CLIP L)
 
 Then there's overtime. In The Abrasive Side, Krabs walks up and asks for an extra seventeen-hour shift that night, and SpongeBob starts to say yes before his new, rude side takes over and asks to get paid for it. Krabs has to look the word up.
 
@@ -136,7 +126,6 @@ The only thing standing between SpongeBob and working for nothing is the law, an
 | Clip | Status | Source | Audio |
 |---|---|---|---|
 | D | ✅ | Squeaky Boots, f01 ~2:48:14 | SPONGEBOB: "Oh, uh, Mr. Krabs? Can I get my paycheck?" |
-| E | ✅ | Skill Crane, f09 0:05:02 to 0:05:14 | KRABS: "Boys, it's payday!" SPONGEBOB: "But Mr. Krabs, today is Monday." KRABS: "Uh... no, it's payday, me boy. Here's your check, SpongeBob." SPONGEBOB (sung): "Money, money, money!" |
 | F | ✅ | Squid on Strike, f06 0:12:36 to 0:12:43 | SQUIDWARD: "Ah, the sweet smell of payday." (pulls out underwear) "Huh?" KRABS: "Oh, sorry, that's me dry cleaning." |
 | G | ✅ | f06 0:12:44 to 0:12:52 | KRABS: "Here's your check. And here's yours, SpongeBob." SPONGEBOB: "I can't accept your money, Mr. Krabs. Grilling is my passion." |
 | GFX | ✅ | frame f06 0:12:55 | The bill, rebuilt in red pen on paper: Breathing 1.00 / Talking 5.00 / Standing 10.00 / Existing 2.00 / Lollygagging 2.00 / Chewing 1.00 |
@@ -144,7 +133,6 @@ The only thing standing between SpongeBob and working for nothing is the law, an
 | I | ✅ | Krusty Krab Training Video, f07 1:04:33 to 1:04:39 | NARRATOR: "Interfacing With Your Boss." SPONGEBOB: "Mr. Krabs, can I have a raise?" KRABS: "No." NARRATOR: "Good job, Mr. SquarePants!" |
 | J | ✅ | Pest of the West, f13 0:24:32 to 0:24:36 | KRABS: "Hey, SpongeBob, how about a raise?" SPONGEBOB: "Gee, thanks, Mr. Krabs!" |
 | K | ✅ | f13 0:24:38 to 0:24:43 | (trap snaps on Krabs) SPONGEBOB: "Doesn't that hurt?" KRABS: "Every time." |
-| L | ✅ | Plankton's Good Eye, n10 1:48:32 to 1:48:38 | KRABS: "And that's why your promotion means a fifty percent cut in salary. Understand, SpongeBob?" SPONGEBOB (salutes): "Yes, sir, Mr. Krabs." |
 | M | ✅ | The Abrasive Side, n07 2:19:01 to 2:19:33 | KRABS: "Ahoy there, SpongeBob. I need you to work an extra seventeen-hour shift tonight." SPONGEBOB: "Oh, sure thing, Mr..." ABRASIVE SPONGEBOB: "Sorry, Krabs, I'm busy, unless you're paying me overtime." KRABS (dictionary): "Overtime?... More money per hour... Oh, filthy, disgusting word!" (trim to fit) |
 | N | ✅ | Kooky Cooks, t08 2:08:4x | SPONGEBOB: "I love working free overtime!" SQUIDWARD: "Like I love the sweet embrace of death." |
 | O | ✅ | SpongeBob on Parade, t11 1:07:11 to 1:07:20 | KRABS: "Come on, boy-o. Let's go back to the Krusty Krab, where I can punish you proper with unpaid overtime for doing such a foolish thing." SPONGEBOB (both arms up): "Yay!" |
@@ -153,7 +141,7 @@ The only thing standing between SpongeBob and working for nothing is the law, an
 
 ---
 
-## 2. PART 2: THE DEDUCTIONS + CTA (7:20 to 10:05)
+## 2. PART 2: THE DEDUCTIONS + CTA (6:35 to 9:05)
 
 [PART CARD: "PART 2", "THE DEDUCTIONS"] [GFX: notebook ledger, a red tally per deduction]
 
@@ -161,10 +149,6 @@ The only thing standing between SpongeBob and working for nothing is the law, an
 
 ```
 A nickel would be bad enough if he got to keep it.
-
-In Pickles, season one, a customer wants his money back, and Krabs knows exactly where it's coming from.
-
-(CLIP R)
 
 In What Ever Happened to SpongeBob, he's running late.
 
@@ -203,7 +187,6 @@ Quick thing before we get to where the money goes. If you're enjoying this, subs
 
 | Clip | Status | Source | Audio |
 |---|---|---|---|
-| R | ✅ | Pickles, f01 2:05:31 to 2:06:06 | BUBBLE BASS: "I believe you owe me two bucks." KRABS: "Two bucks?" BUBBLE BASS: "Your guarantee." KRABS (to SpongeBob): "That two bucks is coming out of your paycheck." |
 | S | ✅ | What Ever Happened to SpongeBob?, f13 1:07:31 to 1:07:36 | KRABS (pocket watch): "He's already ten seconds late. I'm docking him a month's pay for this." |
 | T | ✅ | Krusty Dogs, n08 1:11:51 to 1:12:09 | SPONGEBOB: "Where am I, and what are these paramedics doing here?" KRABS: "You're back in your old kitchen. And the paramedics were here to revive ye." SPONGEBOB: "I was asleep?" KRABS: "Yeah, but just for a little while, so I only docked your pay for the time you were unconscious." |
 | U | ✅ | Home Sweet Rubble, n11 1:44:48 to 1:44:58 | SPONGEBOB: "So what do you say, Mr. Krabs? Will you help?" KRABS: "Well, I suppose I could join the cause... but it'll have to be our standard deal." SPONGEBOB: "A week of my wages per hour?" KRABS: "You got it, kiddo." |
@@ -211,11 +194,11 @@ Quick thing before we get to where the money goes. If you're enjoying this, subs
 | W | ✅ | Born Again Krabs, f08 0:10:17 to 0:10:41 | DUTCHMAN: "If you had to choose between SpongeBob and all the money I have in my pocket, which would you take?" KRABS: "That depends. How much money we talking about?" SPONGEBOB: "Mr. Krabs?" DUTCHMAN: "Sixty-two cents." KRABS: "I'll take the money." |
 | X | ✅ | f08 0:10:46 to 0:10:55 | SQUIDWARD: "Mr. Krabs, I can't believe I'm saying this, but how could you trade SpongeBob for sixty-two cents?" KRABS: "You think I could've gotten more?" |
 
-[CTA GFX: small receipt card "SUBSCRIBE ...... $0.00", red pushpin] [SFX: register ding]. It sits at about the 9:55 mark, after the strongest run of clips and before Part 3, so it doesn't interrupt a bit.
+[CTA GFX: small receipt card "SUBSCRIBE ...... $0.00", red pushpin] [SFX: register ding]. It sits at about the 8:55 mark, after the strongest run of clips and before Part 3, so it doesn't interrupt a bit.
 
 ---
 
-## 3. PART 3: WHERE THE MONEY GOES (10:05 to 13:05)
+## 3. PART 3: WHERE THE MONEY GOES (9:05 to 11:50)
 
 [PART CARD: "PART 3", "WHERE THE MONEY GOES"]
 
@@ -285,7 +268,7 @@ Cut since v1 (can't be verified, see log): Porous Pockets, Chum Caverns ("all th
 
 ---
 
-## 4. PART 4: WHY HE ISN'T ON THE STREET (13:05 to 14:45)
+## 4. PART 4: WHY HE ISN'T ON THE STREET (11:50 to 13:10)
 
 [PART CARD: "PART 4", "WHY HE ISN'T ON THE STREET"]
 
@@ -310,12 +293,6 @@ I wanted to say he's never paid a cent for that house, so I searched every trans
 
 He's making mortgage payments on a fruit, and we've watched that fruit grow back from a seed. I'm not a financial advisor, but somebody sold that sponge a terrible loan.
 
-His bills are a bit of a mystery too. When the lights go out in Jellyfish Hunter, someone has actually just cut his wires, and his nervous guess is this.
-
-(CLIP AK)
-
-The snail. He thinks the snail handles the electric.
-
 At least his favorite hobby is cheap. Jellyfishing takes a net and a free afternoon, which is about all he's got.
 
 And the only business he ever runs himself, in his first summer on the air, is a bubble stand.
@@ -331,12 +308,11 @@ Patrick borrows a quarter from SpongeBob, then pays SpongeBob with it. That's th
 | AI | ✅ | f01 ~1:43:26 | SPONGEBOB: "I guess I'll have to move back with my mom and dad." |
 | (b-roll) | ✅ | f01 1:50:08 to 1:51:10 | seed buried, vine grows, new pineapple lands. "My house is back!" |
 | AJ | ✅ | Gary's Playhouse (S13, 2023), t12 0:35:14 to 0:35:22 | SPONGEBOB: "Ta-da! It's a playhouse just for you. Now you're a homeowner just like me, minus the mortgage payments." |
-| AK | ✅ | Jellyfish Hunter, f05 2:30:19 (wires cut) to 2:30:27 | SPONGEBOB: "Aah, I guess Gary forgot to pay the electric bill." (nervous laugh) |
 | AL | ✅ | Bubblestand, f01 0:24:54 to 0:25:11 | SPONGEBOB: "Would you care to blow a bubble?" PATRICK: "How much is it?" SPONGEBOB: "Only a quarter." PATRICK: "Sounds reasonable... I'm going to need to borrow a quarter." SPONGEBOB: "Sure thing, Patrick." PATRICK: "Ah, one quarter." (hands it back) |
 
 ---
 
-## 5. ENDING (14:45 to 15:30)
+## 5. ENDING (13:10 to 13:50)
 
 **VO chunk 6**
 
