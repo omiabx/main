@@ -53,14 +53,21 @@ Status legend for every fact below:
 | **Chum Caverns** (S6, Jul 18 2009) | Krabs: "How dare you spend all the money I don't pay you at me arch-rival's business!" | [T] |
 | **Life Insurance** (S10, Mar 18 2017) | SpongeBob buys life insurance for himself and Patrick, thinking it makes them invincible. | [T] |
 
-### Why he isn't on the street
+### Why he isn't on the street (revised after your note)
 
 | Episode | Fact | Status |
 |---|---|---|
 | **Home Sweet Pineapple** (S1, Aug 14 1999) | Nematodes eat his house. He buries the leftover seed; it regrows into a new pineapple. Housing cost: zero. No transcript anywhere mentions rent or a mortgage on the pineapple (search done for rent / mortgage / landlord). | [T] |
-| **Broken Alarm** (S12, Jul 6 2019) | Krabs, thinking SpongeBob might be dead: "His passing would be a great loss to me bank account. Oh, I, to me personally, of course." | [T] |
-| **Born Again Krabs** (S3, Oct 4 2003) | Krabs trades SpongeBob to the Flying Dutchman for 62 cents. (Already used in the Plankton video, so only a quick callback.) | [T] |
-| **Employee of the Month** (S1, Mar 8 2000) / **The SpongeBob SquarePants Movie** (2004) | "twenty six months in a row" in season 1; the movie says "374 consecutive employee-of-the-month awards" (that's 31 years and 2 months of months). | [T] |
+| **Jellyfish Hunter** (S2, Sep 28 2001) | The power goes out (a villain cut the fuse). SpongeBob: "I guess Gary forgot to pay the electric bill!" The only household bill I've found in the whole show, and in his head it's the snail's job. "Only" still needs a wider search in Stage 2. | [T] ⚠ |
+| **Bubblestand** (S1, Jul 17 1999) | His one side business charges 25 cents. Patrick borrows SpongeBob's quarter to pay him with it, then borrows another. His economy is one coin going in a circle. | [T] |
+| **Squeaky Boots** (S1, Sep 17 1999) | He does get handed a stack of bills on payday (see Income #5). Between the deductions there's real money, sometimes. | [T] |
+| Narrator's read, no single episode | His hobbies cost nothing: jellyfishing, bubbles, karate with Sandy. Labeled as opinion in the script, not as a fact. | opinion |
+
+### Moved out of this section
+These rows were misfiled. They don't explain how he survives, so they move:
+- **Employee of the Month** (S1, Mar 8 2000) / **The SpongeBob SquarePants Movie** (2004): "twenty six months in a row", then "374 consecutive employee-of-the-month awards". Moves to the **Setup**: it shows how long he's been there and how good he is at it.
+- **Broken Alarm** (S12, Jul 6 2019): "His passing would be a great loss to me bank account." And **Born Again Krabs** (S3, Oct 4 2003): traded for 62 cents. Both move to **Part 2**, as "what Krabs thinks he's worth". They are about how Krabs values him, not about how SpongeBob gets by.
+- My old ending, "Krabs keeps him exactly one nickel above zero", is dropped. No episode shows Krabs keeping him afloat on purpose, so it was my invention. The ending is now the pay toilet, which is on screen.
 
 ### Production and real world
 - Hillenburg spent summers as a fry cook and lobster boiler at a seafood restaurant in Maine after high school; SpongeBob's job is based on it ([Wikipedia: SpongeBob SquarePants (character)](https://en.wikipedia.org/wiki/SpongeBob_SquarePants_(character)), [Mashed](https://www.mashed.com/947343/how-a-summer-job-inspired-spongebob-squarepants-creation)). Which restaurant is disputed, so the script won't name it.
@@ -81,8 +88,8 @@ Status legend for every fact below:
 
 ## 2. Angle options
 
-### A. "The Ledger" (recommended)
-A forensic audit of twenty-seven years of SpongeBob's money: what comes in, what Krabs takes back, what he spends. By the show's own numbers he should be broke, and the episodes keep quietly admitting that he is. Then the twist: he isn't on the street because Krabs needs him exactly one nickel above zero, and SpongeBob doesn't count money anyway. He counts shifts. Matches the channel's case-file look (index cards, notebook tallies, red annotations) and has a built-in payoff (the pay toilet).
+### A. "The Ledger" (CHOSEN)
+A forensic audit of twenty-seven years of SpongeBob's money: what comes in, what Krabs takes back, what he spends. By the show's own numbers he should be broke, and every time money actually comes up in an episode, he is. He stays off the street because his life costs almost nothing: the house grew out of the ground, and the hobbies are free. And SpongeBob doesn't count money anyway. He counts shifts. Matches the channel's case-file look (index cards, notebook tallies, red annotations) and has a built-in payoff (the pay toilet).
 
 ### B. "He Paid to Work There"
 Built around the Big Pink Loser line. Theory: SpongeBob isn't Krabs's employee, he's his best customer. The product is the job. Darker and funnier, but narrower. Better as a section of A than a whole video.
@@ -99,12 +106,12 @@ A courtroom case file: each count (wage theft, docking an unconscious employee, 
 | Time | Section | Beats |
 |---|---|---|
 | 0:00 | **Cold open** | "On February 3rd, 2001, SpongeBob told us the most upsetting thing he's ever said, and nobody noticed." Big Pink Loser clip: he had to *pay* Krabs a hundred dollars an hour. Twenty-seven years on the grill. The salary is a nickel. The house is a fruit. Thesis: by the show's own numbers he should be broke, and the show keeps admitting that he is. Promise: "I found out where his money goes. It ends in a toilet. Literally." |
-| 1:00 | **Setup** | "Help Wanted", 1999. Employee of the Month twenty-six months in a row; by the movie, three hundred seventy-four. Hillenburg really was a fry cook. Real fry cooks make about fifteen dollars an hour. Let's see what this one makes. |
+| 1:00 | **Setup** | "Help Wanted", 1999. Employee of the Month twenty-six months in a row; by the movie, three hundred seventy-four, which is thirty-one years of months. Hillenburg really was a fry cook. Real fry cooks make about fifteen dollars an hour. Let's see what this one makes. |
 | 1:40 | **PART 1: THE PAYCHECK** | Squeaky Boots (he does get paid, in actual bills, minus the bonus). Skill Crane payday. Plankton's Good Eye: a promotion that halves his salary, and he salutes. The raise requests (Training Video, Gone, Bummer Vacation, the trap wallet). The Abrasive Side: a seventeen-hour shift, and overtime is "a filthy, disgusting word." Then the number: You're Fired, a nickel. |
-| 4:10 | **PART 2: THE DEDUCTIONS** | Notebook ledger graphic filling up: two bucks (Pickles), a penny, a month's pay for being ten seconds late, docked while unconscious, a week of wages per hour, decades. Health benefits exist only so they can be cut. Running total goes negative. Ragebait line about Krabs being "cheap". |
+| 4:10 | **PART 2: THE DEDUCTIONS** | Notebook ledger graphic filling up: two bucks (Pickles), a penny, a month's pay for being ten seconds late, docked while unconscious, a week of wages per hour, decades. Health benefits exist only so they can be cut. Running total goes negative. Then what Krabs thinks he's worth: "a great loss to me bank account" (Broken Alarm) and the sixty-two cents (quick callback). Ragebait line about Krabs being "cheap". |
 | 6:20 | **CTA** (light, 8 to 10 seconds) | Tied to the ledger: subscribing costs zero cents, which is still more than Krabs has given him. |
 | 6:30 | **PART 3: WHERE THE MONEY GOES** | Bossy Boots (a year's salary on Krabs's own merch: the money goes straight back to Krabs). Chum Caverns ("all the money I don't pay you"). Life Insurance. One Krabs Trash: five dollars and sixty-eight cents, total. Shell Shocked: "I'm broke." Porous Pockets: the one time he's rich, it's from a clam, and it's gone by the end. |
-| 8:40 | **PART 4: WHY HE ISN'T ON THE STREET** | The house grows from a seed (Home Sweet Pineapple). No rent anywhere in the show. Windfalls. Broken Alarm: "a great loss to me bank account." Sixty-two cents callback. Krabs keeps him one nickel above zero. |
+| 8:40 | **PART 4: WHY HE ISN'T ON THE STREET** | The house grows from a seed (Home Sweet Pineapple); no rent anywhere in the show. The only bill ever mentioned, he assumes the snail forgot to pay (Jellyfish Hunter). His one business runs on a single quarter going in circles (Bubblestand). His hobbies are free (opinion). The occasional real paycheck (Squeaky Boots). His life costs almost nothing, which is the only reason a nickel stretches. |
 | 10:50 | **ENDING** | He offered to work for free twice (Shell Shocked, You're Fired). The only thing stopping him is a law that Krabs puts in air quotes. Final beat: the pay toilet. The nickel Krabs saved is paid back by customers who need the bathroom. Callback to the cold open's hundred dollars an hour. |
 
 Chapter list for the description will come from this table once the script is locked.
@@ -121,4 +128,13 @@ Chapter list for the description will come from this table once the script is lo
 2. **Reverse paycheck.** SpongeBob handing a fat stack of cash TO Krabs, with a red hand-drawn arrow showing the money going the "wrong" way. Text: **"HE PAYS HIM?"** Built on the Big Pink Loser line, so the video delivers on it in the first ten seconds.
 3. **Empty pockets.** SpongeBob pulling out empty pockets (Porous Pockets frame), with a torn receipt beside him reading "SALARY 0.05 / DOCKED −∞". Text: **"27 YEARS"**. More mood, less instant clarity. Best as an A/B test against concept 1.
 
-My pick for launch: concept 1, with concept 2 as the A/B test.
+### CHOSEN (your concept)
+Mr. Krabs sitting in a big chair, legs crossed, happily counting his dollars. SpongeBob on the floor below him, picking up the leftover pennies.
+
+Build plan, from real episode frames only (no AI, per the brief):
+- Krabs: a frame of him counting bills in a big chair. If no frame has him with his legs crossed, I'll show you the closest real poses and you pick, rather than inventing one.
+- SpongeBob: a frame of him on his hands and knees on the floor, re-lit to match.
+- Pennies: cut from real frames (the One Krabs Trash or Porous Pockets coin shots) or drawn as flat graphic coins in the channel's style.
+- Composited on the dark navy channel background with one red handwritten word at most. Crops shown to you before the final.
+
+**Approved:** Angle A, Title 1 ("SpongeBob Should Be BROKE..").
