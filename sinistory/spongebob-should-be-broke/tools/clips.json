@@ -1,0 +1,409 @@
+{
+ "A": {
+  "src": "clean/s2d1.mp4",
+  "tin": 2949.45,
+  "tout": 2959.6,
+  "cap": 0,
+  "score": [
+   86.48648648648648,
+   61.904761904761905
+  ],
+  "heard": "Boy, it was sure a nice semester Krabs to give me a job. And at $50 an hour,"
+ },
+ "B": {
+  "src": "src/f02.mp4",
+  "tin": 5014.75,
+  "tout": 5019.52,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Maybe so, but I did win Employee of the Month 26 months in a row."
+ },
+ "C": {
+  "src": "src/movie.mp4",
+  "tin": 296.83,
+  "tout": 305.8,
+  "cap": 1,
+  "score": [
+   100.0,
+   92.5925925925926
+  ],
+  "heard": "Who's it gonna be, Gary? Well, let's ask my wall of 374 consecutive employee of a month awards."
+ },
+ "D": {
+  "src": "clean/s1d1.mp4",
+  "tin": 9592.97,
+  "tout": 9595.78,
+  "cap": 0,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Oh, uh, Mr. Krabs? Can I get my paycheck?"
+ },
+ "F": {
+  "src": "src/f06.mp4",
+  "tin": 755.63,
+  "tout": 763.98,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Ah, the sweet smell of payday. Oh, sorry. That's me dry cleaning."
+ },
+ "G": {
+  "src": "src/f06.mp4",
+  "tin": 763.83,
+  "tout": 773.22,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Here's your check, and here's yours, SpongeBob. I can't accept your money, Mr. Krabs. Grilling is my passion."
+ },
+ "H": {
+  "src": "src/f06.mp4",
+  "tin": 784.55,
+  "tout": 798.68,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Every time I catch you two goofing off, I'm gonna charge you for it. 18, 19, and 20. Here you go, Mr. K. I think this should cover all my nonsense. Oh, and here's an extra 50 cents for when I was tying my shoe."
+ },
+ "I": {
+  "src": "src/f07.mp4",
+  "tin": 3873.05,
+  "tout": 3881.32,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Interfacing with your boss. Mr. Krabs, can I have a raise? No. Good job, Mr. Squarepants!"
+ },
+ "J": {
+  "src": "src/f13.mp4",
+  "tin": 1472.91,
+  "tout": 1477.28,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Hey, SpongeBob, how about a raise? Gee, thanks, Mr. Krabs."
+ },
+ "K": {
+  "src": "src/f13.mp4",
+  "tin": 1481.77,
+  "tout": 1484.16,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Doesn't that hurt? Every time."
+ },
+ "M": {
+  "src": "src/n07.mp4",
+  "tin": 8346.9,
+  "tout": 8351.05,
+  "cap": 1,
+  "score": [
+   92.3076923076923,
+   100.0
+  ],
+  "heard": "hey there, SpongeBob. I need you to work an extra 17 -hour shift tonight. Whoa, sure thing, Mr. Sorry, Krabs, I'm busy. Unless you're paying me overtime. Overtime? Oh, oh, overtime? Overtime? Hm. Let's see, uh, over, over sold, over spent. Ah, overtime! More money per hour. Mmm, mmm, mmm. Ah! Filthy, disgusting word!"
+ },
+ "N": {
+  "src": "src/t08.mp4",
+  "tin": 7729.79,
+  "tout": 7735.8,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "I love working free overtime! Like I love the sweet embrace of death. Get"
+ },
+ "O": {
+  "src": "src/t11.mp4",
+  "tin": 4031.19,
+  "tout": 4040.75,
+  "cap": 1,
+  "score": [
+   100.0,
+   50.0
+  ],
+  "heard": "Come on, boyo, let's go back to that Krusty Krab, where I can punish you proper with unpaid overtime for doing such a foolish"
+ },
+ "P": {
+  "src": "src/n14.mp4",
+  "tin": 4157.7,
+  "tout": 4174.5,
+  "cap": 0,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Well, actually, SpongeBob, uh, there's two words. And they're not very good. You're fired. Ha -ha, Mr. Krabs, what? Fired? Well, you see, I've been doing some calculating and, you know, crunching the old numbers. and it turns out that I'll save a whole nickel if I cut your salary completely how"
+ },
+ "Q": {
+  "src": "src/n14.mp4",
+  "tin": 4174.91,
+  "tout": 4185.66,
+  "cap": 0,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "but, how about if I work for free? Yeah, I looked into that. Apparently, it's illegal and I lose my vendor's license. Blah, blah, blah, blah, blah."
+ },
+ "S": {
+  "src": "src/f13.mp4",
+  "tin": 4050.97,
+  "tout": 4056.48,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "He's already ten seconds late! I'm dacking him a month's pay for this."
+ },
+ "T": {
+  "src": "src/n08.mp4",
+  "tin": 4311.21,
+  "tout": 4328.18,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Where am I? And what are these paramedics doing here? You're back in your old kitchen. And the para -paramedics were here to revive you. I was asleep. Yeah, but just for a little while, so I only docked your pay for the time you were unconscious."
+ },
+ "U": {
+  "src": "src/n11.mp4",
+  "tin": 6287.31,
+  "tout": 6299.16,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "So what do you say, Mr. Krabs? Will you help? Well, I suppose I could join the cause. But it'll have to be our standard deal. A week of my wages per hour? You got it, kiddo!"
+ },
+ "V": {
+  "src": "src/t07.mp4",
+  "tin": 10095.47,
+  "tout": 10104.72,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Not even close. You were the worst boss ever. I'm gonna have to dock your pay for decades just to cover all the damage you caused."
+ },
+ "W": {
+  "src": "src/f08.mp4",
+  "tin": 619.35,
+  "tout": 633.48,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "If you had to choose between SpongeBob and all the money I have in my pocket, which would you take? That depends. How much money are we talking about? Mr. Krabs. $0 .62. I'll take the money."
+ },
+ "X": {
+  "src": "src/f08.mp4",
+  "tin": 647.57,
+  "tout": 656.4,
+  "cap": 1,
+  "score": [
+   100.0,
+   88.37209302325581
+  ],
+  "heard": "Mr. Krabs, I can't believe I'm saying this. But how could you trade SpongeBob for 62 cents? You think I could've gotten more?"
+ },
+ "Y": {
+  "src": "clean/s1d1.mp4",
+  "tin": 9657.67,
+  "tout": 9666.04,
+  "cap": 0,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "I know what if I give you my Krusty Krab paycheck well paycheck you got a deal and"
+ },
+ "Z": {
+  "src": "clean/s2d1.mp4",
+  "tin": 2773.57,
+  "tout": 2779.08,
+  "cap": 0,
+  "score": [
+   80.0,
+   100.0
+  ],
+  "heard": "But how am I gonna get my money back for all this stuff?"
+ },
+ "AA": {
+  "src": "clean/s2d1.mp4",
+  "tin": 2787.41,
+  "tout": 2792.5,
+  "cap": 0,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Isn't this great, Gary? And it only cost me one year's salary."
+ },
+ "AB": {
+  "src": "src/f11.mp4",
+  "tin": 6922.37,
+  "tout": 6935.3,
+  "cap": 1,
+  "score": [
+   79.3103448275862,
+   100.0
+  ],
+  "heard": "That's right. I'm gonna live here from now on. So I'll never, ever be Tardy Pants again. Hold on. This ain't no hotel, boy. Here's my first month rent. Rent? Okay."
+ },
+ "AC": {
+  "src": "src/f06.mp4",
+  "tin": 8919.59,
+  "tout": 8929.12,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "How can I ever repay you? With $10. All I have is five. Well, I guess it's no deal."
+ },
+ "AD": {
+  "src": "src/f06.mp4",
+  "tin": 8938.21,
+  "tout": 8945.02,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Mr. Krabs, I found 68 cents. But maybe it could take the other $4 .32 out of my paycheck."
+ },
+ "AE": {
+  "src": "src/n04.mp4",
+  "tin": 6465.29,
+  "tout": 6473.12,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "And I demand immediate payment! Take it. It's all my savings."
+ },
+ "AF": {
+  "src": "src/n04.mp4",
+  "tin": 6571.33,
+  "tout": 6576.12,
+  "cap": 1,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Now, how much you got? Nothing, Mr. Krabs. I'm broke."
+ },
+ "AG": {
+  "src": "src/n04.mp4",
+  "tin": 6579.93,
+  "tout": 6587.7,
+  "cap": 1,
+  "score": [
+   100.0,
+   60.0
+  ],
+  "heard": "If you help me get Gary a shell, I'll work for free for the rest of the year. Only if I can catch your health benefits"
+ },
+ "AH": {
+  "src": "clean/s1d1.mp4",
+  "tin": 5662.49,
+  "tout": 5666.7,
+  "cap": 0,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "The only thing left in my house is this little pebble."
+ },
+ "AI": {
+  "src": "clean/s1d1.mp4",
+  "tin": 5706.23,
+  "tout": 5708.98,
+  "cap": 0,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "I guess I'll have to move back with my mom and dad."
+ },
+ "AJ": {
+  "src": "src/t12.mp4",
+  "tin": 2113.25,
+  "tout": 2123.18,
+  "cap": 1,
+  "score": [
+   90.0,
+   100.0
+  ],
+  "heard": "that! It's a playhouse just for you! Now you're a homeowner just like me. Minus the mortgage payments."
+ },
+ "AL": {
+  "src": "clean/s1d1.mp4",
+  "tin": 995.07,
+  "tout": 1011.66,
+  "cap": 0,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Would you care to blow a bubble? Oh, how much is it? Only a quarter. Sounds reasonable. I'm gonna need to borrow a quarter. Sure thing, Patrick. Oh, one quarter."
+ },
+ "AM": {
+  "src": "src/n14.mp4",
+  "tin": 5303.49,
+  "tout": 5314.42,
+  "cap": 0,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Well, SpongeBob, it looks like things are back to normal. And to make up for that extra nickel I was losing, I installed a pay tooling. Oh, dear. Where is that nickel?"
+ },
+ "AN": {
+  "src": "clean/s2d1.mp4",
+  "tin": 2959.75,
+  "tout": 2966.9,
+  "cap": 0,
+  "score": [
+   100.0,
+   100.0
+  ],
+  "heard": "Hey, Squidward, guess who just got a job? Guess who just quit?"
+ },
+ "M2": {
+  "src": "src/n07.mp4",
+  "tin": 8360.35,
+  "tout": 8373.45,
+  "cap": 1,
+  "score": [
+   92.3076923076923,
+   100.0
+  ],
+  "heard": "hey there, SpongeBob. I need you to work an extra 17 -hour shift tonight. Whoa, sure thing, Mr. Sorry, Krabs, I'm busy. Unless you're paying me overtime. Overtime? Oh, oh, overtime? Overtime? Hm. Let's see, uh, over, over sold, over spent. Ah, overtime! More money per hour. Mmm, mmm, mmm. Ah! Filthy, disgusting word!"
+ }
+}

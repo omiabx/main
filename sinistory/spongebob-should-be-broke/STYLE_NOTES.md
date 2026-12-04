@@ -40,3 +40,10 @@ Measured: −14.0 LUFS integrated, −2.0 dBTP true peak, LRA 3.5 LU.
 - No music, ambience or beds. Only short SFX on cuts and graphics.
 - Character lines inserted with the original episode audio.
 - Master −14 LUFS, true peak ≤ −1 dBTP.
+
+## Channel rules added by the creator (Stage 3 feedback)
+- No redundant on-screen text: never write what the voiceover is saying at that moment.
+  Text only when it adds something the VO doesn't (episode name + year tags, polaroid captions,
+  part cards, sources). Red circles/arrows with no words are fine for pointing at things.
+- No music anywhere: episode clip audio is run through vocal separation (Demucs htdemucs_ft,
+  vocals stem only), so only the characters' voices remain. No music beds, no musical stings.
