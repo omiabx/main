@@ -474,7 +474,8 @@ def render_audio(path):
     vo = decode(SP + "vo/final/chunk1.mp3")
     p1 = fade(vo[: int(CUT_A * SR)].copy())
     p2 = fade(vo[int(CUT_A * SR): int(VO_END * SR)].copy())
-    clip = fade(decode(CA_SRC, CA_IN, LC), 12)
+    # music removed: Demucs vocals stem only (tools/demusic.py)
+    clip = fade(decode(SP + "clipaudio/A.wav")[: int(LC * SR)].copy(), 12)
     lv, lc = loud(vo[: int(VO_END * SR)]), loud(clip)
     g = 10 ** ((lv - lc - 1.0) / 20)       # clip sits ~1 dB under the VO
     print(f"VO {lv:.1f} LUFS, clip {lc:.1f} LUFS, clip gain {20*np.log10(g):+.1f} dB")
