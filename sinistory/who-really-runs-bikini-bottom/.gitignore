@@ -1,0 +1,11 @@
+# Media stays out of git (GitHub 100 MB limit). Files are sent directly instead.
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+footage/
+renders/
+cache/
