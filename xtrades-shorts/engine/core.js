@@ -17,7 +17,8 @@ function atE(i) { return WORDS[i].e; }
 function prog(t0, dur = 0.4) { return clamp((T - t0) / dur); }
 function vis(t0) { return T >= t0; }
 function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
-function reg(type, t0, extra) { if (COLLECT && t0 != null && isFinite(t0)) COLLECT.push(Object.assign({ type, t: +t0.toFixed(3) }, extra || {})); }
+let CRANGE = null;
+function reg(type, t0, extra) { if (COLLECT && t0 != null && isFinite(t0) && (!CRANGE || (t0 >= CRANGE[0] - 0.01 && t0 < CRANGE[1]))) COLLECT.push(Object.assign({ type, t: +t0.toFixed(3) }, extra || {})); }
 function drift(id, amp = 7) { return [Math.sin(T * 0.55 + id * 1.7) * amp, Math.cos(T * 0.43 + id * 2.3) * amp * 0.8]; }
 function rgba(hex, a) { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${n >> 8 & 255},${n & 255},${a})`; }
 
@@ -238,8 +239,8 @@ function renderAt(t) {
 // collect sfx + on-screen text by sweeping scene draws at end of each scene
 function collect() {
   COLLECT = []; const save = ctx; const c = document.createElement('canvas'); c.width = W; c.height = H; ctx = c.getContext('2d');
-  SHORT.scenes.forEach((s, i) => { const end = i + 1 < SHORT.scenes.length ? SHORT.scenes[i + 1].t : s.t + 8; T = end - 0.001; reg('cut', s.t, { scene: i }); if (s.end) endCard(s.t); else s.draw(T - s.t); });
-  for (let k = 0; k < SHORT.dates.length; k++) reg('type', SHORT.dates[k].t, { n: SHORT.dates[k].text.length, cps: 14, date: SHORT.dates[k].text });
+  SHORT.scenes.forEach((s, i) => { const end = i + 1 < SHORT.scenes.length ? SHORT.scenes[i + 1].t : s.t + 8; T = end - 0.001; CRANGE = [s.t, end]; reg('cut', s.t, { scene: i, step: s.step || '' }); if (s.end) endCard(s.t); else s.draw(T - s.t); });
+  CRANGE = null; for (let k = 0; k < SHORT.dates.length; k++) reg('type', SHORT.dates[k].t, { n: SHORT.dates[k].text.length, cps: 14, date: SHORT.dates[k].text });
   const out = COLLECT; COLLECT = null; ctx = save;
   const seen = new Set(); return out.filter(e => { const k = e.type + '@' + e.t + (e.text || ''); if (seen.has(k)) return false; seen.add(k); return true; }).sort((a, b) => a.t - b.t);
 }

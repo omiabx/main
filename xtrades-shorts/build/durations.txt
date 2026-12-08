@@ -1,0 +1,5 @@
+tsla 62.95
+avgo 69.12
+wolf 66.09
+spy 67.6
+sitm 63.03

@@ -1,4 +1,6 @@
 build/sb_*/
 build/*.jpg
-build/*.mp4
-build/*.wav
+build/video/
+build/audio/
+build/qa/
+final/*.mp4
