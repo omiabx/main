@@ -5,6 +5,7 @@
 - **Picture:** 15:37, 1920x1080, 30 fps, H.264 (crf 19, maxrate 12M, about 7.1 Mbps).
 - **Sound:** AAC 256k at 48 kHz.
 - **Loudness:** −14.2 LUFS integrated, −1.3 dBTP true peak (measured on the final MP4).
+- **Sent copy:** `who_really_runs_bikini_bottom_upload.mp4` (376 MiB) is a two-pass re-encode at 3.1 Mbps video, made to fit the chat upload limit. Same audio, same loudness. Also kept out of git.
 
 ## How it was built
 
