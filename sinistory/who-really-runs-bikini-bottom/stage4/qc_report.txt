@@ -1,0 +1,87 @@
+ok VO co      0.00-  13.57 match 0.972 replace: [28th] -> [28]
+ok CLIP C1      13.57-  22.07 heard: No need to get excited, citizens! Your government is working tirelessly to defeat this evil volcano!
+ok VO co     22.07-  43.76 match 0.975 replace: [name plate] -> [nameplate]
+ok CLIP C2      43.76-  52.56 heard: Under control? Half the city's on fire! You call that under control? The end is near, Mayor!
+ok VO co     52.56-  58.94 match 1.000 
+ok CLIP C3      58.94-  66.58 heard: Actually, I just had a question about these parking tickets. I don't have a car. So,
+ok VO co     66.58-  91.10 match 0.993 delete: [so] -> []
+ok VO ch1    91.10- 107.60 match 1.000 
+!! CLIP C4     107.60- 109.40 heard: 
+ok VO ch1   109.40- 115.56 match 1.000 
+ok CLIP C5     115.56- 121.16 heard: It is with great pride that I officially opened this unfinished bridge.
+ok VO ch1   121.16- 137.73 match 1.000 
+ok VO ch1   137.73- 153.12 match 1.000 
+!! CLIP C6     153.12- 154.37 heard: 
+ok VO ch1   154.37- 202.29 match 0.981 replace: [mayor] -> [mayors]; replace: [drivethru] -> [drive through]
+ok VO ch1   202.29- 222.16 match 1.000 
+!! CLIP C8     222.16- 231.31 heard: 
+ok VO ch1   231.31- 237.99 match 1.000 
+ok VO ch1   237.99- 257.31 match 1.000 
+!! CLIP C10a   257.31- 260.46 heard: 
+ok VO ch1   260.46- 264.48 match 1.000 
+!! CLIP C10b   264.48- 267.78 heard: 
+ok VO ch1   267.78- 283.82 match 1.000 
+ok VO ch2   283.82- 311.67 match 0.980 replace: [superhighway] -> [super highway]
+!! CLIP C11    311.67- 317.02 heard: 
+ok VO ch2   317.02- 321.62 match 1.000 
+ok CLIP C12    321.62- 328.92 heard: And
+ok VO ch2   328.92- 336.99 match 0.978 delete: [and] -> []
+ok CLIP C13    336.99- 353.39 heard: Water, water, water in the meeting hall. Now all those in favor of paving over jellyfish fields and building the Shelly Super Highway, raise your right fin and say aye. Everybody else just sit there, quiet.
+ok VO ch2   353.39- 361.50 match 1.000 
+ok CLIP C13b   361.50- 366.50 heard: I like highways. I like things that are super. And I like saying aye. Back
+!! VO ch2   366.50- 373.35 match 0.927 delete: [back] -> []; replace: [i] -> [aye]
+ok CLIP C14    373.35- 379.80 heard: I
+ok VO ch2   379.80- 399.37 match 0.991 delete: [i] -> []
+ok CLIP C15    399.37- 404.07 heard: All right, you two, you're under arrest. What for? Unlicensed use of a sitar.
+ok VO ch2   404.07- 408.55 match 0.963 insert: [] -> [highway]
+ok CLIP C15b   408.55- 419.55 heard: Highway, highway, highway, highway, highway, highway, highway, highway, highway. Okay,
+ok VO ch3   419.55- 435.40 match 0.952 delete: [ok] -> []; replace: [drivethru] -> [drive thru]
+ok VO ch3   435.40- 437.06 match 1.000 
+ok CLIP C16    437.06- 443.66 heard: Here you go, officer. And thanks for being so understanding, if you know what I mean. No charge.
+ok VO ch3   443.66- 452.61 match 1.000 
+ok CLIP C16b   452.61- 460.21 heard: You've seen Krabs? Mr. Mayor? The whole town is in a standstill, because your drive -thru is so slow.
+ok VO ch3   460.21- 464.77 match 1.000 
+ok CLIP C16c   464.77- 473.37 heard: Oh, see, now we got two drive -thrus, two lines, and I'll make money twice as fast. That should work perfectly.
+ok VO ch3   473.37- 500.44 match 1.000 
+ok CLIP C17    500.44- 505.99 heard: Well, I didn't know her husband was the chief of police. Thanks again, Al. Steady time, honey.
+ok VO ch3   505.99- 524.19 match 1.000 
+ok CLIP C18    524.19- 528.79 heard: That
+ok VO ch3   528.79- 548.24 match 0.971 delete: [that] -> []; replace: [crab] -> [krab]
+ok CLIP C19    548.24- 556.84 heard: You can't park your flea circus on my property! Since my cousin is the mayor, this city permit says I care.
+ok VO cta   556.84- 574.48 match 1.000 
+ok VO ch4   574.48- 588.40 match 0.986 insert: [] -> [i]
+ok CLIP C20    588.40- 593.25 heard: know this crown entitles the one who wears it to be in charge of the sea.
+ok VO ch4   593.25- 603.52 match 1.000 
+ok CLIP C21    603.52- 615.12 heard: But it's my job, your highness. I'm the royal crown polisher. Well, then I guess I can't execute you. Twenty years and the dungeon it is.
+ok VO ch4   615.12- 621.34 match 1.000 
+ok CLIP C22    621.34- 626.94 heard: Square! Yes, your highness. Have this pole executed at once.
+ok VO ch4   626.94- 641.38 match 1.000 
+ok CLIP C24    641.38- 644.98 heard: I stole your crown, signed Eugene Krabs!
+ok VO ch4   644.98- 656.62 match 1.000 
+ok CLIP C25    656.62- 672.52 heard: It goes back centuries. It starts with the marriage of King Amoeba and Queen Mildew. Then, through a few inbred generations, ends it you, Sir Patrick. Which makes you a descendant of royalty. You are a king.
+ok VO ch4   672.52- 678.11 match 1.000 
+ok CLIP C26    678.11- 683.66 heard: By proclamation of the royal ministry, the king is entitled to death, whatever he wants.
+ok VO ch4   683.66- 707.57 match 1.000 
+ok CLIP C27    707.57- 718.07 heard: Here's
+ok VO bik   718.07- 776.27 match 0.965 delete: [heres] -> []; replace: [was] -> [is]; replace: [rongorik] -> [rongarik]; replace: [rongorik] -> [rongarik]; replace: [rongorik] -> [rongarik]; replace: [ok] -> [okay]
+ok VO ch5   776.27- 809.72 match 0.984 replace: [bandon] -> [band and]
+!! CLIP C28    809.72- 814.12 heard: 
+ok VO ch5   814.12- 822.96 match 1.000 
+!! CLIP C29    822.96- 831.86 heard: 
+ok VO ch5   831.86- 837.20 match 1.000 
+!! CLIP C29b   837.20- 842.60 heard: 
+ok VO ch5   842.60- 849.51 match 1.000 
+!! CLIP C29c   849.51- 852.61 heard: 
+ok VO ch5   852.61- 859.23 match 1.000 
+!! CLIP C30    859.23- 868.68 heard: 
+ok VO ch5   868.68- 879.20 match 1.000 
+!! CLIP C31    879.20- 882.30 heard: 
+ok VO ch5   882.30- 889.27 match 1.000 
+ok VO end   889.27- 903.74 match 1.000 
+!! CLIP C32    903.74- 911.94 heard: 
+ok VO end   911.94- 929.53 match 1.000 
+ok CLIP C32b   929.53- 935.43 heard: That's it! Mom?
+LOUDNESS integrated -14.2 LUFS, true peak -1.3 dBTP
+stream|codec_name=h264|width=1920|height=1080|r_frame_rate=30/1|bit_rate=7092533
+stream|codec_name=aac|r_frame_rate=0/0|bit_rate=257281
+format|duration=936.633000|size=861403584

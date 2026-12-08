@@ -1,0 +1,3219 @@
+{
+ "end": 936.6331250000006,
+ "audio": [
+  {
+   "kind": "vo",
+   "key": "co",
+   "src_in": 0.0,
+   "src_out": 13.57,
+   "out_in": 0.0
+  },
+  {
+   "kind": "clip",
+   "key": "C1",
+   "src": "sc",
+   "src_in": 347.75,
+   "src_out": 356.25,
+   "out_in": 13.57
+  },
+  {
+   "kind": "vo",
+   "key": "co",
+   "src_in": 19.11,
+   "src_out": 40.8,
+   "out_in": 22.07
+  },
+  {
+   "kind": "clip",
+   "key": "C2",
+   "src": "sc",
+   "src_in": 360.78,
+   "src_out": 369.58,
+   "out_in": 43.76
+  },
+  {
+   "kind": "vo",
+   "key": "co",
+   "src_in": 40.94,
+   "src_out": 47.32,
+   "out_in": 52.56
+  },
+  {
+   "kind": "clip",
+   "key": "C3",
+   "src": "sc",
+   "src_in": 387.0,
+   "src_out": 394.64,
+   "out_in": 58.94
+  },
+  {
+   "kind": "vo",
+   "key": "co",
+   "src_in": 47.37,
+   "src_out": 71.889,
+   "out_in": 66.58
+  },
+  {
+   "kind": "vo",
+   "key": "ch1",
+   "src_in": 0.0,
+   "src_out": 16.5,
+   "out_in": 91.099
+  },
+  {
+   "kind": "clip",
+   "key": "C4",
+   "src": "dt",
+   "src_in": 63.9,
+   "src_out": 65.7,
+   "out_in": 107.599
+  },
+  {
+   "kind": "vo",
+   "key": "ch1",
+   "src_in": 16.54,
+   "src_out": 22.7,
+   "out_in": 109.399
+  },
+  {
+   "kind": "clip",
+   "key": "C5",
+   "src": "dt",
+   "src_in": 67.15,
+   "src_out": 72.75,
+   "out_in": 115.559
+  },
+  {
+   "kind": "vo",
+   "key": "ch1",
+   "src_in": 22.77,
+   "src_out": 39.34,
+   "out_in": 121.159
+  },
+  {
+   "kind": "vo",
+   "key": "ch1",
+   "src_in": 39.46,
+   "src_out": 54.85,
+   "out_in": 137.729
+  },
+  {
+   "kind": "clip",
+   "key": "C6",
+   "src": "sr",
+   "src_in": 383.75,
+   "src_out": 385.0,
+   "out_in": 153.119
+  },
+  {
+   "kind": "vo",
+   "key": "ch1",
+   "src_in": 54.82,
+   "src_out": 102.74,
+   "out_in": 154.369
+  },
+  {
+   "kind": "vo",
+   "key": "ch1",
+   "src_in": 102.74,
+   "src_out": 122.61,
+   "out_in": 202.289
+  },
+  {
+   "kind": "clip",
+   "key": "C8",
+   "src": "wh",
+   "src_in": 992.85,
+   "src_out": 1002.0,
+   "out_in": 222.159
+  },
+  {
+   "kind": "vo",
+   "key": "ch1",
+   "src_in": 122.61,
+   "src_out": 129.29,
+   "out_in": 231.309
+  },
+  {
+   "kind": "vo",
+   "key": "ch1",
+   "src_in": 129.29,
+   "src_out": 148.61,
+   "out_in": 237.989
+  },
+  {
+   "kind": "clip",
+   "key": "C10a",
+   "src": "sc",
+   "src_in": 517.7,
+   "src_out": 520.85,
+   "out_in": 257.309
+  },
+  {
+   "kind": "vo",
+   "key": "ch1",
+   "src_in": 148.62,
+   "src_out": 152.64,
+   "out_in": 260.459
+  },
+  {
+   "kind": "clip",
+   "key": "C10b",
+   "src": "sc",
+   "src_in": 526.4,
+   "src_out": 529.7,
+   "out_in": 264.479
+  },
+  {
+   "kind": "vo",
+   "key": "ch1",
+   "src_in": 152.64,
+   "src_out": 168.68,
+   "out_in": 267.779
+  },
+  {
+   "kind": "vo",
+   "key": "ch2",
+   "src_in": 0.0,
+   "src_out": 27.855,
+   "out_in": 283.819
+  },
+  {
+   "kind": "clip",
+   "key": "C11",
+   "src": "ls",
+   "src_in": 386.65,
+   "src_out": 392.0,
+   "out_in": 311.674
+  },
+  {
+   "kind": "vo",
+   "key": "ch2",
+   "src_in": 27.83,
+   "src_out": 32.43,
+   "out_in": 317.024
+  },
+  {
+   "kind": "clip",
+   "key": "C12",
+   "src": "ls",
+   "src_in": 470.4,
+   "src_out": 477.7,
+   "out_in": 321.624
+  },
+  {
+   "kind": "vo",
+   "key": "ch2",
+   "src_in": 32.55,
+   "src_out": 40.62,
+   "out_in": 328.924
+  },
+  {
+   "kind": "clip",
+   "key": "C13",
+   "src": "ls",
+   "src_in": 481.0,
+   "src_out": 497.4,
+   "out_in": 336.994
+  },
+  {
+   "kind": "vo",
+   "key": "ch2",
+   "src_in": 40.62,
+   "src_out": 48.73,
+   "out_in": 353.394
+  },
+  {
+   "kind": "clip",
+   "key": "C13b",
+   "src": "ls",
+   "src_in": 497.7,
+   "src_out": 502.7,
+   "out_in": 361.504
+  },
+  {
+   "kind": "vo",
+   "key": "ch2",
+   "src_in": 48.98,
+   "src_out": 55.83,
+   "out_in": 366.504
+  },
+  {
+   "kind": "clip",
+   "key": "C14",
+   "src": "ls",
+   "src_in": 502.95,
+   "src_out": 509.4,
+   "out_in": 373.354
+  },
+  {
+   "kind": "vo",
+   "key": "ch2",
+   "src_in": 55.84,
+   "src_out": 75.41,
+   "out_in": 379.804
+  },
+  {
+   "kind": "clip",
+   "key": "C15",
+   "src": "ls",
+   "src_in": 691.0,
+   "src_out": 695.7,
+   "out_in": 399.374
+  },
+  {
+   "kind": "vo",
+   "key": "ch2",
+   "src_in": 75.48,
+   "src_out": 79.96,
+   "out_in": 404.074
+  },
+  {
+   "kind": "clip",
+   "key": "C15b",
+   "src": "ls",
+   "src_in": 701.6,
+   "src_out": 712.6,
+   "out_in": 408.554
+  },
+  {
+   "kind": "vo",
+   "key": "ch3",
+   "src_in": 0.0,
+   "src_out": 15.85,
+   "out_in": 419.554
+  },
+  {
+   "kind": "vo",
+   "key": "ch3",
+   "src_in": 15.9,
+   "src_out": 17.56,
+   "out_in": 435.404
+  },
+  {
+   "kind": "clip",
+   "key": "C16",
+   "src": "dr",
+   "src_in": 491.0,
+   "src_out": 497.6,
+   "out_in": 437.064
+  },
+  {
+   "kind": "vo",
+   "key": "ch3",
+   "src_in": 17.56,
+   "src_out": 26.51,
+   "out_in": 443.664
+  },
+  {
+   "kind": "clip",
+   "key": "C16b",
+   "src": "dr",
+   "src_in": 506.1,
+   "src_out": 513.7,
+   "out_in": 452.614
+  },
+  {
+   "kind": "vo",
+   "key": "ch3",
+   "src_in": 26.62,
+   "src_out": 31.18,
+   "out_in": 460.214
+  },
+  {
+   "kind": "clip",
+   "key": "C16c",
+   "src": "dr",
+   "src_in": 521.0,
+   "src_out": 529.6,
+   "out_in": 464.774
+  },
+  {
+   "kind": "vo",
+   "key": "ch3",
+   "src_in": 31.2,
+   "src_out": 58.27,
+   "out_in": 473.374
+  },
+  {
+   "kind": "clip",
+   "key": "C17",
+   "src": "bn",
+   "src_in": 281.45,
+   "src_out": 287.0,
+   "out_in": 500.444
+  },
+  {
+   "kind": "vo",
+   "key": "ch3",
+   "src_in": 58.33,
+   "src_out": 76.53,
+   "out_in": 505.994
+  },
+  {
+   "kind": "clip",
+   "key": "C18",
+   "src": "kw",
+   "src_in": 27.3,
+   "src_out": 31.9,
+   "out_in": 524.194
+  },
+  {
+   "kind": "vo",
+   "key": "ch3",
+   "src_in": 76.53,
+   "src_out": 95.98,
+   "out_in": 528.794
+  },
+  {
+   "kind": "clip",
+   "key": "C19",
+   "src": "bt",
+   "src_in": 27.3,
+   "src_out": 35.9,
+   "out_in": 548.244
+  },
+  {
+   "kind": "vo",
+   "key": "cta",
+   "src_in": 0.0,
+   "src_out": 17.633,
+   "out_in": 556.844
+  },
+  {
+   "kind": "vo",
+   "key": "ch4",
+   "src_in": 0.0,
+   "src_out": 13.92,
+   "out_in": 574.477
+  },
+  {
+   "kind": "clip",
+   "key": "C20",
+   "src": "mv",
+   "src_in": 912.55,
+   "src_out": 917.4,
+   "out_in": 588.397
+  },
+  {
+   "kind": "vo",
+   "key": "ch4",
+   "src_in": 13.96,
+   "src_out": 24.235,
+   "out_in": 593.247
+  },
+  {
+   "kind": "clip",
+   "key": "C21",
+   "src": "mv",
+   "src_in": 855.3,
+   "src_out": 866.9,
+   "out_in": 603.522
+  },
+  {
+   "kind": "vo",
+   "key": "ch4",
+   "src_in": 24.21,
+   "src_out": 30.43,
+   "out_in": 615.122
+  },
+  {
+   "kind": "clip",
+   "key": "C22",
+   "src": "mv",
+   "src_in": 1191.6,
+   "src_out": 1197.2,
+   "out_in": 621.342
+  },
+  {
+   "kind": "vo",
+   "key": "ch4",
+   "src_in": 30.46,
+   "src_out": 44.9,
+   "out_in": 626.942
+  },
+  {
+   "kind": "clip",
+   "key": "C24",
+   "src": "mv",
+   "src_in": 1233.5,
+   "src_out": 1237.1,
+   "out_in": 641.382
+  },
+  {
+   "kind": "vo",
+   "key": "ch4",
+   "src_in": 45.17,
+   "src_out": 56.81,
+   "out_in": 644.982
+  },
+  {
+   "kind": "clip",
+   "key": "C25",
+   "src": "rd",
+   "src_in": 107.3,
+   "src_out": 123.2,
+   "out_in": 656.622
+  },
+  {
+   "kind": "vo",
+   "key": "ch4",
+   "src_in": 56.82,
+   "src_out": 62.41,
+   "out_in": 672.522
+  },
+  {
+   "kind": "clip",
+   "key": "C26",
+   "src": "rd",
+   "src_in": 251.05,
+   "src_out": 256.6,
+   "out_in": 678.112
+  },
+  {
+   "kind": "vo",
+   "key": "ch4",
+   "src_in": 62.5,
+   "src_out": 86.41,
+   "out_in": 683.662
+  },
+  {
+   "kind": "clip",
+   "key": "C27",
+   "src": "rd",
+   "src_in": 545.2,
+   "src_out": 555.7,
+   "out_in": 707.572
+  },
+  {
+   "kind": "vo",
+   "key": "bik",
+   "src_in": 0.0,
+   "src_out": 58.201,
+   "out_in": 718.072
+  },
+  {
+   "kind": "vo",
+   "key": "ch5",
+   "src_in": 0.0,
+   "src_out": 33.45,
+   "out_in": 776.273
+  },
+  {
+   "kind": "clip",
+   "key": "C28",
+   "src": "bn",
+   "src_in": 495.5,
+   "src_out": 499.9,
+   "out_in": 809.723
+  },
+  {
+   "kind": "vo",
+   "key": "ch5",
+   "src_in": 33.5,
+   "src_out": 42.34,
+   "out_in": 814.123
+  },
+  {
+   "kind": "clip",
+   "key": "C29",
+   "src": "oc",
+   "src_in": 212.0,
+   "src_out": 220.9,
+   "out_in": 822.963
+  },
+  {
+   "kind": "vo",
+   "key": "ch5",
+   "src_in": 42.37,
+   "src_out": 47.71,
+   "out_in": 831.863
+  },
+  {
+   "kind": "clip",
+   "key": "C29b",
+   "src": "oc",
+   "src_in": 521.3,
+   "src_out": 526.7,
+   "out_in": 837.203
+  },
+  {
+   "kind": "vo",
+   "key": "ch5",
+   "src_in": 47.71,
+   "src_out": 54.62,
+   "out_in": 842.603
+  },
+  {
+   "kind": "clip",
+   "key": "C29c",
+   "src": "oc",
+   "src_in": 584.2,
+   "src_out": 587.3,
+   "out_in": 849.513
+  },
+  {
+   "kind": "vo",
+   "key": "ch5",
+   "src_in": 54.6,
+   "src_out": 61.22,
+   "out_in": 852.613
+  },
+  {
+   "kind": "clip",
+   "key": "C30",
+   "src": "mv",
+   "src_in": 2337.25,
+   "src_out": 2346.7,
+   "out_in": 859.233
+  },
+  {
+   "kind": "vo",
+   "key": "ch5",
+   "src_in": 61.26,
+   "src_out": 71.78,
+   "out_in": 868.683
+  },
+  {
+   "kind": "clip",
+   "key": "C31",
+   "src": "mv",
+   "src_in": 4281.4,
+   "src_out": 4284.5,
+   "out_in": 879.203
+  },
+  {
+   "kind": "vo",
+   "key": "ch5",
+   "src_in": 71.78,
+   "src_out": 78.75,
+   "out_in": 882.303
+  },
+  {
+   "kind": "vo",
+   "key": "end",
+   "src_in": 0.0,
+   "src_out": 14.47,
+   "out_in": 889.273
+  },
+  {
+   "kind": "clip",
+   "key": "C32",
+   "src": "rd",
+   "src_in": 630.2,
+   "src_out": 638.4,
+   "out_in": 903.743
+  },
+  {
+   "kind": "vo",
+   "key": "end",
+   "src_in": 14.54,
+   "src_out": 32.131,
+   "out_in": 911.943
+  },
+  {
+   "kind": "clip",
+   "key": "C32b",
+   "src": "rd",
+   "src_in": 642.4,
+   "src_out": 648.3,
+   "out_in": 929.533
+  }
+ ],
+ "sections": [
+  [
+   0.0,
+   "COLD OPEN"
+  ],
+  [
+   91.099,
+   "1. The Mayor"
+  ],
+  [
+   283.819,
+   "2. The Vote"
+  ],
+  [
+   419.554,
+   "3. The Law"
+  ],
+  [
+   556.844,
+   "CTA"
+  ],
+  [
+   574.477,
+   "4. The Crown"
+  ],
+  [
+   718.072,
+   "The Real Bikini"
+  ],
+  [
+   776.273,
+   "5. The Strings"
+  ],
+  [
+   889.273,
+   "Ending"
+  ]
+ ],
+ "warns": [
+  "UNCOVERED [co] 13.78s: A big purple fish walks up to a desk with a little sign on it that says, Mayor,",
+  "speed 0.67 at 8.12 (sc 339.15-340.8, shot 2.46s)",
+  "1x from a at 209.17 (wh 413.5-417.4, shot 2.54s)",
+  "1x from a at 252.26 (sc 489.2-491.0, shot 1.22s)",
+  "1x from a at 253.48 (sc 513.0-516.0, shot 1.18s)",
+  "1x END-ANCHORED at 498.43 (bn 278.0-281.4, shot 2.01s)",
+  "1x from a at 577.98 (mv 820.0-826.0, shot 2.52s)",
+  "1x END-ANCHORED at 584.06 (mv 898.0-910.6, shot 4.34s)",
+  "1x END-ANCHORED at 600.05 (mv 850.0-855.2, shot 3.48s)",
+  "1x END-ANCHORED at 617.97 (mv 1185.0-1191.5, shot 3.37s)",
+  "1x END-ANCHORED at 653.61 (rd 99.0-107.25, shot 3.01s)",
+  "1x END-ANCHORED at 676.38 (rd 247.0-251.0, shot 1.73s)",
+  "1x END-ANCHORED at 705.54 (rd 536.0-545.15, shot 2.03s)",
+  "1x END-ANCHORED at 820.07 (oc 203.0-211.95, shot 2.89s)",
+  "1x END-ANCHORED at 835.25 (oc 515.0-521.25, shot 1.95s)",
+  "1x END-ANCHORED at 847.29 (oc 580.0-584.15, shot 2.22s)",
+  "1x END-ANCHORED at 857.57 (mv 2327.5-2337.2, shot 1.66s)",
+  "1x END-ANCHORED at 877.36 (mv 4278.0-4281.35, shot 1.84s)"
+ ],
+ "sfx": [
+  [
+   "type",
+   0.08,
+   "JANUARY 28, 2011",
+   18
+  ],
+  [
+   "scribble_s",
+   1.0688888888888888
+  ],
+  [
+   "pin",
+   0.26
+  ],
+  [
+   "whoosh",
+   21.87
+  ],
+  [
+   "shutter",
+   22.02
+  ],
+  [
+   "card",
+   22.42
+  ],
+  [
+   "whoosh",
+   24.7
+  ],
+  [
+   "type",
+   24.9,
+   "TRANSCRIPTS SEARCHED",
+   24
+  ],
+  [
+   "card",
+   26.84
+  ],
+  [
+   "stamp",
+   30.240000000000002
+  ],
+  [
+   "whoosh",
+   34.4
+  ],
+  [
+   "type",
+   34.6,
+   "VOLCANO SHELTER \u00b7 2011",
+   24
+  ],
+  [
+   "pin",
+   35.0
+  ],
+  [
+   "pin",
+   36.76
+  ],
+  [
+   "pin",
+   42.26
+  ],
+  [
+   "whoosh",
+   66.46
+  ],
+  [
+   "type",
+   66.66,
+   "CHAIN OF COMMAND",
+   24
+  ],
+  [
+   "card",
+   73.63000000000001
+  ],
+  [
+   "card",
+   73.63000000000001
+  ],
+  [
+   "card",
+   73.01
+  ],
+  [
+   "card",
+   73.01
+  ],
+  [
+   "pin",
+   75.23
+  ],
+  [
+   "pin",
+   80.99000000000001
+  ],
+  [
+   "stamp",
+   85.07000000000001
+  ],
+  [
+   "whoosh",
+   86.63
+  ],
+  [
+   "type",
+   86.83,
+   "THE PAPERWORK",
+   24
+  ],
+  [
+   "card",
+   87.57000000000001
+  ],
+  [
+   "whoosh",
+   90.97899999999998
+  ],
+  [
+   "type",
+   91.19899999999998,
+   "CHAPTER 1",
+   20
+  ],
+  [
+   "thump_big",
+   91.59899999999999
+  ],
+  [
+   "scribble",
+   91.999
+  ],
+  [
+   "whoosh",
+   94.39899999999999
+  ],
+  [
+   "type",
+   94.599,
+   "FIRST APPEARANCE",
+   24
+  ],
+  [
+   "pin",
+   94.77900000000001
+  ],
+  [
+   "stamp",
+   122.68900000000001
+  ],
+  [
+   "whoosh",
+   137.60899999999998
+  ],
+  [
+   "pin",
+   137.989
+  ],
+  [
+   "whoosh",
+   154.24899999999997
+  ],
+  [
+   "type",
+   154.449,
+   "THE MAYOR'S ENTIRE JOB",
+   24
+  ],
+  [
+   "pin",
+   156.62900000000002
+  ],
+  [
+   "pin",
+   157.529
+  ],
+  [
+   "whoosh",
+   160.62899999999996
+  ],
+  [
+   "type",
+   160.829,
+   "MAYORS OF BIKINI BOTTOM",
+   24
+  ],
+  [
+   "pin",
+   165.489
+  ],
+  [
+   "pin",
+   166.62900000000002
+  ],
+  [
+   "pin",
+   170.62900000000002
+  ],
+  [
+   "pin",
+   177.28900000000002
+  ],
+  [
+   "pin",
+   180.709
+  ],
+  [
+   "pin",
+   185.089
+  ],
+  [
+   "whoosh",
+   190.18899999999996
+  ],
+  [
+   "type",
+   190.389,
+   "TRANSCRIPTS SEARCHED",
+   24
+  ],
+  [
+   "card",
+   192.749
+  ],
+  [
+   "stamp",
+   195.589
+  ],
+  [
+   "whoosh",
+   197.42899999999997
+  ],
+  [
+   "type",
+   197.629,
+   "MAYORS OF BIKINI BOTTOM",
+   24
+  ],
+  [
+   "pin",
+   197.809
+  ],
+  [
+   "pin",
+   197.809
+  ],
+  [
+   "pin",
+   197.809
+  ],
+  [
+   "pin",
+   197.809
+  ],
+  [
+   "pin",
+   197.809
+  ],
+  [
+   "pin",
+   197.809
+  ],
+  [
+   "stamp",
+   197.889
+  ],
+  [
+   "whoosh",
+   202.16899999999995
+  ],
+  [
+   "type",
+   202.369,
+   "TRANSFER OF POWER",
+   24
+  ],
+  [
+   "pin",
+   202.549
+  ],
+  [
+   "whoosh",
+   219.20899999999995
+  ],
+  [
+   "type",
+   219.409,
+   "SPOT THE DIFFERENCE",
+   24
+  ],
+  [
+   "pin",
+   219.589
+  ],
+  [
+   "pin",
+   220.049
+  ],
+  [
+   "whoosh",
+   231.10899999999995
+  ],
+  [
+   "shutter",
+   231.25899999999993
+  ],
+  [
+   "card",
+   231.619
+  ],
+  [
+   "stamp",
+   233.979
+  ],
+  [
+   "whoosh",
+   267.579
+  ],
+  [
+   "shutter",
+   267.729
+  ],
+  [
+   "card",
+   267.979
+  ],
+  [
+   "stamp",
+   268.459
+  ],
+  [
+   "whoosh",
+   275.139
+  ],
+  [
+   "type",
+   275.339,
+   "MOST HONEST MAN IN BIKINI BOTTOM",
+   24
+  ],
+  [
+   "pin",
+   275.519
+  ],
+  [
+   "stamp",
+   282.019
+  ],
+  [
+   "whoosh",
+   283.699
+  ],
+  [
+   "type",
+   283.91900000000004,
+   "CHAPTER 2",
+   20
+  ],
+  [
+   "thump_big",
+   284.319
+  ],
+  [
+   "scribble",
+   284.719
+  ],
+  [
+   "whoosh",
+   290.439
+  ],
+  [
+   "pin",
+   290.819
+  ],
+  [
+   "whoosh",
+   333.71400000000006
+  ],
+  [
+   "type",
+   333.914,
+   "TOWN HALL MEETING",
+   24
+  ],
+  [
+   "pin",
+   334.094
+  ],
+  [
+   "whoosh",
+   353.1940000000001
+  ],
+  [
+   "shutter",
+   353.34400000000005
+  ],
+  [
+   "card",
+   353.594
+  ],
+  [
+   "stamp",
+   353.874
+  ],
+  [
+   "whoosh",
+   370.14400000000006
+  ],
+  [
+   "type",
+   370.344,
+   "RESULT ANNOUNCED BY",
+   24
+  ],
+  [
+   "pin",
+   370.524
+  ],
+  [
+   "whoosh",
+   379.6840000000001
+  ],
+  [
+   "type",
+   379.884,
+   "TRANSCRIPTS SEARCHED",
+   24
+  ],
+  [
+   "card",
+   382.144
+  ],
+  [
+   "stamp",
+   387.884
+  ],
+  [
+   "whoosh",
+   419.4340000000001
+  ],
+  [
+   "type",
+   419.6540000000001,
+   "CHAPTER 3",
+   20
+  ],
+  [
+   "thump_big",
+   420.0540000000001
+  ],
+  [
+   "scribble",
+   420.45400000000006
+  ],
+  [
+   "whoosh",
+   426.5340000000001
+  ],
+  [
+   "pin",
+   426.914
+  ],
+  [
+   "whoosh",
+   473.2540000000002
+  ],
+  [
+   "type",
+   473.454,
+   "DRIVE THRU \u00b7 THE BOOKS",
+   24
+  ],
+  [
+   "pin",
+   473.634
+  ],
+  [
+   "pin",
+   475.874
+  ],
+  [
+   "whoosh",
+   478.4540000000002
+  ],
+  [
+   "pin",
+   478.834
+  ],
+  [
+   "whoosh",
+   509.08400000000023
+  ],
+  [
+   "type",
+   509.284,
+   "ANONYMOUS TIP",
+   24
+  ],
+  [
+   "pin",
+   509.464
+  ],
+  [
+   "stamp",
+   511.784
+  ],
+  [
+   "whoosh",
+   513.2440000000003
+  ],
+  [
+   "pin",
+   513.6239999999999
+  ],
+  [
+   "whoosh",
+   528.5940000000002
+  ],
+  [
+   "shutter",
+   528.7440000000003
+  ],
+  [
+   "card",
+   528.994
+  ],
+  [
+   "stamp",
+   531.104
+  ],
+  [
+   "whoosh",
+   531.9040000000002
+  ],
+  [
+   "type",
+   532.104,
+   "TRANSCRIPTS SEARCHED",
+   24
+  ],
+  [
+   "card",
+   532.664
+  ],
+  [
+   "stamp",
+   533.904
+  ],
+  [
+   "whoosh",
+   537.2040000000003
+  ],
+  [
+   "pin",
+   537.584
+  ],
+  [
+   "whoosh",
+   556.7240000000003
+  ],
+  [
+   "pin",
+   557.024
+  ],
+  [
+   "type",
+   557.124,
+   "NOTICE TO VIEWERS",
+   22
+  ],
+  [
+   "type",
+   560.0440000000001,
+   "Subscribing remains legal in every",
+   34
+  ],
+  [
+   "type",
+   561.0440000000001,
+   "kingdom under the sea.",
+   34
+  ],
+  [
+   "type",
+   563.624,
+   "It is the only vote in this video",
+   34
+  ],
+  [
+   "type",
+   564.5945882352942,
+   "that actually gets counted.",
+   34
+  ],
+  [
+   "stamp",
+   565.984
+  ],
+  [
+   "whoosh",
+   574.3566875000002
+  ],
+  [
+   "type",
+   574.5766875000003,
+   "CHAPTER 4",
+   20
+  ],
+  [
+   "thump_big",
+   574.9766875000003
+  ],
+  [
+   "scribble",
+   575.3766875000002
+  ],
+  [
+   "whoosh",
+   580.3766875000002
+  ],
+  [
+   "pin",
+   580.757
+  ],
+  [
+   "whoosh",
+   639.6816875000004
+  ],
+  [
+   "type",
+   639.882,
+   "EVIDENCE",
+   24
+  ],
+  [
+   "pin",
+   640.0619999999999
+  ],
+  [
+   "whoosh",
+   650.2716875000004
+  ],
+  [
+   "pin",
+   650.6519999999999
+  ],
+  [
+   "whoosh",
+   717.9516875000004
+  ],
+  [
+   "type",
+   718.152,
+   "THE REAL BIKINI",
+   24
+  ],
+  [
+   "card",
+   723.852
+  ],
+  [
+   "card",
+   725.072
+  ],
+  [
+   "whoosh",
+   725.9516875000004
+  ],
+  [
+   "type",
+   728.612,
+   "U.S. NAVY \u00b7 OFFICIAL PICTORIAL RECORD \u00b7 1946",
+   24
+  ],
+  [
+   "pin",
+   726.332
+  ],
+  [
+   "pin",
+   734.5519999999999
+  ],
+  [
+   "scribble",
+   738.572
+  ],
+  [
+   "whoosh",
+   743.7716875000004
+  ],
+  [
+   "type",
+   745.812,
+   "MARCH 7, 1946",
+   18
+  ],
+  [
+   "scribble_s",
+   746.6342222222222
+  ],
+  [
+   "card",
+   747.652
+  ],
+  [
+   "card",
+   750.552
+  ],
+  [
+   "card",
+   755.492
+  ],
+  [
+   "whoosh",
+   766.3516875000004
+  ],
+  [
+   "type",
+   766.552,
+   "THE BEST-KNOWN HISTORY OF THE BIKINI PEOPLE",
+   24
+  ],
+  [
+   "card",
+   769.392
+  ],
+  [
+   "whoosh",
+   776.1525000000004
+  ],
+  [
+   "type",
+   776.3725000000004,
+   "CHAPTER 5",
+   20
+  ],
+  [
+   "thump_big",
+   776.7725000000004
+  ],
+  [
+   "scribble",
+   777.1725000000004
+  ],
+  [
+   "whoosh",
+   778.5325000000004
+  ],
+  [
+   "pin",
+   778.9129999999999
+  ],
+  [
+   "whoosh",
+   796.9525000000003
+  ],
+  [
+   "type",
+   797.153,
+   "THE PAPERWORK",
+   24
+  ],
+  [
+   "pin",
+   800.293
+  ],
+  [
+   "pin",
+   803.6329999999999
+  ],
+  [
+   "pin",
+   808.3929999999999
+  ],
+  [
+   "whoosh",
+   814.0025000000004
+  ],
+  [
+   "pin",
+   814.3829999999999
+  ],
+  [
+   "whoosh",
+   852.4925000000004
+  ],
+  [
+   "type",
+   852.693,
+   "EVIDENCE",
+   24
+  ],
+  [
+   "pin",
+   852.8729999999999
+  ],
+  [
+   "stamp",
+   856.133
+  ],
+  [
+   "whoosh",
+   882.1825000000006
+  ],
+  [
+   "type",
+   882.383,
+   "MEANWHILE",
+   24
+  ],
+  [
+   "pin",
+   882.563
+  ],
+  [
+   "pin",
+   886.303
+  ],
+  [
+   "whoosh",
+   889.1525000000006
+  ],
+  [
+   "type",
+   889.353,
+   "THE PAPERWORK",
+   24
+  ],
+  [
+   "card",
+   891.533
+  ],
+  [
+   "stamp",
+   892.513
+  ],
+  [
+   "whoosh",
+   894.3325000000006
+  ],
+  [
+   "pin",
+   894.713
+  ],
+  [
+   "whoosh",
+   920.5625000000006
+  ],
+  [
+   "shutter",
+   920.7125000000007
+  ],
+  [
+   "card",
+   924.003
+  ],
+  [
+   "whoosh",
+   924.9825000000006
+  ],
+  [
+   "type",
+   925.183,
+   "THE RIGHTFUL KING",
+   24
+  ],
+  [
+   "pin",
+   925.3629999999999
+  ],
+  [
+   "stamp",
+   925.303
+  ]
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 2.98,
+   "type": "board",
+   "sec": "COLD OPEN",
+   "src": null,
+   "name": "date"
+  },
+  {
+   "t0": 2.98,
+   "t1": 6.2,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 6.2,
+   "t1": 8.12,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 8.12,
+   "t1": 10.58,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 10.58,
+   "t1": 13.57,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 13.57,
+   "t1": 22.07,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": "C1"
+  },
+  {
+   "t0": 22.07,
+   "t1": 24.82,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 24.82,
+   "t1": 32.32,
+   "type": "board",
+   "sec": "COLD OPEN",
+   "src": null,
+   "name": "search"
+  },
+  {
+   "t0": 32.32,
+   "t1": 34.52,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 34.52,
+   "t1": 43.76,
+   "type": "board",
+   "sec": "COLD OPEN",
+   "src": null,
+   "name": "shelter"
+  },
+  {
+   "t0": 43.76,
+   "t1": 52.56,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": "C2"
+  },
+  {
+   "t0": 52.56,
+   "t1": 55.08,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 55.08,
+   "t1": 56.62,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 56.62,
+   "t1": 58.94,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 58.94,
+   "t1": 66.58,
+   "type": "foot",
+   "sec": "COLD OPEN",
+   "src": "sc",
+   "name": "C3"
+  },
+  {
+   "t0": 66.58,
+   "t1": 86.75,
+   "type": "board",
+   "sec": "COLD OPEN",
+   "src": null,
+   "name": "chain"
+  },
+  {
+   "t0": 86.75,
+   "t1": 91.099,
+   "type": "board",
+   "sec": "COLD OPEN",
+   "src": null,
+   "name": "name"
+  },
+  {
+   "t0": 91.099,
+   "t1": 94.519,
+   "type": "chapter",
+   "sec": "1. The Mayor",
+   "src": null,
+   "name": null
+  },
+  {
+   "t0": 94.519,
+   "t1": 99.819,
+   "type": "board",
+   "sec": "1. The Mayor",
+   "src": null,
+   "name": "first"
+  },
+  {
+   "t0": 99.819,
+   "t1": 102.579,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "dt",
+   "name": null
+  },
+  {
+   "t0": 102.579,
+   "t1": 107.599,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "dt",
+   "name": null
+  },
+  {
+   "t0": 107.599,
+   "t1": 109.399,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "dt",
+   "name": "C4"
+  },
+  {
+   "t0": 109.399,
+   "t1": 115.559,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "dt",
+   "name": null
+  },
+  {
+   "t0": 115.559,
+   "t1": 121.159,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "dt",
+   "name": "C5"
+  },
+  {
+   "t0": 121.159,
+   "t1": 123.529,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "dt",
+   "name": null
+  },
+  {
+   "t0": 123.529,
+   "t1": 127.369,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "dt",
+   "name": null
+  },
+  {
+   "t0": 127.369,
+   "t1": 132.309,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "dt",
+   "name": null
+  },
+  {
+   "t0": 132.309,
+   "t1": 137.729,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "dt",
+   "name": null
+  },
+  {
+   "t0": 137.729,
+   "t1": 140.189,
+   "type": "board",
+   "sec": "1. The Mayor",
+   "src": null,
+   "name": "snail"
+  },
+  {
+   "t0": 140.189,
+   "t1": 142.829,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sr",
+   "name": null
+  },
+  {
+   "t0": 142.829,
+   "t1": 146.409,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sr",
+   "name": null
+  },
+  {
+   "t0": 146.409,
+   "t1": 148.949,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sr",
+   "name": null
+  },
+  {
+   "t0": 148.949,
+   "t1": 153.119,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sr",
+   "name": null
+  },
+  {
+   "t0": 153.119,
+   "t1": 154.369,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sr",
+   "name": "C6"
+  },
+  {
+   "t0": 154.369,
+   "t1": 160.749,
+   "type": "board",
+   "sec": "1. The Mayor",
+   "src": null,
+   "name": "job"
+  },
+  {
+   "t0": 160.749,
+   "t1": 190.309,
+   "type": "board",
+   "sec": "1. The Mayor",
+   "src": null,
+   "name": "lineup"
+  },
+  {
+   "t0": 190.309,
+   "t1": 197.549,
+   "type": "board",
+   "sec": "1. The Mayor",
+   "src": null,
+   "name": "search2"
+  },
+  {
+   "t0": 197.549,
+   "t1": 202.289,
+   "type": "board",
+   "sec": "1. The Mayor",
+   "src": null,
+   "name": "lineup2"
+  },
+  {
+   "t0": 202.289,
+   "t1": 209.169,
+   "type": "board",
+   "sec": "1. The Mayor",
+   "src": null,
+   "name": "weh"
+  },
+  {
+   "t0": 209.169,
+   "t1": 211.709,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "wh",
+   "name": null
+  },
+  {
+   "t0": 211.709,
+   "t1": 213.529,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "wh",
+   "name": null
+  },
+  {
+   "t0": 213.529,
+   "t1": 217.209,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "wh",
+   "name": null
+  },
+  {
+   "t0": 217.209,
+   "t1": 219.329,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "wh",
+   "name": null
+  },
+  {
+   "t0": 219.329,
+   "t1": 222.159,
+   "type": "board",
+   "sec": "1. The Mayor",
+   "src": null,
+   "name": "twins"
+  },
+  {
+   "t0": 222.159,
+   "t1": 231.309,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "wh",
+   "name": "C8"
+  },
+  {
+   "t0": 231.309,
+   "t1": 237.989,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "wh",
+   "name": null
+  },
+  {
+   "t0": 237.989,
+   "t1": 240.459,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 240.459,
+   "t1": 245.219,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 245.219,
+   "t1": 248.979,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 248.979,
+   "t1": 251.039,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 251.039,
+   "t1": 252.259,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 252.259,
+   "t1": 253.479,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 253.479,
+   "t1": 254.659,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 254.659,
+   "t1": 257.309,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 257.309,
+   "t1": 260.459,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": "C10a"
+  },
+  {
+   "t0": 260.459,
+   "t1": 264.479,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 264.479,
+   "t1": 267.779,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": "C10b"
+  },
+  {
+   "t0": 267.779,
+   "t1": 275.259,
+   "type": "foot",
+   "sec": "1. The Mayor",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 275.259,
+   "t1": 283.819,
+   "type": "board",
+   "sec": "1. The Mayor",
+   "src": null,
+   "name": "honest"
+  },
+  {
+   "t0": 283.819,
+   "t1": 290.559,
+   "type": "chapter",
+   "sec": "2. The Vote",
+   "src": null,
+   "name": null
+  },
+  {
+   "t0": 290.559,
+   "t1": 294.179,
+   "type": "board",
+   "sec": "2. The Vote",
+   "src": null,
+   "name": "ls"
+  },
+  {
+   "t0": 294.179,
+   "t1": 298.079,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 298.079,
+   "t1": 300.339,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 300.339,
+   "t1": 303.119,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 303.119,
+   "t1": 305.599,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 305.599,
+   "t1": 306.659,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 306.659,
+   "t1": 309.439,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 309.439,
+   "t1": 311.674,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 311.674,
+   "t1": 317.024,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": "C11"
+  },
+  {
+   "t0": 317.024,
+   "t1": 319.134,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 319.134,
+   "t1": 321.624,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 321.624,
+   "t1": 328.924,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": "C12"
+  },
+  {
+   "t0": 328.924,
+   "t1": 333.834,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 333.834,
+   "t1": 336.994,
+   "type": "board",
+   "sec": "2. The Vote",
+   "src": null,
+   "name": "hall"
+  },
+  {
+   "t0": 336.994,
+   "t1": 353.394,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": "C13"
+  },
+  {
+   "t0": 353.394,
+   "t1": 361.504,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 361.504,
+   "t1": 366.504,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": "C13b"
+  },
+  {
+   "t0": 366.504,
+   "t1": 370.264,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 370.264,
+   "t1": 373.354,
+   "type": "board",
+   "sec": "2. The Vote",
+   "src": null,
+   "name": "result"
+  },
+  {
+   "t0": 373.354,
+   "t1": 379.804,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": "C14"
+  },
+  {
+   "t0": 379.804,
+   "t1": 391.244,
+   "type": "board",
+   "sec": "2. The Vote",
+   "src": null,
+   "name": "search3"
+  },
+  {
+   "t0": 391.244,
+   "t1": 395.764,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 395.764,
+   "t1": 397.104,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 397.104,
+   "t1": 398.244,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 398.244,
+   "t1": 399.374,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 399.374,
+   "t1": 404.074,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": "C15"
+  },
+  {
+   "t0": 404.074,
+   "t1": 408.554,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": null
+  },
+  {
+   "t0": 408.554,
+   "t1": 419.554,
+   "type": "foot",
+   "sec": "2. The Vote",
+   "src": "ls",
+   "name": "C15b"
+  },
+  {
+   "t0": 419.554,
+   "t1": 426.654,
+   "type": "chapter",
+   "sec": "3. The Law",
+   "src": null,
+   "name": null
+  },
+  {
+   "t0": 426.654,
+   "t1": 431.214,
+   "type": "board",
+   "sec": "3. The Law",
+   "src": null,
+   "name": "dr"
+  },
+  {
+   "t0": 431.214,
+   "t1": 434.014,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "dr",
+   "name": null
+  },
+  {
+   "t0": 434.014,
+   "t1": 435.404,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "dr",
+   "name": null
+  },
+  {
+   "t0": 435.404,
+   "t1": 437.064,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "dr",
+   "name": null
+  },
+  {
+   "t0": 437.064,
+   "t1": 443.664,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "dr",
+   "name": "C16"
+  },
+  {
+   "t0": 443.664,
+   "t1": 452.614,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "dr",
+   "name": null
+  },
+  {
+   "t0": 452.614,
+   "t1": 460.214,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "dr",
+   "name": "C16b"
+  },
+  {
+   "t0": 460.214,
+   "t1": 464.774,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "dr",
+   "name": null
+  },
+  {
+   "t0": 464.774,
+   "t1": 473.374,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "dr",
+   "name": "C16c"
+  },
+  {
+   "t0": 473.374,
+   "t1": 478.574,
+   "type": "board",
+   "sec": "3. The Law",
+   "src": null,
+   "name": "books"
+  },
+  {
+   "t0": 478.574,
+   "t1": 482.634,
+   "type": "board",
+   "sec": "3. The Law",
+   "src": null,
+   "name": "bn"
+  },
+  {
+   "t0": 482.634,
+   "t1": 485.434,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bn",
+   "name": null
+  },
+  {
+   "t0": 485.434,
+   "t1": 487.934,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bn",
+   "name": null
+  },
+  {
+   "t0": 487.934,
+   "t1": 490.354,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bn",
+   "name": null
+  },
+  {
+   "t0": 490.354,
+   "t1": 493.154,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bn",
+   "name": null
+  },
+  {
+   "t0": 493.154,
+   "t1": 495.834,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bn",
+   "name": null
+  },
+  {
+   "t0": 495.834,
+   "t1": 498.434,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bn",
+   "name": null
+  },
+  {
+   "t0": 498.434,
+   "t1": 500.444,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bn",
+   "name": null
+  },
+  {
+   "t0": 500.444,
+   "t1": 505.994,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bn",
+   "name": "C17"
+  },
+  {
+   "t0": 505.994,
+   "t1": 509.204,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bn",
+   "name": null
+  },
+  {
+   "t0": 509.204,
+   "t1": 513.364,
+   "type": "board",
+   "sec": "3. The Law",
+   "src": null,
+   "name": "tip"
+  },
+  {
+   "t0": 513.364,
+   "t1": 517.624,
+   "type": "board",
+   "sec": "3. The Law",
+   "src": null,
+   "name": "kw"
+  },
+  {
+   "t0": 517.624,
+   "t1": 520.644,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "kw",
+   "name": null
+  },
+  {
+   "t0": 520.644,
+   "t1": 524.194,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "kw",
+   "name": null
+  },
+  {
+   "t0": 524.194,
+   "t1": 528.794,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "kw",
+   "name": "C18"
+  },
+  {
+   "t0": 528.794,
+   "t1": 532.024,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "kw",
+   "name": null
+  },
+  {
+   "t0": 532.024,
+   "t1": 537.324,
+   "type": "board",
+   "sec": "3. The Law",
+   "src": null,
+   "name": "search4"
+  },
+  {
+   "t0": 537.324,
+   "t1": 540.824,
+   "type": "board",
+   "sec": "3. The Law",
+   "src": null,
+   "name": "bt"
+  },
+  {
+   "t0": 540.824,
+   "t1": 541.984,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bt",
+   "name": null
+  },
+  {
+   "t0": 541.984,
+   "t1": 545.384,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bt",
+   "name": null
+  },
+  {
+   "t0": 545.384,
+   "t1": 548.244,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bt",
+   "name": null
+  },
+  {
+   "t0": 548.244,
+   "t1": 556.844,
+   "type": "foot",
+   "sec": "3. The Law",
+   "src": "bt",
+   "name": "C19"
+  },
+  {
+   "t0": 556.844,
+   "t1": 574.477,
+   "type": "board",
+   "sec": "CTA",
+   "src": null,
+   "name": "notice"
+  },
+  {
+   "t0": 574.477,
+   "t1": 577.977,
+   "type": "chapter",
+   "sec": "4. The Crown",
+   "src": null,
+   "name": null
+  },
+  {
+   "t0": 577.977,
+   "t1": 580.497,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 580.497,
+   "t1": 584.057,
+   "type": "board",
+   "sec": "4. The Crown",
+   "src": null,
+   "name": "movie"
+  },
+  {
+   "t0": 584.057,
+   "t1": 588.397,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 588.397,
+   "t1": 593.247,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": "C20"
+  },
+  {
+   "t0": 593.247,
+   "t1": 597.507,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 597.507,
+   "t1": 600.047,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 600.047,
+   "t1": 603.522,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 603.522,
+   "t1": 615.122,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": "C21"
+  },
+  {
+   "t0": 615.122,
+   "t1": 617.972,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 617.972,
+   "t1": 621.342,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 621.342,
+   "t1": 626.942,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": "C22"
+  },
+  {
+   "t0": 626.942,
+   "t1": 632.882,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 632.882,
+   "t1": 636.382,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 636.382,
+   "t1": 639.802,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 639.802,
+   "t1": 641.382,
+   "type": "board",
+   "sec": "4. The Crown",
+   "src": null,
+   "name": "note"
+  },
+  {
+   "t0": 641.382,
+   "t1": 644.982,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "mv",
+   "name": "C24"
+  },
+  {
+   "t0": 644.982,
+   "t1": 650.392,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 650.392,
+   "t1": 653.612,
+   "type": "board",
+   "sec": "4. The Crown",
+   "src": null,
+   "name": "rd"
+  },
+  {
+   "t0": 653.612,
+   "t1": 656.622,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 656.622,
+   "t1": 672.522,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": "C25"
+  },
+  {
+   "t0": 672.522,
+   "t1": 674.082,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 674.082,
+   "t1": 676.382,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 676.382,
+   "t1": 678.112,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 678.112,
+   "t1": 683.662,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": "C26"
+  },
+  {
+   "t0": 683.662,
+   "t1": 685.982,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 685.982,
+   "t1": 688.042,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 688.042,
+   "t1": 690.982,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 690.982,
+   "t1": 693.202,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 693.202,
+   "t1": 694.642,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 694.642,
+   "t1": 697.182,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 697.182,
+   "t1": 702.022,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 702.022,
+   "t1": 705.542,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 705.542,
+   "t1": 707.572,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 707.572,
+   "t1": 718.072,
+   "type": "foot",
+   "sec": "4. The Crown",
+   "src": "rd",
+   "name": "C27"
+  },
+  {
+   "t0": 718.072,
+   "t1": 726.072,
+   "type": "board",
+   "sec": "The Real Bikini",
+   "src": null,
+   "name": "bik1"
+  },
+  {
+   "t0": 726.072,
+   "t1": 740.272,
+   "type": "board",
+   "sec": "The Real Bikini",
+   "src": null,
+   "name": "book"
+  },
+  {
+   "t0": 740.272,
+   "t1": 743.892,
+   "type": "foot",
+   "sec": "The Real Bikini",
+   "src": "ab",
+   "name": null
+  },
+  {
+   "t0": 743.892,
+   "t1": 757.392,
+   "type": "board",
+   "sec": "The Real Bikini",
+   "src": null,
+   "name": "move"
+  },
+  {
+   "t0": 757.392,
+   "t1": 759.332,
+   "type": "foot",
+   "sec": "The Real Bikini",
+   "src": "na",
+   "name": null
+  },
+  {
+   "t0": 759.332,
+   "t1": 761.432,
+   "type": "foot",
+   "sec": "The Real Bikini",
+   "src": "na",
+   "name": null
+  },
+  {
+   "t0": 761.432,
+   "t1": 763.042,
+   "type": "foot",
+   "sec": "The Real Bikini",
+   "src": "na",
+   "name": null
+  },
+  {
+   "t0": 763.042,
+   "t1": 766.472,
+   "type": "foot",
+   "sec": "The Real Bikini",
+   "src": "na",
+   "name": null
+  },
+  {
+   "t0": 766.472,
+   "t1": 771.972,
+   "type": "board",
+   "sec": "The Real Bikini",
+   "src": null,
+   "name": "mankind"
+  },
+  {
+   "t0": 771.972,
+   "t1": 776.273,
+   "type": "foot",
+   "sec": "The Real Bikini",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 776.273,
+   "t1": 778.653,
+   "type": "chapter",
+   "sec": "5. The Strings",
+   "src": null,
+   "name": null
+  },
+  {
+   "t0": 778.653,
+   "t1": 783.313,
+   "type": "board",
+   "sec": "5. The Strings",
+   "src": null,
+   "name": "pk"
+  },
+  {
+   "t0": 783.313,
+   "t1": 785.653,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "pk",
+   "name": null
+  },
+  {
+   "t0": 785.653,
+   "t1": 789.633,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "pk",
+   "name": null
+  },
+  {
+   "t0": 789.633,
+   "t1": 793.433,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "pk",
+   "name": null
+  },
+  {
+   "t0": 793.433,
+   "t1": 795.813,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "pk",
+   "name": null
+  },
+  {
+   "t0": 795.813,
+   "t1": 797.073,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "pk",
+   "name": null
+  },
+  {
+   "t0": 797.073,
+   "t1": 809.723,
+   "type": "board",
+   "sec": "5. The Strings",
+   "src": null,
+   "name": "strings"
+  },
+  {
+   "t0": 809.723,
+   "t1": 814.123,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "bn",
+   "name": "C28"
+  },
+  {
+   "t0": 814.123,
+   "t1": 817.303,
+   "type": "board",
+   "sec": "5. The Strings",
+   "src": null,
+   "name": "oc"
+  },
+  {
+   "t0": 817.303,
+   "t1": 820.073,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": null
+  },
+  {
+   "t0": 820.073,
+   "t1": 822.963,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": null
+  },
+  {
+   "t0": 822.963,
+   "t1": 831.863,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": "C29"
+  },
+  {
+   "t0": 831.863,
+   "t1": 833.833,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": null
+  },
+  {
+   "t0": 833.833,
+   "t1": 835.253,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": null
+  },
+  {
+   "t0": 835.253,
+   "t1": 837.203,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": null
+  },
+  {
+   "t0": 837.203,
+   "t1": 842.603,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": "C29b"
+  },
+  {
+   "t0": 842.603,
+   "t1": 845.633,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": null
+  },
+  {
+   "t0": 845.633,
+   "t1": 847.293,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": null
+  },
+  {
+   "t0": 847.293,
+   "t1": 849.513,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": null
+  },
+  {
+   "t0": 849.513,
+   "t1": 852.613,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "oc",
+   "name": "C29c"
+  },
+  {
+   "t0": 852.613,
+   "t1": 857.573,
+   "type": "board",
+   "sec": "5. The Strings",
+   "src": null,
+   "name": "note2"
+  },
+  {
+   "t0": 857.573,
+   "t1": 859.233,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 859.233,
+   "t1": 868.683,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "mv",
+   "name": "C30"
+  },
+  {
+   "t0": 868.683,
+   "t1": 871.283,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 871.283,
+   "t1": 873.843,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 873.843,
+   "t1": 877.363,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 877.363,
+   "t1": 879.203,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "mv",
+   "name": null
+  },
+  {
+   "t0": 879.203,
+   "t1": 882.303,
+   "type": "foot",
+   "sec": "5. The Strings",
+   "src": "mv",
+   "name": "C31"
+  },
+  {
+   "t0": 882.303,
+   "t1": 889.273,
+   "type": "board",
+   "sec": "5. The Strings",
+   "src": null,
+   "name": "score"
+  },
+  {
+   "t0": 889.273,
+   "t1": 894.453,
+   "type": "board",
+   "sec": "Ending",
+   "src": null,
+   "name": "answer"
+  },
+  {
+   "t0": 894.453,
+   "t1": 897.453,
+   "type": "board",
+   "sec": "Ending",
+   "src": null,
+   "name": "rd2"
+  },
+  {
+   "t0": 897.453,
+   "t1": 900.913,
+   "type": "foot",
+   "sec": "Ending",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 900.913,
+   "t1": 903.743,
+   "type": "foot",
+   "sec": "Ending",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 903.743,
+   "t1": 911.943,
+   "type": "foot",
+   "sec": "Ending",
+   "src": "rd",
+   "name": "C32"
+  },
+  {
+   "t0": 911.943,
+   "t1": 920.763,
+   "type": "foot",
+   "sec": "Ending",
+   "src": "rd",
+   "name": null
+  },
+  {
+   "t0": 920.763,
+   "t1": 925.103,
+   "type": "foot",
+   "sec": "Ending",
+   "src": "sc",
+   "name": null
+  },
+  {
+   "t0": 925.103,
+   "t1": 929.533,
+   "type": "board",
+   "sec": "Ending",
+   "src": null,
+   "name": "gary"
+  },
+  {
+   "t0": 929.533,
+   "t1": 935.433,
+   "type": "foot",
+   "sec": "Ending",
+   "src": "rd",
+   "name": "C32b"
+  },
+  {
+   "t0": 935.433,
+   "t1": 936.633,
+   "type": "black",
+   "sec": null,
+   "src": null,
+   "name": null
+  }
+ ]
+}
