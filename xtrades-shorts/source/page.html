@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+(async () => {
+  try {
+    const vid = new URLSearchParams(location.search).get('v');
+    await initEngine('assets/logo_dark.png');
+    const s1 = document.createElement('script'); s1.src = `timings/${vid}.js`;
+    await new Promise((res, rej) => { s1.onload = res; s1.onerror = () => rej(new Error('no timings ' + vid)); document.body.appendChild(s1); });
+    const s2 = document.createElement('script'); s2.src = `scenes/${vid}.js`;
+    await new Promise((res, rej) => { s2.onload = res; s2.onerror = () => rej(new Error('no scene ' + vid)); document.body.appendChild(s2); });
+    window.READY = true;
+  } catch (e) { window.FAIL = String(e && e.stack || e); }
+})();
+</script></body></html>
