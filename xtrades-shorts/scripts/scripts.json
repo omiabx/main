@@ -1,0 +1,27 @@
+{
+ "01_stop_loss": {
+  "ticker": "TSLA",
+  "stamp": "BEARISH",
+  "text": "A stop-loss is an order that sells your stock for you when the price drops too far. Say you buy one Tesla share at $400. You tell your broker to sell it if the price ever hits $360, which is 10% lower. That $360 is your stop. If Tesla keeps climbing, the stop just sits there and does nothing. If Tesla falls to $360, your broker sells it right away, even while you're asleep. You lose $40, and you keep the other $360. Without a stop, you might hold it all the way down to $300 and lose $100 instead. There's one catch you should know about. When your stop gets hit, it turns into a normal sell order, so in a really fast drop you can get a worse price. If bad news comes out overnight and Tesla opens at $340, you sell near $340. Most traders pick their stop before they buy, while they're still calm. For more beginner lessons, join X-Trades on our free server. The link is in the description."
+ },
+ "02_market_cap": {
+  "ticker": "NVDA",
+  "stamp": "BULLISH",
+  "text": "Market cap tells you how much a whole company is worth, and the share price on its own can trick you. One AutoZone share costs around $3,000. One Nvidia share costs way less than that, so a lot of people guess AutoZone is the bigger company. To get market cap, you multiply the share price by the number of shares. AutoZone has about 16 million shares. $3,000 times 16 million comes out to about $50 billion. Nvidia has about 24 billion shares. Even at a much lower price, all those shares add up to trillions of dollars. That makes Nvidia more than 50 times bigger than AutoZone, even with the cheaper shares. A company can also split its shares to make each one cheaper, and its market cap stays the same. When you compare two companies, look at market cap first. For more beginner lessons, join X-Trades on our free server. The link is in the description."
+ },
+ "03_bull_vs_bear": {
+  "ticker": "SPY",
+  "stamp": "BULLISH",
+  "text": "A bull market is when stock prices keep climbing, and a bear market is when they fall hard and stay down. The names come from how each animal attacks. A bull throws its horns up, and a bear swipes its paws down. Wall Street draws the line at 20%. When the S&P 500 falls 20% from its high, people call it a bear market. When it climbs 20% from a low, a new bull market has started. S. P. Y. is a fund that follows the S&P 500, so it rides these same waves. In 2022, the S&P 500 dropped about 25% between January and October, and that was a real bear market. A drop of 10% has its own name, which is a correction. In November 2026, the S&P 500 fell more than 10% from its October record. That was a correction, and it stopped well short of a bear market. For more beginner lessons, join X-Trades on our free server. The link is in the description."
+ },
+ "04_time_decay": {
+  "ticker": "AAPL",
+  "stamp": "BEARISH",
+  "text": "Every option you buy loses a little bit of value each day, even if the stock never moves. That's called time decay. Say you pay $300 for an Apple call that expires in 30 days. Part of that $300 pays for time, because you're buying 30 days of chances for Apple to go up. Each day that passes, one of those chances is gone, so the option is worth a little less. If Apple doesn't move for a week, your call could drop to about $260. The decay speeds up near the end. With only 7 days left, that same call might be worth about $145. If Apple still hasn't moved by expiration day, it can end up worth nothing. The person who sold you the call collects that decay as profit. When you buy a call, you need Apple to go up, and you need it to happen fast enough. For more beginner lessons, join X-Trades on our free server. The link is in the description."
+ },
+ "05_margin": {
+  "ticker": "AMD",
+  "stamp": "BEARISH",
+  "text": "Trading on margin means borrowing money from your broker to buy more stock than you can afford. Say you have $1,000. Your broker lends you another $1,000, so you buy $2,000 of AMD. If AMD goes up 25%, your shares are worth $2,500. You pay back the $1,000 loan and keep $1,500, which is a 50% gain on your own money. Now let's flip it. If AMD drops 25%, your shares are worth $1,500. You still owe the $1,000, so only $500 of it is yours. A 25% drop just cut your money in half. If the price keeps falling, your broker sends you a margin call. You have to add cash fast, or the broker can sell your shares for you at the low price. You also pay interest on that loan for every day you keep it. For more beginner lessons, join X-Trades on our free server. The link is in the description."
+ }
+}

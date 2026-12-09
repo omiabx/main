@@ -1,0 +1,8 @@
+# large or regenerable outputs
+out/master/
+out/*.log
+out/_test_*
+preview/
+audio/*.wav
+__pycache__/
+*.2pass*
