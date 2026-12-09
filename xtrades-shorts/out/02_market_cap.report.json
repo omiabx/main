@@ -1,0 +1,13 @@
+{
+ "voice_lufs": -15.14,
+ "sfx_lufs": -24.14,
+ "mix_lufs": -15.05,
+ "peak_dbfs": -1.0,
+ "n_events": 119,
+ "limiter_max_gr_db": 2.72,
+ "render_s": 591.0,
+ "rc": 0,
+ "total": 60.16,
+ "cta": 53.67,
+ "size_mb": 69.0
+}
