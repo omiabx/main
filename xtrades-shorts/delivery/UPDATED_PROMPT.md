@@ -37,8 +37,9 @@ Audio:
 * Loudness: the raw TTS voice has about 19 dB of peak-to-loudness, so pushing it to -15 LUFS makes a final limiter squash it (up to 7 dB). Level the voice first with a gentle compressor plus a fast peak catcher, then limit the mix at -1 dBFS. Measure loudness AFTER the limiter.
 
 Thumbnail and title:
-* Thumbnail: one huge idea readable at feed size (a hero number or visual), the ticker, and a BULLISH/BEARISH stamp. Same world as the video. Aim for 5%+ CTR without clickbait the video doesn't pay off. Check at 360 px wide that nothing overlaps.
-* Title: under ~55 characters, ends with the $TICKER, and adds the context the thumbnail doesn't show. The two should never repeat each other.
+* Thumbnail: one huge idea readable at feed size (a hero number or visual) and a BULLISH/BEARISH stamp. NO ticker or company label: the stock in a lesson video is only an example, not the idea. Same world as the video. Aim for 5%+ CTR without clickbait the video doesn't pay off. Check at 360 px wide that nothing overlaps or runs off the edge.
+* Title: under ~55 characters, NO ticker, and adds the context the thumbnail doesn't show (usually the name of the concept). The two should never repeat each other.
+* Inside the video, a ticker can appear as the worked example.
 * Description: follow the channel's template (summary paragraph, link block, hashtags), ending with "Not financial advice."
 * In the final delivery, pair each MP4 with its title and thumbnail in one table, so I don't have to ask.
 

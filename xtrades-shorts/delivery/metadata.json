@@ -1,8 +1,7 @@
 {
  "01_stop_loss": {
-  "ticker": "TSLA",
   "stamp": "BEARISH",
-  "title": "Stop-Loss Orders: How to Sell Automatically $TSLA",
+  "title": "How a Stop-Loss Sells Your Stock for You",
   "summary": "A stop-loss is an order that sells your stock for you when the price drops to a level you pick. In this example, you buy one Tesla share at $400 and set a stop at $360, so the most you plan to lose is $40. We also cover the catch: a stop turns into a normal sell order, so a fast drop or an overnight gap can fill you at a worse price. The prices here are round numbers for teaching.",
   "tags": "#stoploss #tesla #TSLA #stockmarket #investingforbeginners #tradingforbeginners #shorts",
   "description": "A stop-loss is an order that sells your stock for you when the price drops to a level you pick. In this example, you buy one Tesla share at $400 and set a stop at $360, so the most you plan to lose is $40. We also cover the catch: a stop turns into a normal sell order, so a fast drop or an overnight gap can fill you at a worse price. The prices here are round numbers for teaching.\n\nJOIN the free Xtrades server: http://discord.gg/xtrades\nJOIN XTRADES Trading Community: https://app.xtrades.net/invite/adam.xtct\nFind us on X: https://twitter.com/XtradesOfficial\nFollow our IG: https://www.instagram.com/xtradesofficial\nCheck us out on FB: https://www.facebook.com/xtrades/\nVisit us at: https://xtrades.net/\n\n#stoploss #tesla #TSLA #stockmarket #investingforbeginners #tradingforbeginners #shorts\n\nNot financial advice.",
@@ -10,9 +9,8 @@
   "thumbnail": "thumbs/01_stop_loss.png"
  },
  "02_market_cap": {
-  "ticker": "NVDA",
   "stamp": "BULLISH",
-  "title": "Market Cap: Why a Cheap Stock Can Be Bigger $NVDA",
+  "title": "Market Cap Explained: Share Price Can Fool You",
   "summary": "Market cap is the share price times the number of shares, and it tells you how big a company really is. One AutoZone share costs around $3,000, but AutoZone has only about 16 million shares, so it is worth about $50 billion. Nvidia has about 24 billion shares, which adds up to trillions of dollars, so Nvidia is more than 50 times bigger even with cheaper shares.",
   "tags": "#marketcap #nvidia #NVDA #stockmarket #investingforbeginners #tradingforbeginners #shorts",
   "description": "Market cap is the share price times the number of shares, and it tells you how big a company really is. One AutoZone share costs around $3,000, but AutoZone has only about 16 million shares, so it is worth about $50 billion. Nvidia has about 24 billion shares, which adds up to trillions of dollars, so Nvidia is more than 50 times bigger even with cheaper shares.\n\nJOIN the free Xtrades server: http://discord.gg/xtrades\nJOIN XTRADES Trading Community: https://app.xtrades.net/invite/adam.xtct\nFind us on X: https://twitter.com/XtradesOfficial\nFollow our IG: https://www.instagram.com/xtradesofficial\nCheck us out on FB: https://www.facebook.com/xtrades/\nVisit us at: https://xtrades.net/\n\n#marketcap #nvidia #NVDA #stockmarket #investingforbeginners #tradingforbeginners #shorts\n\nNot financial advice.",
@@ -20,9 +18,8 @@
   "thumbnail": "thumbs/02_market_cap.png"
  },
  "03_bull_vs_bear": {
-  "ticker": "SPY",
   "stamp": "BULLISH",
-  "title": "Bull vs Bear Market: The Rule Wall Street Uses $SPY",
+  "title": "Bull Market vs Bear Market, Explained Simply",
   "summary": "A bear market is a 20% fall from a high, and a new bull market is a 20% climb from a low. A 10% drop is called a correction. The S&P 500 fell about 25% from January to October 2022, which was a real bear market. In November 2026 it fell more than 10% from its October record, which counts as a correction and stayed well short of a bear market. SPY is a fund that tracks the S&P 500.",
   "tags": "#bullmarket #bearmarket #SPY #sp500 #stockmarket #investingforbeginners #shorts",
   "description": "A bear market is a 20% fall from a high, and a new bull market is a 20% climb from a low. A 10% drop is called a correction. The S&P 500 fell about 25% from January to October 2022, which was a real bear market. In November 2026 it fell more than 10% from its October record, which counts as a correction and stayed well short of a bear market. SPY is a fund that tracks the S&P 500.\n\nJOIN the free Xtrades server: http://discord.gg/xtrades\nJOIN XTRADES Trading Community: https://app.xtrades.net/invite/adam.xtct\nFind us on X: https://twitter.com/XtradesOfficial\nFollow our IG: https://www.instagram.com/xtradesofficial\nCheck us out on FB: https://www.facebook.com/xtrades/\nVisit us at: https://xtrades.net/\n\n#bullmarket #bearmarket #SPY #sp500 #stockmarket #investingforbeginners #shorts\n\nNot financial advice.",
@@ -30,9 +27,8 @@
   "thumbnail": "thumbs/03_bull_vs_bear.png"
  },
  "04_time_decay": {
-  "ticker": "AAPL",
   "stamp": "BEARISH",
-  "title": "Time Decay: Why Your Options Lose Value Daily $AAPL",
+  "title": "Time Decay: Why Options Lose Value Every Day",
   "summary": "Time decay means an option loses a little value every day, even if the stock never moves. In this example, a $300 Apple call with 30 days left could fall to about $260 after a flat week, about $145 with 7 days left, and to nothing at expiration if Apple still has not moved. The decay speeds up near the end. The option prices are rough examples for teaching.",
   "tags": "#options #timedecay #theta #apple #AAPL #optionstrading #shorts",
   "description": "Time decay means an option loses a little value every day, even if the stock never moves. In this example, a $300 Apple call with 30 days left could fall to about $260 after a flat week, about $145 with 7 days left, and to nothing at expiration if Apple still has not moved. The decay speeds up near the end. The option prices are rough examples for teaching.\n\nJOIN the free Xtrades server: http://discord.gg/xtrades\nJOIN XTRADES Trading Community: https://app.xtrades.net/invite/adam.xtct\nFind us on X: https://twitter.com/XtradesOfficial\nFollow our IG: https://www.instagram.com/xtradesofficial\nCheck us out on FB: https://www.facebook.com/xtrades/\nVisit us at: https://xtrades.net/\n\n#options #timedecay #theta #apple #AAPL #optionstrading #shorts\n\nNot financial advice.",
@@ -40,9 +36,8 @@
   "thumbnail": "thumbs/04_time_decay.png"
  },
  "05_margin": {
-  "ticker": "AMD",
   "stamp": "BEARISH",
-  "title": "Margin Trading: Borrowed Money Doubles the Risk $AMD",
+  "title": "Trading on Margin: Borrowing Money to Buy Stock",
   "summary": "Trading on margin means borrowing from your broker to buy more stock. With $1,000 of your own money and a $1,000 loan, a 25% rise in AMD turns into a 50% gain for you, and a 25% drop cuts your money in half. If the price keeps falling, you can get a margin call, and you pay interest on the loan every day you hold it.",
   "tags": "#margin #margintrading #AMD #stockmarket #investingforbeginners #tradingforbeginners #shorts",
   "description": "Trading on margin means borrowing from your broker to buy more stock. With $1,000 of your own money and a $1,000 loan, a 25% rise in AMD turns into a 50% gain for you, and a 25% drop cuts your money in half. If the price keeps falling, you can get a margin call, and you pay interest on the loan every day you hold it.\n\nJOIN the free Xtrades server: http://discord.gg/xtrades\nJOIN XTRADES Trading Community: https://app.xtrades.net/invite/adam.xtct\nFind us on X: https://twitter.com/XtradesOfficial\nFollow our IG: https://www.instagram.com/xtradesofficial\nCheck us out on FB: https://www.facebook.com/xtrades/\nVisit us at: https://xtrades.net/\n\n#margin #margintrading #AMD #stockmarket #investingforbeginners #tradingforbeginners #shorts\n\nNot financial advice.",
