@@ -18,7 +18,7 @@ Every ▶ line and every claim is logged with disc times, audio check and frame 
 
 ▶ KRUSTY KRAB TRAINING VIDEO · 2002 · Narrator: "Okay, the secret formula is..." *(cut to black)* SFX: record scratch
 
-**VO:** So I searched every SpongeBob transcript on the wiki for the word "formula". About a hundred and fifty pages came back. Then I went through the episodes that matter, frame by frame. And I think the show did tell us. It just spread the answer over more than twenty years of episodes, and it hid the last piece on a label.
+**VO:** So I searched every SpongeBob transcript on the wiki for the word "formula". About a hundred and fifty pages came back. Then I went through the episodes that matter, frame by frame. And I think the show did tell us. It just spread the answer over more than twenty years of episodes, and it hid the last piece somewhere nobody looks twice.
 
 GFX: the blurred SECRET FORMULA scroll from the thumbnail, held on screen for about two seconds with no voiceover. SFX: whoosh. No line explains it. From here on, lines sharpen quietly as the episodes prove them, and the viewer works out the pattern alone.
 
@@ -110,7 +110,7 @@ GFX: card line JARS, LABELED A TO Z (crop 11).
 
 **VO:** Notice he still calls it a list of ingredients and flavor-capturing methods. He just thinks SpongeBob matters more, which is sweet, but SpongeBob isn't an ingredient either.
 
-**VO:** I'm going to say it. Love is not in the Krabby Patty. You can't run out of love midway through the lunch rush, and Krabs runs out of the secret ingredient midway through the lunch rush in an actual episode. We'll get there. Fight me in the comments.
+**VO:** I'm going to say it. Love is not in the Krabby Patty. You can't run out of love midway through the lunch rush, and Krabs runs out of the secret ingredient midway through the lunch rush in an actual episode. More on that later.
 
 **VO:** Next up are the dark theories. That it's crab meat, or that Plankton is getting ground up in the back. SpongeBob producer Vincent Waller shut that down in a twenty seventeen interview.
 
