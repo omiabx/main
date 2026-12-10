@@ -1,0 +1,5 @@
+# Video renders and source footage stay out of git (GitHub 100 MB limit)
+*.mp4
+*.mov
+*.mkv
+*.wav
