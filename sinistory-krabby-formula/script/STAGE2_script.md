@@ -20,9 +20,7 @@ Every ▶ line and every claim is logged with disc times, audio check and frame 
 
 **VO:** So I searched every SpongeBob transcript on the wiki for the word "formula". About a hundred and fifty pages came back. Then I went through the episodes that matter, frame by frame. And I think the show did tell us. It just spread the answer over more than twenty years of episodes, and it hid the last piece on a label.
 
-GFX: the blurred SECRET FORMULA scroll from the thumbnail. SFX: whoosh
-
-**VO:** This is the formula. Right now you can't read a word of it. Every time an episode proves something, a line on it comes into focus. By the end you'll be able to read the whole thing, including the one part Plankton has been missing since grade school.
+GFX: the blurred SECRET FORMULA scroll from the thumbnail, held on screen for about two seconds with no voiceover. SFX: whoosh. No line explains it. From here on, lines sharpen quietly as the episodes prove them, and the viewer works out the pattern alone.
 
 ---
 
