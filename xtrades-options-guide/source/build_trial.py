@@ -2,6 +2,13 @@
 import re, sys, base64, subprocess
 from pathlib import Path
 from pypdf import PdfReader, PdfWriter
+sys.path.insert(0, str(Path(__file__).parent))
+from fonts import font_face_css
+_FF = "<style>" + font_face_css() + "</style>"
+
+
+def _inject(html_text):
+    return html_text.replace("<meta charset='utf-8'>", "<meta charset='utf-8'>" + _FF, 1)
 
 D = Path(__file__).parent
 OUT = Path(sys.argv[1])
@@ -74,8 +81,8 @@ COVER = f"""<!DOCTYPE html><html><head><meta charset='utf-8'><style>{cover_css}<
 </div></div></body></html>"""
 
 page = f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{css}</style></head><body>{body}</body></html>"
-(work / "cover.html").write_text(COVER)
-(work / "body.html").write_text(page)
+(work / "cover.html").write_text(_inject(COVER))
+(work / "body.html").write_text(_inject(page))
 
 render_js = r"""
 const { chromium } = require('playwright');
@@ -106,7 +113,7 @@ for i in range(n):
     ov.append(f"<div class='pg'><div class='f'><span class='lg'><img class='chip' src='{CHIP}'>14-Day Trial Roadmap</span>"
               f"<span>Educational only &middot; Not financial advice &nbsp;&middot;&nbsp; <b>{i+2}</b></span></div></div>")
 ov.append("</body></html>")
-(work / "overlay.html").write_text("".join(ov))
+(work / "overlay.html").write_text(_inject("".join(ov)))
 subprocess.run(["node", str(work / "render.js"), "", "", str(work / "overlay.html")], check=True)
 over = PdfReader(str(work / "overlay.pdf"))
 

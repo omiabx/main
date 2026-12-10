@@ -4,6 +4,13 @@ sys.path.insert(0, str(Path(__file__).parent))
 from charts import payoff_svg, theta_svg, level_bar, roadmap_svg, GREEN, RED, GOLD, NAVY, PURPLE, CYAN
 import base64
 from pypdf import PdfReader, PdfWriter
+sys.path.insert(0, str(Path(__file__).parent))
+from fonts import font_face_css
+_FF = "<style>" + font_face_css() + "</style>"
+
+
+def _inject(html_text):
+    return html_text.replace("<meta charset='utf-8'>", "<meta charset='utf-8'>" + _FF, 1)
 
 D = Path(__file__).parent
 OUT = Path(sys.argv[1])
@@ -125,11 +132,11 @@ const fs = require('fs');
 work = D / "work"
 work.mkdir(exist_ok=True)
 (work / "render.js").write_text(render_js)
-(work / "cover.html").write_text(COVER.replace("SPARK", spark()).replace("MARKURI", MARK).replace("WORDURI", WORDMARK))
+(work / "cover.html").write_text(_inject(COVER.replace("SPARK", spark()).replace("MARKURI", MARK).replace("WORDURI", WORDMARK)))
 
 
 def render(body_html, overlay=""):
-    (work / "body.html").write_text(page(body_html))
+    (work / "body.html").write_text(_inject(page(body_html)))
     subprocess.run(["node", str(work / "render.js"), str(work / "cover.html"), str(work / "body.html"),
                     str(work / "cover.pdf"), str(work / "body.pdf"), FOOTER, overlay], check=True)
     return PdfReader(str(work / "body.pdf"))
@@ -167,7 +174,7 @@ for i in range(npages):
     ov.append(f"<div class='pg'><div class='f'><span class='lg'><img class='chip' src='{CHIP}'>Beginner Options Playbook</span>"
               f"<span>Educational only &middot; Not financial advice &nbsp;&middot;&nbsp; <b>{i+2}</b></span></div></div>")
 ov.append("</body></html>")
-(work / "overlay.html").write_text("".join(ov))
+(work / "overlay.html").write_text(_inject("".join(ov)))
 second = render(final_body, str(work / "overlay.html"))
 assert len(second.pages) == npages, (len(second.pages), npages)
 over = PdfReader(str(work / "overlay.pdf"))

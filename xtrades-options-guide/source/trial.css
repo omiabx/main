@@ -26,7 +26,7 @@
 .day .tm { font-size: 8.4pt; color: #98A2B3; font-weight: 600; }
 .day.review .dh { background: linear-gradient(90deg, #090F1F, #2A1870); }
 .day .db { padding: 8px 14px 0; }
-.day .row { display: grid; grid-template-columns: 96px 1fr; gap: 10px; padding: 6px 0; border-bottom: 1px dashed #EAECF0; font-size: 9.5pt; line-height: 1.45; }
+.day .row { display: grid; grid-template-columns: 112px 1fr; gap: 10px; padding: 6px 0; border-bottom: 1px dashed #EAECF0; font-size: 9.5pt; line-height: 1.45; }
 .day .row:last-of-type { border-bottom: none; }
 .day .row ul.check { margin: 0; } .day .row ul.check li { margin-bottom: 3px; }
 .day .win { margin: 2px -14px 0; padding: 7px 14px; background: #F3F0FE; font-size: 9.2pt; color: #344054; border-top: 1px solid #E4DCFC; }
