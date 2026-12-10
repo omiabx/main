@@ -1,0 +1,985 @@
+<!-- ============ TABLE OF CONTENTS ============ -->
+<h2 style="margin-top:0;font-size:22pt;">What's inside</h2>
+<p class="muted">Six levels, each building on the last. Work through them in order. Each one ends with a quick checkpoint so you know it stuck.</p>
+<div class="toc">
+  <div class="row"><span class="lv">Start</span><span class="nm">Welcome to XTrades: how to use this guide<small>Your roadmap and the one rule that matters most</small></span><span class="pg">{{P:Welcome to XTrades}}</span></div>
+  <div class="row"><span class="lv">Level 1</span><span class="nm">Options Foundations<small>Calls, puts, strikes, expirations, premiums, reading a contract</small></span><span class="pg">{{P:Options Foundations}}</span></div>
+  <div class="row"><span class="lv">Level 2</span><span class="nm">How Option Prices Move<small>Intrinsic vs. extrinsic value, the Greeks in plain English, IV crush</small></span><span class="pg">{{P:How Option Prices Move}}</span></div>
+  <div class="row"><span class="lv">Level 3</span><span class="nm">Placing Your First Trade<small>Brokers, account rules, option chains, order types, liquidity</small></span><span class="pg">{{P:Placing Your First Trade}}</span></div>
+  <div class="row"><span class="lv">Level 4</span><span class="nm">Risk Management<small>Position sizing, exits, and the math that keeps accounts alive</small></span><span class="pg">{{P:Risk Management}}</span></div>
+  <div class="row"><span class="lv">Level 5</span><span class="nm">Trading Alongside XTrades Alerts<small>Reading alerts, avoiding the chase, making the server work for you</small></span><span class="pg">{{P:Trading Alongside XTrades Alerts}}</span></div>
+  <div class="row"><span class="lv">Level 6</span><span class="nm">Strategies &amp; Trader Mindset<small>Spreads, covered calls, cash-secured puts, and trading psychology</small></span><span class="pg">{{P:Strategies &amp; Trader Mindset}}</span></div>
+  <div class="row"><span class="lv">Bonus</span><span class="nm">The 30 Questions Every Beginner Asks<small>Straight answers to what new members ask most</small></span><span class="pg">{{P:The 30 Questions Every Beginner Asks}}</span></div>
+  <div class="row"><span class="lv">Bonus</span><span class="nm">Options Glossary &amp; Server Slang<small>Every term and abbreviation you'll see in chat</small></span><span class="pg">{{P:Options Glossary}}</span></div>
+  <div class="row"><span class="lv">Finish</span><span class="nm">Your 30-Day Roadmap &amp; Progress Tracker<small>A day-by-day plan, a trade journal, and your milestones</small></span><span class="pg">{{P:Your 30-Day Roadmap}}</span></div>
+</div>
+
+<div class="co plain" style="margin-top:22px;">
+  <div class="h">Important</div>
+  <p class="small">This guide is for education only. It is not financial, investment, legal, or tax advice, and nothing here recommends buying or selling any security. Options carry substantial risk and are not suitable for every investor; you can lose the entire amount you put into a trade, and some strategies can lose more. All tickers, prices, and trades in this guide are made-up examples for teaching. Before trading options, read <i>Characteristics and Risks of Standardized Options</i>, the disclosure document published by the Options Clearing Corporation that your broker is required to give you.</p>
+</div>
+
+<!-- ============ WELCOME ============ -->
+<div class="pb"></div>
+<div class="banner">
+  <div class="kicker">Start here</div>
+  <h1>Welcome to XTrades</h1>
+  <p class="lead">You joined a community of traders who post their ideas in public, track their results, and help each other get better. This guide gets you up to speed so you can follow the conversation and start building real skill.</p>
+  {{BAR:0}}
+</div>
+
+<h2>If you feel lost right now, that's normal</h2>
+<p>Your first few hours in a trading server can feel like walking into the middle of a conversation in another language. People post things like <code>BTO NVDA 12/19 150C @ 2.40</code>, say "trimmed," "runners," and "IV crush," and it all moves fast.</p>
+<p>Every experienced trader in the server started exactly where you are. The difference between people who stick around and become solid traders and the ones who blow up their account in a month isn't talent. It's <b>learning the basics first, keeping risk small, and asking questions.</b> This guide covers the first two. The server covers the third.</p>
+
+<h2>How this guide works</h2>
+<p>The guide has <b>six levels</b>, each a short chapter. Every level starts with what you'll learn, teaches it with real numbers, and ends with a <b>checkpoint quiz</b> and a <b>"Level Complete"</b> summary. Do them in order. Each one assumes you know the one before it.</p>
+
+<div class="chartwrap">{{ROADMAP}}</div>
+
+<p>Plan on about <b>30 to 45 minutes per level</b>. At the back you'll find answers to the 30 questions beginners ask most, a glossary of everything you'll see in chat, and a <b>30-day roadmap</b> with a progress tracker so you can see how far you've come.</p>
+
+<h2>The one rule that matters most</h2>
+<div class="co danger">
+  <div class="h">Rule #1: Protect your account so you get to keep learning</div>
+  <p>Your first goal is <b>not</b> to get rich. It's to still have money (and confidence) in six months, by which point you'll actually know what you're doing. Beginners who survive their first year usually get good. Beginners who bet big in week one usually don't get a second chance.</p>
+  <p>In practice: <b>paper trade first, start small, and never put in money you can't afford to lose.</b> You'll see this rule throughout the guide.</p>
+</div>
+
+<h2>What "progress" looks like</h2>
+<p>For a new options trader, progress isn't measured in dollars at first. It looks like this:</p>
+<table class="t">
+  <tr><th style="width:24%">Stage</th><th>You can…</th></tr>
+  <tr><td><b>Week 1</b></td><td>Read any options alert in the server and explain what the trader bought, why it could make money, and how much it could lose.</td></tr>
+  <tr><td><b>Week 2</b></td><td>Pull up an option chain, pick a strike and expiration with a reason, and place a limit order on a paper account.</td></tr>
+  <tr><td><b>Week 3</b></td><td>Size every trade to a fixed risk, write down an exit plan before entering, and keep a journal.</td></tr>
+  <tr><td><b>Week 4+</b></td><td>Follow alerts with judgment instead of copying them, review your own stats, and grow position size only when the data says you're ready.</td></tr>
+</table>
+<p>By the end of this guide you'll have every one of those skills. Let's start.</p>
+
+<!-- ============ LEVEL 1 ============ -->
+<div class="pb"></div>
+<div class="banner">
+  <div class="kicker">Level 1</div>
+  <h1>Options Foundations</h1>
+  <p class="lead">What an option actually is, how calls and puts make (and lose) money, and how to read a contract like <code style="background:rgba(255,255,255,0.12);color:#fff;">SPY 12/19 600C</code> at a glance.</p>
+  {{BAR:1}}
+</div>
+<div class="learn">
+  <div class="t">In this level you'll learn</div>
+  <div>What an options contract is</div><div>Calls vs. puts</div>
+  <div>Strike, expiration, and premium</div><div>Why 1 contract = 100 shares</div>
+  <div>In-, at-, and out-of-the-money</div><div>Breakeven and max loss</div>
+</div>
+
+<h2>What is an option?</h2>
+<p>An <b>option</b> is a contract that gives you the <b>right, but not the obligation</b>, to buy or sell a stock at a set price, on or before a set date. You pay for that right up front. The price you pay is called the <b>premium</b>.</p>
+<p>A good analogy is a <b>deposit on a house</b>. Say you pay the seller $5,000 to lock in a $400,000 purchase price for the next 3 months. If the neighborhood booms and the house is suddenly worth $450,000, your right to buy at $400,000 is very valuable. If prices fall, you walk away and lose only your $5,000 deposit. That's how buying an option works: <b>limited cost, big potential upside, and an expiration date.</b></p>
+
+<h2>The two types: calls and puts</h2>
+<div class="cols">
+  <div class="card call">
+    <h4>CALL option &mdash; a bet the price goes <span class="green">UP</span></h4>
+    <p class="small">The right to <b>buy</b> 100 shares at the strike price before expiration.</p>
+    <p class="small">Calls gain value when the stock rises above the strike. Think: <i>"I'm calling it higher."</i></p>
+  </div>
+  <div class="card put">
+    <h4>PUT option &mdash; a bet the price goes <span class="red">DOWN</span></h4>
+    <p class="small">The right to <b>sell</b> 100 shares at the strike price before expiration.</p>
+    <p class="small">Puts gain value when the stock falls below the strike. Think: <i>"I'm putting it down."</i> Puts also work like insurance for stocks you own.</p>
+  </div>
+</div>
+
+<h2>The four parts of every contract</h2>
+<table class="t">
+  <tr><th style="width:20%">Term</th><th>What it means</th><th style="width:28%">In <code>XYZ 1/16 105C @ 1.70</code></th></tr>
+  <tr><td><b>Underlying</b></td><td>The stock or ETF the option is based on.</td><td>XYZ</td></tr>
+  <tr><td><b>Expiration</b></td><td>The last day the contract exists. After that it's either exercised or worthless.</td><td>January 16</td></tr>
+  <tr><td><b>Strike</b></td><td>The price at which you can buy (call) or sell (put) the shares.</td><td>$105</td></tr>
+  <tr><td><b>Type</b></td><td>Call (C) or Put (P).</td><td>Call</td></tr>
+  <tr><td><b>Premium</b></td><td>The price of the option, quoted <b>per share</b>.</td><td>$1.70 per share</td></tr>
+</table>
+
+<div class="co warn">
+  <div class="h">The #1 beginner surprise: the 100x multiplier</div>
+  <p>One standard options contract covers <b>100 shares</b>. Prices are quoted per share, so you multiply by 100 to get the real cost. An option quoted at <b>$1.70</b> costs <b>$170</b> per contract. An option at <b>$0.05</b> costs $5. Every alert, chain, and chart in this guide uses per-share prices, so keep that x100 in your head.</p>
+</div>
+
+<h2>Moneyness: in, at, or out of the money</h2>
+<p>You'll hear "ITM," "ATM," and "OTM" constantly. They describe where the strike sits relative to the current stock price. Suppose XYZ trades at <b>$100</b>:</p>
+<table class="t">
+  <tr><th></th><th>Calls (want price above strike)</th><th>Puts (want price below strike)</th></tr>
+  <tr><td><b>In the money (ITM)</b></td><td>Strike <b>below</b> $100, e.g. 95C</td><td>Strike <b>above</b> $100, e.g. 105P</td></tr>
+  <tr><td><b>At the money (ATM)</b></td><td>Strike at or near $100</td><td>Strike at or near $100</td></tr>
+  <tr><td><b>Out of the money (OTM)</b></td><td>Strike <b>above</b> $100, e.g. 105C</td><td>Strike <b>below</b> $100, e.g. 95P</td></tr>
+</table>
+<p>OTM options are cheaper because the stock still has to move to reach the strike. ITM options cost more because they already have real value built in. Cheap isn't automatically better: a cheap option is cheap because the odds are lower.</p>
+
+<h2>How a call makes money: a full example</h2>
+<div class="ex">
+  <div class="h">Example: buying a call</div>
+  <p>XYZ trades at <b>$100</b>. You think it will rise over the next month, so you buy <b>1 XYZ 105 call</b> expiring in 30 days for <b>$1.70</b>.</p>
+  <table>
+    <tr><td>Cost (1.70 x 100)</td><td>$170</td></tr>
+    <tr><td>Breakeven at expiration (strike + premium)</td><td>$106.70</td></tr>
+    <tr><td>XYZ at $112 on expiration: option worth (112 - 105) x 100</td><td>$700</td></tr>
+    <tr class="total"><td>Profit if XYZ is $112</td><td>+$530 (+312%)</td></tr>
+    <tr class="loss"><td>If XYZ finishes at or below $105: option expires worthless</td><td>-$170 (-100%)</td></tr>
+  </table>
+</div>
+<div class="chartwrap">{{CALLCHART}}<div class="cap">Long 105 call bought for $1.70. Your loss is capped at the $170 you paid; your profit grows the further the stock climbs past $106.70.</div></div>
+
+<h2>How a put makes money</h2>
+<div class="ex">
+  <div class="h">Example: buying a put</div>
+  <p>XYZ trades at <b>$100</b>. You expect a drop, so you buy <b>1 XYZ 95 put</b> expiring in 30 days for <b>$1.35</b>.</p>
+  <table>
+    <tr><td>Cost (1.35 x 100)</td><td>$135</td></tr>
+    <tr><td>Breakeven at expiration (strike - premium)</td><td>$93.65</td></tr>
+    <tr><td>XYZ at $88 on expiration: option worth (95 - 88) x 100</td><td>$700</td></tr>
+    <tr class="total"><td>Profit if XYZ is $88</td><td>+$565 (+419%)</td></tr>
+    <tr class="loss"><td>If XYZ finishes at or above $95: option expires worthless</td><td>-$135 (-100%)</td></tr>
+  </table>
+</div>
+<div class="chartwrap">{{PUTCHART}}<div class="cap">Long 95 put bought for $1.35. Same shape as the call, flipped: it profits as the stock falls.</div></div>
+
+<div class="co tip">
+  <div class="h">You don't have to hold until expiration</div>
+  <p>The examples above show the value <i>at expiration</i> because it's the easiest way to learn. In reality, <b>most traders sell their options before expiration</b>, often days or even minutes after buying. If XYZ jumps to $104 next week, your 105 call could be worth around $2.80 even though it's still out of the money, and you could sell it for a profit. Level 2 explains why.</p>
+</div>
+
+<h2>Buying vs. selling options</h2>
+<p>Everything above is about <b>buying</b> options (being "long"). You can also <b>sell</b> (or "write") options, collecting the premium from the buyer. Sellers profit when the option loses value. The trade-off flips:</p>
+<table class="t">
+  <tr><th></th><th>Buyer (long)</th><th>Seller (short)</th></tr>
+  <tr><td><b>Pays or collects</b></td><td>Pays premium</td><td>Collects premium</td></tr>
+  <tr><td><b>Max loss</b></td><td>The premium paid</td><td>Can be large; unlimited on a naked call</td></tr>
+  <tr><td><b>Max gain</b></td><td>Large; unlimited for calls</td><td>The premium collected</td></tr>
+  <tr><td><b>Time is…</b></td><td>Working against you</td><td>Working for you</td></tr>
+  <tr><td><b>Beginner friendly?</b></td><td>Yes, with small size</td><td>Only covered or cash-secured versions (Level 6)</td></tr>
+</table>
+
+<div class="quiz">
+  <div class="h"><span>Level 1 Checkpoint</span><span>Aim for 5 of 6</span></div>
+  <ol>
+    <li>An option is quoted at $2.25. What does one contract cost?<span class="opts">A) $2.25 &nbsp; B) $22.50 &nbsp; C) $225 &nbsp; D) $2,250</span></li>
+    <li>You think AAPL will fall. Which do you buy?<span class="opts">A) Call &nbsp; B) Put</span></li>
+    <li>Stock at $50. Is the 45 call in, at, or out of the money?</li>
+    <li>You buy a 60 call for $3.00. What's your breakeven at expiration?</li>
+    <li>What's the most you can lose buying that 60 call?</li>
+    <li>True or false: you must hold an option until expiration to profit.</li>
+  </ol>
+  <div class="ans"><b>Answers:</b> 1) C, $225 &middot; 2) B, put &middot; 3) In the money, because the right to buy at $45 is worth something when the stock is $50 &middot; 4) $63.00 &middot; 5) $300, the premium paid &middot; 6) False, you can sell any time the market is open.</div>
+</div>
+
+<div class="done">
+  <div class="badge"><span class="n">1</span><span class="l">COMPLETE</span></div>
+  <div>
+    <div class="tt">Level 1 Complete: you speak the language</div>
+    <ul>
+      <li>You know what a call and a put are and when each makes money.</li>
+      <li>You can read <code>XYZ 1/16 105C @ 1.70</code> and say it costs $170.</li>
+      <li>You can work out breakeven and max loss on any bought option.</li>
+      <li>You know ITM, ATM, and OTM, and that you can sell before expiration.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ LEVEL 2 ============ -->
+<div class="pb"></div>
+<div class="banner">
+  <div class="kicker">Level 2</div>
+  <h1>How Option Prices Move</h1>
+  <p class="lead">This is the level that answers the most painful beginner question: <i>"The stock went my way, so why did I lose money?"</i></p>
+  {{BAR:2}}
+</div>
+<div class="learn">
+  <div class="t">In this level you'll learn</div>
+  <div>Intrinsic vs. extrinsic value</div><div>Delta: how much the option moves</div>
+  <div>Theta: the cost of waiting</div><div>Vega and implied volatility</div>
+  <div>Gamma, in one paragraph</div><div>IV crush around earnings</div>
+</div>
+
+<h2>An option's price has two parts</h2>
+<p>Every option premium is made of two pieces:</p>
+<p style="text-align:center;font-family:'JetBrains Mono';font-size:11pt;margin:12px 0;"><b>Premium = Intrinsic value + Extrinsic (time) value</b></p>
+<ul>
+  <li><b>Intrinsic value</b> is what the option would be worth if exercised right now. A 95 call with the stock at $100 has $5.00 of intrinsic value. OTM options have zero intrinsic value.</li>
+  <li><b>Extrinsic value</b> is everything else: what buyers pay for <b>time</b> and the <b>chance of a big move</b>. It shrinks to zero by expiration.</li>
+</ul>
+<div class="ex">
+  <div class="h">Example: breaking down a premium</div>
+  <p>XYZ is at $100. The 95 call costs $6.65.</p>
+  <table>
+    <tr><td>Intrinsic value (100 - 95)</td><td>$5.00</td></tr>
+    <tr><td>Extrinsic value (6.65 - 5.00)</td><td>$1.65</td></tr>
+    <tr class="total"><td>If XYZ stays exactly at $100 until expiration, this option drifts to</td><td>$5.00</td></tr>
+  </table>
+  <p>The 105 call at $1.70 is <b>100% extrinsic</b>. If XYZ never gets above $105, all of it disappears.</p>
+</div>
+
+<h2>The Greeks, in plain English</h2>
+<p>The "Greeks" are numbers your broker shows next to every option. Each one tells you how the price reacts to one kind of change. You don't need the formulas. You need to know what each one is telling you.</p>
+
+<h3>Delta (&Delta;): how much the option moves with the stock</h3>
+<p>Delta tells you roughly how much the option's price changes when the stock moves $1. Calls have positive delta (0 to 1). Puts have negative delta (0 to -1).</p>
+<ul>
+  <li>Our XYZ 105 call has a delta of <b>0.31</b>. If XYZ rises $1, the option rises about $0.31, which is <b>$31 per contract</b>.</li>
+  <li>Deep ITM options have delta near 1.00 and move almost like the stock. Far OTM options have delta near 0 and barely react.</li>
+  <li>Useful shortcut: delta is a rough estimate of the <b>odds the option finishes in the money</b>. A 0.31 delta suggests roughly a 30% chance.</li>
+</ul>
+
+<h3>Theta (&Theta;): the daily cost of time</h3>
+<p>Theta is how much value the option loses <b>each day</b> just from time passing, if nothing else changes. It's always negative for buyers. Our 105 call has a theta of about <b>-0.05</b>, so it loses about <b>$5 per contract per day</b> while you wait.</p>
+<div class="chartwrap">{{THETACHART}}<div class="cap">Time decay isn't a straight line. An option with 30 days left still has about 58% of its 90-day time value, and the last week burns fastest. That's why very short-dated options are so unforgiving.</div></div>
+
+<h3>Vega (V) and implied volatility (IV)</h3>
+<p><b>Implied volatility</b> is the market's forecast of how much a stock will move, built into the option's price. When traders expect big moves (before earnings, during a selloff, ahead of major news), IV rises and options get more expensive. When things calm down, IV falls and options get cheaper.</p>
+<p><b>Vega</b> tells you how much the option's price changes for each 1-point change in IV. Our 105 call has vega of about 0.10: if IV rises from 30% to 35%, the option gains about $0.50 ($50 per contract), even if the stock doesn't move.</p>
+
+<h3>Gamma (&Gamma;): how fast delta changes</h3>
+<p>Gamma measures how quickly delta changes as the stock moves. It's highest for at-the-money options close to expiration. That's why short-dated ATM options can go from $0.50 to $3.00 in minutes, and back to $0.10 just as fast. High gamma means wild swings in both directions.</p>
+
+<table class="t">
+  <tr><th style="width:16%">Greek</th><th>Measures</th><th style="width:38%">What it means for you as a buyer</th></tr>
+  <tr><td><b>Delta</b></td><td>Price change per $1 stock move</td><td>Your directional exposure</td></tr>
+  <tr><td><b>Theta</b></td><td>Value lost per day</td><td>Your cost of waiting; it works against you</td></tr>
+  <tr><td><b>Vega</b></td><td>Price change per 1-point IV change</td><td>Buying when IV is high is expensive</td></tr>
+  <tr><td><b>Gamma</b></td><td>How fast delta changes</td><td>Short-dated options move fast both ways</td></tr>
+</table>
+
+<h2>IV crush: why "right" trades lose money</h2>
+<p>Before an earnings report, IV gets pumped up because nobody knows what the numbers will be. The moment results come out, the uncertainty is gone and IV collapses. That's <b>IV crush</b>, and it catches nearly every beginner at least once.</p>
+<div class="ex">
+  <div class="h">Example: right direction, still a loss</div>
+  <p>ABC trades at $50 the day before earnings. Its 50 call expiring in a week costs <b>$2.50</b>, priced with IV of 90%. You buy one.</p>
+  <table>
+    <tr><td>You pay</td><td>$250</td></tr>
+    <tr><td>Next morning: ABC beats earnings and opens at $51.50 (+3%)</td><td>You were right</td></tr>
+    <tr><td>IV collapses from 90% to 40%</td><td>Uncertainty is gone</td></tr>
+    <tr><td>Call is now worth about</td><td>$1.98</td></tr>
+    <tr class="loss"><td>Result</td><td>About -$52 (-21%)</td></tr>
+  </table>
+  <p>Without the crush, that same call would have been worth around $3.18. The stock needed to move more than the market expected just to break even.</p>
+</div>
+<div class="co tip">
+  <div class="h">How to use this</div>
+  <p>Before buying an option, check its IV against what that stock usually shows. High IV means you're paying extra for uncertainty. Many experienced traders sell options or use spreads (Level 6) into earnings instead of buying plain calls or puts. As a beginner, it's fine to simply <b>sit out earnings</b> until you've seen IV crush happen in a paper account.</p>
+</div>
+
+<div class="quiz">
+  <div class="h"><span>Level 2 Checkpoint</span><span>Aim for 5 of 6</span></div>
+  <ol>
+    <li>Stock at $80. The 75 call costs $7.00. How much is intrinsic value and how much is extrinsic?</li>
+    <li>A call has delta 0.50. The stock rises $2. About how much does one contract gain?</li>
+    <li>Your option has theta of -0.08. About how much does one contract lose per day if nothing else changes?</li>
+    <li>Which Greek explains IV crush?<span class="opts">A) Delta &nbsp; B) Gamma &nbsp; C) Theta &nbsp; D) Vega</span></li>
+    <li>When does time decay hit hardest: 60 days out, or the final week?</li>
+    <li>You bought a call, the stock went up a little, and you lost money. Name two possible reasons.</li>
+  </ol>
+  <div class="ans"><b>Answers:</b> 1) $5.00 intrinsic, $2.00 extrinsic &middot; 2) About $1.00 per share, which is $100 per contract &middot; 3) About $8 &middot; 4) D, vega &middot; 5) The final week &middot; 6) Time decay (theta) and falling IV (vega); the gain from delta wasn't enough to cover them.</div>
+</div>
+
+<div class="done">
+  <div class="badge"><span class="n">2</span><span class="l">COMPLETE</span></div>
+  <div>
+    <div class="tt">Level 2 Complete: you understand what moves the price</div>
+    <ul>
+      <li>You can split any premium into intrinsic and extrinsic value.</li>
+      <li>You can read delta, theta, vega, and gamma on a chain and say what they mean.</li>
+      <li>You know why time decay and IV crush can beat a correct directional call.</li>
+      <li>You understand more about option pricing than most people who trade them.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ LEVEL 3 ============ -->
+<div class="pb"></div>
+<div class="banner">
+  <div class="kicker">Level 3</div>
+  <h1>Placing Your First Trade</h1>
+  <p class="lead">From opening the right account to clicking "submit" on a well-planned order, with all the rules nobody tells you about along the way.</p>
+  {{BAR:3}}
+</div>
+<div class="learn">
+  <div class="t">In this level you'll learn</div>
+  <div>Choosing a broker and account type</div><div>Options approval levels</div>
+  <div>Day-trading and settlement rules</div><div>Reading an option chain</div>
+  <div>Market vs. limit orders, bid/ask</div><div>Picking a strike and expiration</div>
+</div>
+
+<h2>Step 1: Pick a broker</h2>
+<p>You need a brokerage account that supports options. When comparing brokers, look at:</p>
+<ul>
+  <li><b>Per-contract fees.</b> Many brokers advertise $0 commissions but still charge a per-contract fee (often around $0.50 to $0.65) plus small regulatory fees. If you trade often, that adds up.</li>
+  <li><b>A paper-trading (simulated) mode.</b> This is essential. You want to practice with fake money on the same platform you'll trade on for real.</li>
+  <li><b>A clear option chain</b> that shows the Greeks, volume, and open interest.</li>
+  <li><b>Fast, reliable order entry</b> on both desktop and mobile.</li>
+</ul>
+<div class="co xt">
+  <div class="h">In the XTrades server</div>
+  <p>Ask members what broker they use and why. You'll get honest, current opinions from people trading the same style you're learning, which beats any "best broker" article.</p>
+</div>
+
+<h2>Step 2: Understand approval levels</h2>
+<p>Brokers won't let you trade every strategy on day one. You fill out an options application covering your experience, income, and goals, and they assign an <b>approval level</b>. Each broker uses its own numbering, but a typical ladder looks like this:</p>
+<table class="t">
+  <tr><th style="width:18%">Typical level</th><th>What it usually allows</th></tr>
+  <tr><td><b>Level 1</b></td><td>Covered calls, protective puts</td></tr>
+  <tr><td><b>Level 2</b></td><td>Buying calls and puts, cash-secured puts</td></tr>
+  <tr><td><b>Level 3</b></td><td>Spreads (requires a margin account)</td></tr>
+  <tr><td><b>Level 4+</b></td><td>Selling naked options; not for beginners</td></tr>
+</table>
+<p>To follow most beginner alerts you need the level that allows <b>buying calls and puts</b>. Answer the application honestly. Approval levels exist to keep you out of strategies whose risks you can't yet manage.</p>
+
+<h2>Step 3: Know the account rules</h2>
+<h3>Cash account vs. margin account</h3>
+<ul>
+  <li><b>Cash account:</b> you can only trade with money that has settled. Options settle the next business day (T+1), so if you sell an option today, that cash is available again tomorrow. If you buy with unsettled funds and sell before they settle, you can get a "good faith violation," and repeated violations can restrict your account.</li>
+  <li><b>Margin account:</b> lets you trade before cash settles and is required for spreads. You don't need to borrow money to use one, and as a beginner you shouldn't.</li>
+</ul>
+<h3>The Pattern Day Trader (PDT) rule</h3>
+<p>In the US, the long-standing FINRA rule has been: if you make <b>4 or more day trades in 5 business days</b> in a <b>margin</b> account, you're flagged as a pattern day trader and must keep at least <b>$25,000</b> in the account to keep day trading. A day trade means opening and closing the same position on the same day. FINRA has been working on replacing this rule with a different intraday-margin standard, so <b>check your broker's current day-trading rules</b> before you start. Cash accounts aren't subject to PDT, but you're limited by settled cash.</p>
+
+<h2>Step 4: Read the option chain</h2>
+<p>The option chain is the menu of every available contract for a stock. Here's a simplified chain for calls on XYZ, trading at $100, with 30 days to expiration:</p>
+<table class="t num">
+  <tr><th>Strike</th><th>Bid</th><th>Ask</th><th>Delta</th><th>Theta</th><th>IV</th><th>Volume</th><th>Open Int.</th></tr>
+  <tr><td>95</td><td>6.60</td><td>6.70</td><td>0.75</td><td>-0.05</td><td>30%</td><td>1,240</td><td>8,310</td></tr>
+  <tr><td>97.5</td><td>4.93</td><td>5.03</td><td>0.65</td><td>-0.06</td><td>30%</td><td>860</td><td>3,975</td></tr>
+  <tr><td class="hl">100 (ATM)</td><td>3.55</td><td>3.65</td><td>0.53</td><td>-0.06</td><td>30%</td><td>4,810</td><td>12,600</td></tr>
+  <tr><td>102.5</td><td>2.45</td><td>2.55</td><td>0.42</td><td>-0.06</td><td>30%</td><td>2,130</td><td>6,420</td></tr>
+  <tr><td>105</td><td>1.62</td><td>1.70</td><td>0.31</td><td>-0.05</td><td>30%</td><td>3,390</td><td>10,150</td></tr>
+  <tr><td>107.5</td><td>1.02</td><td>1.10</td><td>0.22</td><td>-0.05</td><td>30%</td><td>1,020</td><td>4,880</td></tr>
+  <tr><td>110</td><td>0.63</td><td>0.69</td><td>0.15</td><td>-0.04</td><td>30%</td><td>1,560</td><td>7,700</td></tr>
+</table>
+<ul>
+  <li><b>Bid</b>: the highest price a buyer is offering right now. It's what you'd get if you sold immediately.</li>
+  <li><b>Ask</b>: the lowest price a seller will accept. It's what you'd pay if you bought immediately.</li>
+  <li><b>Spread</b>: the gap between bid and ask. It's a hidden cost every time you trade.</li>
+  <li><b>Volume</b>: contracts traded today. <b>Open interest</b>: contracts currently held open. Both measure how active, or "liquid," the contract is.</li>
+</ul>
+
+<h2>Step 5: Only trade liquid contracts</h2>
+<p>Illiquid options are a trap. The spread is wide, so you lose money the instant you buy, and when you want out there may be no one on the other side at a fair price. Rules of thumb for beginners:</p>
+<ul class="check">
+  <li>Open interest of at least a few hundred contracts, ideally 1,000 or more.</li>
+  <li>A bid/ask spread that's small relative to the price. A $0.05 to $0.10 wide spread on a $1 to $3 option is healthy. A $1.00 option quoted at $0.80 / $1.20 is not.</li>
+  <li>Stick to heavily traded tickers while learning: major index ETFs such as SPY, QQQ, and IWM, and large, well-known stocks.</li>
+</ul>
+
+<h2>Step 6: Use limit orders, every time</h2>
+<table class="t">
+  <tr><th style="width:20%">Order type</th><th>How it works</th><th style="width:28%">Use it?</th></tr>
+  <tr><td><b>Market</b></td><td>Fills immediately at whatever price is available.</td><td class="red">Avoid with options. Fills on wide spreads can be ugly.</td></tr>
+  <tr><td><b>Limit</b></td><td>Fills only at your price or better.</td><td class="green">Yes, your default.</td></tr>
+  <tr><td><b>Stop</b></td><td>Becomes a market order once a trigger price is hit.</td><td>Use with care; options can gap through stops.</td></tr>
+  <tr><td><b>Stop-limit</b></td><td>Becomes a limit order once triggered.</td><td>Safer price, but may not fill in a fast move.</td></tr>
+</table>
+<div class="co tip">
+  <div class="h">The mid-price trick</div>
+  <p>Set your limit at the <b>mid price</b>, halfway between bid and ask. For the 105 call above (1.62 / 1.70), that's <b>$1.66</b>. On liquid options you'll often get filled at or near the mid, which saves you money on every trade, both when you buy and when you sell.</p>
+</div>
+
+<h2>Step 7: Choose a strike and an expiration with a reason</h2>
+<table class="t">
+  <tr><th style="width:22%">Choice</th><th>Trade-off</th></tr>
+  <tr><td><b>Further OTM strike</b></td><td>Cheaper, bigger percentage gains if it works, but lower odds and decays to zero more often.</td></tr>
+  <tr><td><b>ATM or slightly ITM strike</b></td><td>Costs more, but higher delta and better odds. Usually a better fit for beginners.</td></tr>
+  <tr><td><b>Short expiration (0 to 7 days)</b></td><td>Cheap and explosive, but theta and gamma are brutal. Little room to be wrong.</td></tr>
+  <tr><td><b>Longer expiration (30 to 60+ days)</b></td><td>Costs more, but decays slowly and gives your idea time to work.</td></tr>
+</table>
+<p>A sensible beginner default: <b>slightly ITM or ATM, with at least 2 to 4 weeks until expiration</b>, unless you're deliberately following a short-term alert with a tiny position.</p>
+
+<h2>Your pre-trade checklist</h2>
+<div class="co plain">
+  <div class="h">Run through this before every order</div>
+  <ul class="check" style="margin-top:6px;">
+    <li>Why do I think this will move, and in which direction?</li>
+    <li>Is the contract liquid: tight spread, solid open interest?</li>
+    <li>Is IV unusually high (earnings, big news coming)?</li>
+    <li>What's my max loss in dollars, and is it within my risk limit (Level 4)?</li>
+    <li>Where do I take profit? Where do I cut the loss? What's my time stop?</li>
+    <li>Am I using a limit order near the mid?</li>
+  </ul>
+</div>
+
+<div class="quiz">
+  <div class="h"><span>Level 3 Checkpoint</span><span>Aim for 5 of 6</span></div>
+  <ol>
+    <li>An option shows bid 2.10, ask 2.30. What's the mid price?</li>
+    <li>Why are market orders risky for options?</li>
+    <li>You see an option with open interest of 12 and a bid/ask of 0.40 / 0.95. Trade it?</li>
+    <li>What's the difference between volume and open interest?</li>
+    <li>In a cash account, you sell an option today. When can you use that money again?</li>
+    <li>Name two things you should decide <i>before</i> you enter a trade.</li>
+  </ol>
+  <div class="ans"><b>Answers:</b> 1) $2.20 &middot; 2) You can be filled far from fair value when the spread is wide or the market moves fast &middot; 3) No, it's illiquid and you'd lose money on the spread immediately &middot; 4) Volume is contracts traded today; open interest is contracts currently held open &middot; 5) The next business day, once it settles (T+1) &middot; 6) Any two of: max loss, profit target, stop-loss, time stop, position size.</div>
+</div>
+
+<div class="done">
+  <div class="badge"><span class="n">3</span><span class="l">COMPLETE</span></div>
+  <div>
+    <div class="tt">Level 3 Complete: you're ready to place an order</div>
+    <ul>
+      <li>You know what to look for in a broker and how approval levels work.</li>
+      <li>You understand cash vs. margin accounts, settlement, and the PDT rule.</li>
+      <li>You can read an option chain and spot an illiquid contract.</li>
+      <li>You place limit orders near the mid, with a plan written down first.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ LEVEL 4 ============ -->
+<div class="pb"></div>
+<div class="banner">
+  <div class="kicker">Level 4</div>
+  <h1>Risk Management</h1>
+  <p class="lead">The least exciting level and the most important one. Good traders are mainly good at losing small.</p>
+  {{BAR:4}}
+</div>
+<div class="learn">
+  <div class="t">In this level you'll learn</div>
+  <div>The math of losses</div><div>Position sizing with the 1&ndash;2% rule</div>
+  <div>Stop-losses that fit options</div><div>Taking profits and scaling out</div>
+  <div>Why 0DTE wrecks beginners</div><div>Keeping a trade journal</div>
+</div>
+
+<h2>The math every trader has to respect</h2>
+<p>Losses and gains aren't symmetrical. The deeper the hole, the harder it is to climb out:</p>
+<table class="t num" style="width:70%;">
+  <tr><th>If your account drops</th><th>You need this gain to get back to even</th></tr>
+  <tr><td>-10%</td><td>+11%</td></tr>
+  <tr><td>-20%</td><td>+25%</td></tr>
+  <tr><td>-30%</td><td>+43%</td></tr>
+  <tr><td>-50%</td><td>+100%</td></tr>
+  <tr><td>-75%</td><td>+300%</td></tr>
+  <tr><td>-90%</td><td>+900%</td></tr>
+</table>
+<p>That's why the first job is <b>avoiding big drawdowns</b>. Options can lose 50% in a day, so one oversized trade can put you in a hole that takes months to dig out of.</p>
+
+<h2>Position sizing: the 1&ndash;2% rule</h2>
+<p>Decide in advance the maximum you're willing to <b>lose</b> on any single trade, as a percentage of your account. For beginners, <b>1% to 2%</b> is the standard. Then size every trade so that hitting your stop-loss costs no more than that.</p>
+<div class="ex">
+  <div class="h">Example: sizing a trade</div>
+  <table>
+    <tr><td>Account size</td><td>$5,000</td></tr>
+    <tr><td>Max risk per trade (2%)</td><td>$100</td></tr>
+    <tr><td>Option price</td><td>$1.00 ($100 per contract)</td></tr>
+    <tr><td>Your stop-loss: exit if the option drops 50%</td><td>Risk $50 per contract</td></tr>
+    <tr class="total"><td>Position size: $100 / $50</td><td>2 contracts ($200 total)</td></tr>
+  </table>
+  <p>If you plan to hold until expiration with no stop, assume the whole premium is at risk: just <b>1 contract</b> ($100).</p>
+</div>
+<p>With 2% risk per trade, you could be wrong <b>10 times in a row</b> and still have more than 80% of your account. That's what lets you survive the learning curve.</p>
+
+<h2>Plan your exits before you enter</h2>
+<p>Every trade needs three exits, decided <i>before</i> you click buy:</p>
+<div class="cols">
+  <div class="card">
+    <h4>1. The profit target</h4>
+    <p class="small">Where you'll take money off the table. Many traders take partial profits at +30% to +50% and let the rest run (see scaling out below).</p>
+  </div>
+  <div class="card">
+    <h4>2. The stop-loss</h4>
+    <p class="small">Where you admit the idea is wrong. Base it on the <b>stock's</b> price (e.g. "if XYZ closes below $97") or on the <b>option's</b> value (e.g. "if it's down 40&ndash;50%").</p>
+  </div>
+</div>
+<div class="card" style="margin-top:12px;">
+  <h4>3. The time stop</h4>
+  <p class="small">If the move hasn't happened by a certain date, get out. Theta is eating your option every day, so a trade that's "not working yet" is often quietly losing.</p>
+</div>
+
+<h3>Scaling out</h3>
+<p>Instead of all-or-nothing, sell in pieces. For example, with 3 contracts: sell 1 at +50%, move your mental stop on the rest to your entry price (breakeven), sell another at +100%, and let the last one, the "runner," ride with a trailing stop. This locks in gains while leaving room for a big winner. You'll see this constantly in server alerts as "trimmed" and "runners."</p>
+
+<h2>Rules that will save your account</h2>
+<div class="co danger">
+  <div class="h">Never do these as a beginner</div>
+  <ul>
+    <li><b>Never average down on a losing option.</b> Buying more of a decaying option to "lower your cost" usually just doubles the loss.</li>
+    <li><b>Never sell naked calls.</b> Your potential loss is unlimited.</li>
+    <li><b>Never trade with money you need</b> for rent, bills, or emergencies.</li>
+    <li><b>Never move your stop-loss further away</b> because you "feel" it will come back.</li>
+    <li><b>Never make the next trade bigger to win back a loss.</b> That's revenge trading, and it's how accounts blow up.</li>
+  </ul>
+</div>
+
+<h3>A word on 0DTE and "lotto" plays</h3>
+<p>Zero-days-to-expiration options (they expire the same day) are hugely popular because they're cheap and can go up 500% in an hour. They can also go to zero in an hour, and most often do. They're the most extreme form of theta and gamma risk. If you choose to trade them, treat them as <b>lottery tickets</b>: tiny size, money you fully expect to lose, and never more than one at a time. Better still, wait until you've had a consistent month on longer-dated trades.</p>
+
+<h2>Keep a trading journal</h2>
+<p>The fastest way to improve is to write down every trade, including paper trades. Your journal turns random experiences into data you can learn from. For each trade, record:</p>
+<ul>
+  <li>Date, ticker, contract, entry price, size</li>
+  <li><b>Why</b> you took it (your thesis, or which alert and why you agreed with it)</li>
+  <li>Your planned target, stop, and time stop</li>
+  <li>Exit price, result in dollars and percent</li>
+  <li>What you did well, and what you'd do differently</li>
+</ul>
+<p>After 20 trades, review it. You'll find patterns ("I lose most on Monday mornings," "my earnings trades are all losers," "I always exit winners too early") that no guide can tell you. There's a journal template at the end of this guide.</p>
+
+<div class="quiz">
+  <div class="h"><span>Level 4 Checkpoint</span><span>Aim for 5 of 6</span></div>
+  <ol>
+    <li>Your account drops 50%. What gain do you need to get back to even?</li>
+    <li>Account of $3,000, 2% max risk. What's the most you should lose on one trade?</li>
+    <li>That option costs $0.80 and your stop is -50%. How many contracts can you buy?</li>
+    <li>What are the three exits you should plan before every trade?</li>
+    <li>Your option is down 60% and you think it'll bounce. Should you buy more to average down?</li>
+    <li>What does "trimmed, holding runners" mean?</li>
+  </ol>
+  <div class="ans"><b>Answers:</b> 1) +100% &middot; 2) $60 &middot; 3) Risk per contract is $40, so 1 contract ($60 / $40 = 1.5, round down) &middot; 4) Profit target, stop-loss, time stop &middot; 5) No, never average down on a losing option as a beginner &middot; 6) Sold part of the position for profit, keeping the rest to ride further.</div>
+</div>
+
+<div class="done">
+  <div class="badge"><span class="n">4</span><span class="l">COMPLETE</span></div>
+  <div>
+    <div class="tt">Level 4 Complete: you think like a risk manager</div>
+    <ul>
+      <li>You size every trade so one loss can't hurt you.</li>
+      <li>You plan a target, a stop, and a time stop before entering.</li>
+      <li>You know how to scale out and why runners exist.</li>
+      <li>You keep a journal, and that habit alone puts you ahead of most traders.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ LEVEL 5 ============ -->
+<div class="pb"></div>
+<div class="banner">
+  <div class="kicker">Level 5</div>
+  <h1>Trading Alongside XTrades Alerts</h1>
+  <p class="lead">Alerts are one of the most valuable things in the server, but only if you use them as a learning tool and not a copy button.</p>
+  {{BAR:5}}
+</div>
+<div class="learn">
+  <div class="t">In this level you'll learn</div>
+  <div>How to read an alert</div><div>Server shorthand: BTO, STC, SL, PT</div>
+  <div>The "don't chase" rule</div><div>Sizing alerts to <i>your</i> account</div>
+  <div>Judging a trader's track record</div><div>Getting the most from the community</div>
+</div>
+
+<h2>Anatomy of an alert</h2>
+<p>Traders in the server post their trades as alerts when they enter and exit. Formats vary from trader to trader, but most contain the same pieces. Here's an example of what one might look like:</p>
+<div class="alert">
+  <div class="who">TraderName <span>&middot; 10:42 AM</span></div>
+  <span class="buy">BTO</span> SPY 12/19 605C @ 1.45<br>
+  SL 1.00 &nbsp;|&nbsp; PT 2.20 / 3.00<br>
+  <span style="color:#9CA3AF;">Reclaiming VWAP, looking for a push to 607. Small size.</span>
+</div>
+<p>Read it piece by piece:</p>
+<table class="t">
+  <tr><th style="width:26%">Part</th><th>Meaning</th></tr>
+  <tr><td><code>BTO</code></td><td>Buy to open: a new long position.</td></tr>
+  <tr><td><code>SPY 12/19 605C</code></td><td>The SPY call with a $605 strike, expiring December 19.</td></tr>
+  <tr><td><code>@ 1.45</code></td><td>Their entry price: $1.45 per share, or $145 per contract.</td></tr>
+  <tr><td><code>SL 1.00</code></td><td>Stop-loss: they'll exit if the option falls to $1.00 (about -31%).</td></tr>
+  <tr><td><code>PT 2.20 / 3.00</code></td><td>Profit targets: first trim at $2.20, then $3.00.</td></tr>
+  <tr><td>The comment</td><td>The <b>thesis</b>: the reason for the trade. This is the most valuable part to learn from.</td></tr>
+  <tr><td>"Small size"</td><td>The trader's own conviction or risk level. Respect it.</td></tr>
+</table>
+<p>Later, you might see the follow-ups:</p>
+<div class="alert">
+  <div class="who">TraderName <span>&middot; 11:15 AM</span></div>
+  <span class="sell">STC</span> 1/2 SPY 12/19 605C @ 2.15 (+48%) &mdash; trimming, SL to BE on runners
+</div>
+<div class="alert">
+  <div class="who">TraderName <span>&middot; 1:02 PM</span></div>
+  <span class="sell">STC</span> SPY 12/19 605C @ 2.90 (+100%) &mdash; all out
+</div>
+<p>Translation: they sold half at $2.15 for +48%, moved the stop on the remaining half to breakeven ($1.45) so it can't become a loss, then sold the rest at $2.90 for +100%.</p>
+
+<h2>The five rules for following alerts</h2>
+
+<h3>1. Understand it before you take it</h3>
+<p>Before acting on any alert, ask yourself: Is it a call or a put? What does the trader expect to happen? What's the max I can lose? If you can't answer those three, don't take the trade. Paper trade it and ask about it in chat instead. Every alert you understand is a free lesson.</p>
+
+<h3>2. Don't chase</h3>
+<p>By the time you see an alert, the price may have moved. If the trader bought at $1.45 and it's now $1.90, your trade is completely different from theirs: your risk to their $1.00 stop is now 47% instead of 31%, and you have less room to their target.</p>
+<div class="co warn">
+  <div class="h">A simple anti-chase rule</div>
+  <p>If the option is more than about <b>10&ndash;15% above</b> the alert price, skip it or set a limit order at the alerted price and let it come back to you. There's always another trade. Missing one costs you nothing, while chasing turns good trades into bad ones.</p>
+</div>
+
+<h3>3. Size to your account, not theirs</h3>
+<p>The trader might have $200,000 and buy 20 contracts. You might have $3,000. Use your own Level 4 rules: take your max risk per trade and divide by the dollars at risk to their stop. Sometimes the answer is 1 contract. Sometimes it's zero, because even one contract is too much risk for your account, and that's fine.</p>
+
+<h3>4. Know who you're following</h3>
+<p>Traders in the server have different styles, timeframes, and results. Before following someone, look at their track record and stats: win rate, average gain vs. average loss, how they handle losers, and how often they trade. Find one or two traders whose style matches your schedule and risk tolerance, and study them closely. Someone posting fast 0DTE scalps at the open is a poor fit if you work a day job and check your phone at lunch.</p>
+<div class="co plain">
+  <div class="h">Win rate isn't everything</div>
+  <p>A trader who wins 40% of the time can be very profitable if their average winner is 3x their average loser. A trader who wins 80% of the time can lose money if their losers are huge. Look at the size of wins vs. losses, not just how often they win.</p>
+</div>
+
+<h3>5. Manage your own exits</h3>
+<p>You might not see the exit alert in time. Set your own stop and target when you enter, based on the trader's levels if given, and manage the position yourself. You're responsible for your account. Alerts are ideas, not instructions.</p>
+
+<h2>Getting the most out of the community</h2>
+<div class="co xt">
+  <div class="h">How to level up fastest in the server</div>
+  <ul>
+    <li><b>Ask questions.</b> "Why that strike?" and "Why did you exit there?" are the questions that teach the most. Nobody worth learning from minds a genuine beginner question.</li>
+    <li><b>Paper trade alerts for your first 2 to 4 weeks.</b> Log each one in your journal as if it were real, with your own sizing and exits.</li>
+    <li><b>Study the exits, not just the entries.</b> How traders handle losers will teach you more than how they handle winners.</li>
+    <li><b>Share your journal and recaps.</b> Posting "here's what I learned this week" gets you feedback and builds accountability.</li>
+    <li><b>Help the next beginner.</b> Explaining delta to someone newer than you is the fastest way to lock it in.</li>
+  </ul>
+</div>
+
+<div class="quiz">
+  <div class="h"><span>Level 5 Checkpoint</span><span>Aim for 5 of 6</span></div>
+  <ol>
+    <li>Decode: <code>BTO QQQ 1/9 520P @ 2.10, SL 1.50</code>. What did they buy, and what's their risk per contract?</li>
+    <li>What does <code>STC</code> mean?</li>
+    <li>The alert says @ 1.20. The option now trades at 1.55. What do you do?</li>
+    <li>The trader bought 15 contracts. Should you?</li>
+    <li>Trader A wins 75% of trades; trader B wins 45%. Is A automatically better?</li>
+    <li>You missed the exit alert and the trade is reversing. Whose job is it to manage your position?</li>
+  </ol>
+  <div class="ans"><b>Answers:</b> 1) A QQQ $520 put expiring January 9, bought at $2.10; risk to the stop is $0.60, or $60 per contract &middot; 2) Sell to close &middot; 3) It's about 29% above the alert, so skip it or place a limit near 1.20 &middot; 4) Not necessarily; size to your own risk rules &middot; 5) No, compare the size of average wins to average losses &middot; 6) Yours. Set your own stop when you enter.</div>
+</div>
+
+<div class="done">
+  <div class="badge"><span class="n">5</span><span class="l">COMPLETE</span></div>
+  <div>
+    <div class="tt">Level 5 Complete: you follow alerts like a pro</div>
+    <ul>
+      <li>You can decode any alert and its follow-ups in seconds.</li>
+      <li>You never chase, and you size every alert to your own account.</li>
+      <li>You evaluate traders by risk and reward, not just win rate.</li>
+      <li>You use the server as a classroom, not a copy button.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ LEVEL 6 ============ -->
+<div class="pb"></div>
+<div class="banner">
+  <div class="kicker">Level 6</div>
+  <h1>Strategies &amp; Trader Mindset</h1>
+  <p class="lead">Beyond buying calls and puts: three beginner-friendly strategies you'll see in the server, plus the mental game that decides who lasts.</p>
+  {{BAR:6}}
+</div>
+<div class="learn">
+  <div class="t">In this level you'll learn</div>
+  <div>Debit spreads (defined risk)</div><div>Covered calls</div>
+  <div>Cash-secured puts</div><div>The "wheel," in brief</div>
+  <div>FOMO, revenge trading, and tilt</div><div>Your personal trading rules</div>
+</div>
+
+<h2>Strategy 1: The debit spread</h2>
+<p>A <b>vertical debit spread</b> means buying one option and selling another, further-out-of-the-money option with the same expiration. The option you sell lowers your cost and reduces the damage from theta and IV crush. In exchange, your profit is capped.</p>
+<div class="ex">
+  <div class="h">Example: bull call spread on XYZ (at $100)</div>
+  <table>
+    <tr><td>Buy 1 XYZ 100 call (at the ask)</td><td>-$3.65</td></tr>
+    <tr><td>Sell 1 XYZ 105 call (at the bid)</td><td>+$1.62</td></tr>
+    <tr><td>Net cost (debit): 2.03 x 100</td><td>$203</td></tr>
+    <tr><td>Max loss (if XYZ is below $100 at expiration)</td><td>-$203</td></tr>
+    <tr><td>Breakeven (100 + 2.03)</td><td>$102.03</td></tr>
+    <tr class="total"><td>Max profit if XYZ is at or above $105: (5.00 - 2.03) x 100</td><td>+$297 (+146%)</td></tr>
+  </table>
+  <p>Buying the 100 call alone costs $365 and needs XYZ above $103.65 to break even. The spread is cheaper and breaks even sooner.</p>
+</div>
+<div class="chartwrap">{{SPREADCHART}}<div class="cap">100/105 bull call spread for a $2.03 debit. Loss and profit are both capped, so you know your worst case before you enter.</div></div>
+<p>Flip it for a bearish view: a <b>bear put spread</b> buys a higher-strike put and sells a lower-strike put. Spreads usually require a margin account and a higher approval level.</p>
+
+<h2>Strategy 2: The covered call (income on shares you own)</h2>
+<p>If you own 100 shares of a stock, you can <b>sell a call</b> against them and collect premium. If the stock stays below the strike, you keep the premium and your shares. If it rises above the strike, your shares get sold ("called away") at the strike price.</p>
+<div class="ex">
+  <div class="h">Example: covered call</div>
+  <table>
+    <tr><td>You own 100 shares of DEF, bought at $50</td><td>$5,000</td></tr>
+    <tr><td>Sell 1 DEF 55 call, 30 days out, for $1.00</td><td>+$100 collected</td></tr>
+    <tr><td>If DEF stays under $55: keep shares and premium</td><td>+$100</td></tr>
+    <tr class="total"><td>If DEF is above $55: shares sold at $55, plus premium</td><td>+$600 max</td></tr>
+  </table>
+  <p><b>The trade-off:</b> you give up any gains above $55. And if DEF falls, you still own the shares and take the loss, softened only by the $100 you collected.</p>
+</div>
+
+<h2>Strategy 3: The cash-secured put (get paid to wait)</h2>
+<p>If there's a stock you'd be happy to own at a lower price, you can <b>sell a put</b> at that price and set aside enough cash to buy the shares. You collect premium up front. If the stock stays above the strike, you keep the premium. If it drops below, you buy the shares at the strike, and the premium lowers your effective cost.</p>
+<div class="ex">
+  <div class="h">Example: cash-secured put</div>
+  <table>
+    <tr><td>DEF trades at $50. Sell 1 DEF 45 put, 30 days out, for $1.00</td><td>+$100 collected</td></tr>
+    <tr><td>Cash you must set aside (45 x 100)</td><td>$4,500</td></tr>
+    <tr><td>If DEF stays above $45: keep the premium</td><td>+$100</td></tr>
+    <tr class="total"><td>If DEF falls below $45: you buy 100 shares at an effective price of</td><td>$44.00</td></tr>
+  </table>
+  <p><b>The risk:</b> if DEF crashes to $30, you still have to buy at $45. Only sell puts on stocks you'd genuinely be glad to own.</p>
+</div>
+
+<h3>The wheel, in one paragraph</h3>
+<p>Put strategies 2 and 3 together and you get "the wheel": sell cash-secured puts until you're assigned shares, then sell covered calls on those shares until they're called away, then start again. It's popular because it's systematic and generates steady premium, but it needs enough capital to buy 100 shares, and it doesn't protect you if the stock keeps falling. Pick quality stocks you'd hold anyway.</p>
+
+<table class="t">
+  <tr><th>Strategy</th><th>Outlook</th><th>Max loss</th><th>Capital needed</th></tr>
+  <tr><td><b>Long call / put</b></td><td>Strong up / down move</td><td>Premium paid</td><td>Low</td></tr>
+  <tr><td><b>Debit spread</b></td><td>Moderate up / down move</td><td>Debit paid</td><td>Low</td></tr>
+  <tr><td><b>Covered call</b></td><td>Neutral to slightly up</td><td>Stock falls (less premium)</td><td>100 shares</td></tr>
+  <tr><td><b>Cash-secured put</b></td><td>Neutral to up; happy to own</td><td>Strike minus premium, times 100</td><td>Strike x 100 in cash</td></tr>
+</table>
+
+<h2>The mental game</h2>
+<p>Once you know the mechanics, most of your results come down to behavior. These are the four traps that end most beginners' trading:</p>
+<div class="cols">
+  <div class="card"><h4>FOMO</h4><p class="small">Watching something run and jumping in late because everyone in chat is posting gains. <b>Fix:</b> the anti-chase rule. If you missed it, you missed it.</p></div>
+  <div class="card"><h4>Revenge trading</h4><p class="small">Taking a bigger, faster trade right after a loss to "get it back." <b>Fix:</b> after 2 losses in a day, stop trading for the day. No exceptions.</p></div>
+  <div class="card"><h4>Overtrading</h4><p class="small">Trading because you're bored, not because there's a setup. <b>Fix:</b> set a daily trade limit (2 or 3 to start) and only take trades that pass your checklist.</p></div>
+  <div class="card"><h4>Hope holding</h4><p class="small">Ignoring your stop because "it'll come back." <b>Fix:</b> set the stop order when you enter, and treat moving it further away as a rule break.</p></div>
+</div>
+
+<h3>Write your own trading rules</h3>
+<p>Professional traders follow written rules. Fill in yours below and keep it next to your screen:</p>
+<table class="t jt">
+  <tr><th style="width:52%">Rule</th><th>My number</th></tr>
+  <tr><td>Max risk per trade (% of account)</td><td></td></tr>
+  <tr><td>Max trades per day</td><td></td></tr>
+  <tr><td>Stop trading for the day after this many losses</td><td></td></tr>
+  <tr><td>Minimum days to expiration I'll buy</td><td></td></tr>
+  <tr><td>I won't chase if price is more than __% above the alert</td><td></td></tr>
+  <tr><td>I'll review my journal every</td><td></td></tr>
+</table>
+
+<div class="quiz">
+  <div class="h"><span>Level 6 Checkpoint</span><span>Aim for 4 of 5</span></div>
+  <ol>
+    <li>Buy a 50 call for $2.50 and sell a 55 call for $1.00. What's the max loss and max profit?</li>
+    <li>What do you give up when you sell a covered call?</li>
+    <li>You sell a 30 put for $0.80. How much cash do you set aside, and what's your effective price if assigned?</li>
+    <li>You just took two losses back to back. What do your rules say?</li>
+    <li>Which strategy needs 100 shares of stock?</li>
+  </ol>
+  <div class="ans"><b>Answers:</b> 1) Debit $1.50, so max loss $150; max profit (5.00 - 1.50) x 100 = $350 &middot; 2) Gains above the strike &middot; 3) $3,000; effective price $29.20 &middot; 4) Stop trading for the day &middot; 5) The covered call.</div>
+</div>
+
+<div class="done">
+  <div class="badge"><span class="n">6</span><span class="l">COMPLETE</span></div>
+  <div>
+    <div class="tt">Level 6 Complete: you've finished the core curriculum</div>
+    <ul>
+      <li>You understand debit spreads, covered calls, cash-secured puts, and the wheel.</li>
+      <li>You know the four mental traps and have a fix for each.</li>
+      <li>You've written your own trading rules.</li>
+      <li>You now have the foundation that most options traders take months to build.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ FAQ ============ -->
+<div class="pb"></div>
+<div class="banner">
+  <div class="kicker">Bonus</div>
+  <h1>The 30 Questions Every Beginner Asks</h1>
+  <p class="lead">Straight answers to the questions new members ask most. If yours isn't here, ask it in the server.</p>
+</div>
+
+<h3>Getting started</h3>
+<div class="faq"><div class="q">How much money do I need to start trading options?</div><p>Technically, enough for one contract, which can be under $100. Practically, it's better to start with an amount you could lose entirely without it affecting your life, and to spend your first few weeks paper trading. Small accounts are fine for learning. Just keep each trade's risk to 1&ndash;2%.</p></div>
+<div class="faq"><div class="q">Should I paper trade first?</div><p>Yes. Two to four weeks of paper trading teaches you the platform, order entry, and how option prices behave, without costing you anything. Treat it seriously: use realistic sizes and journal every trade. Note that paper fills are often better than real ones.</p></div>
+<div class="faq"><div class="q">How long until I'm profitable?</div><p>There's no honest fixed answer. Most traders take many months to a year or more to become consistent, and many never do. Focus on process goals first (following your rules, journaling, sizing correctly). Profits come from good process, not the other way around.</p></div>
+<div class="faq"><div class="q">Can I trade options in a retirement account (IRA)?</div><p>Usually only limited strategies, such as buying calls and puts, covered calls, and cash-secured puts, and sometimes spreads. IRAs can't use margin the normal way. Check your broker's rules.</p></div>
+<div class="faq"><div class="q">What tickers should I start with?</div><p>Highly liquid ones: major index ETFs (SPY, QQQ, IWM) and large, heavily traded stocks. Tight spreads and deep open interest make learning cheaper.</p></div>
+
+<h3>How options work</h3>
+<div class="faq"><div class="q">Can I sell my option before it expires?</div><p>Yes, any time the market is open. Most option traders never hold to expiration. They sell the contract back to the market to lock in gains or cut losses.</p></div>
+<div class="faq"><div class="q">What happens if I hold an option through expiration?</div><p>If it's out of the money, it expires worthless. If it's in the money by $0.01 or more, it's generally exercised automatically: a long call buys 100 shares, a long put sells 100 shares. If you don't have the cash or shares, your broker may close it for you before the close or may exercise it into a position you can't afford. Close or roll your options before expiration unless you intend to exercise.</p></div>
+<div class="faq"><div class="q">Why did my option lose value when the stock went up?</div><p>Usually time decay (theta) or falling implied volatility (vega) outweighed the gain from the stock's move (delta). It's very common around earnings and with short-dated OTM options. See Level 2.</p></div>
+<div class="faq"><div class="q">Can I lose more than I invested?</div><p>When you <b>buy</b> calls or puts, no. The most you can lose is the premium paid. When you <b>sell</b> options without coverage (naked), yes, potentially far more. Covered calls, cash-secured puts, and debit spreads all have defined risk.</p></div>
+<div class="faq"><div class="q">What does "assigned" mean?</div><p>If you <b>sold</b> an option, assignment means the buyer exercised it and you must fulfill the contract: sell shares at the strike (short call) or buy shares at the strike (short put). Most US stock options are American-style and can be assigned any time before expiration, though early assignment is uncommon unless the option is deep ITM or a dividend is coming.</p></div>
+<div class="faq"><div class="q">What's the difference between weekly and monthly options?</div><p>Standard monthly options expire on the third Friday of the month. Weeklies expire on other Fridays. Some very active products (such as SPY, QQQ, and SPX) have options expiring every trading day. Shorter expirations are cheaper but decay much faster.</p></div>
+<div class="faq"><div class="q">What's the difference between SPY and SPX options?</div><p>Both track the S&amp;P 500. SPY options are on the ETF, are American-style, and settle in shares. SPX options are on the index itself, are about 10 times larger, are European-style (exercise only at expiration), and settle in cash. SPX options may also qualify for different tax treatment in the US; ask a tax professional.</p></div>
+<div class="faq"><div class="q">Why are some options so cheap?</div><p>Because they're unlikely to pay off. A $0.05 option is priced that way because the market thinks it will most likely expire worthless. Cheap doesn't mean a bargain.</p></div>
+<div class="faq"><div class="q">What does "the market is pricing in a 5% move" mean?</div><p>Option prices (especially the at-the-money straddle) imply how big a move traders expect, often around earnings. If the stock moves less than that, option buyers usually lose even if they picked the right direction.</p></div>
+
+<h3>Trading and strategy</h3>
+<div class="faq"><div class="q">Calls or puts: which should I trade?</div><p>Whichever matches your view and the setup. Many beginners only trade calls because markets have historically trended up over time, but being able to trade puts is useful when the market falls. Learn both on paper.</p></div>
+<div class="faq"><div class="q">Which strike and expiration should I pick?</div><p>A common beginner default is ATM or slightly ITM, with 2 to 4+ weeks until expiration. That gives you higher delta, slower decay, and time for the idea to work. Far-OTM, short-dated options are lottery tickets.</p></div>
+<div class="faq"><div class="q">Should I trade 0DTE?</div><p>Not at first. They're the hardest options to trade well because time decay and gamma are extreme. If you do, use tiny size and treat each trade as money you expect to lose.</p></div>
+<div class="faq"><div class="q">Should I trade earnings?</div><p>Not with plain calls or puts as a beginner. IV crush makes it a coin flip with bad odds. Watch a few earnings events on paper to see it happen first.</p></div>
+<div class="faq"><div class="q">What's a good win rate?</div><p>It depends on your reward-to-risk. With winners that average twice the size of your losers, a win rate around 40% can be profitable. Track both your win rate and your average win vs. average loss.</p></div>
+<div class="faq"><div class="q">Should I use a stop-loss order or a mental stop?</div><p>Beginners do better with real orders, because mental stops get ignored. But options can gap and spreads can widen, so a stop order on the option might fill at a poor price. Many traders set alerts on the <b>stock's</b> price and exit manually with a limit order. Whichever you choose, decide in advance and stick to it.</p></div>
+<div class="faq"><div class="q">What does "rolling" an option mean?</div><p>Closing your current option and opening a new one with a different strike, expiration, or both, often to give a trade more time or to lock in gains. It's two trades, not a free do-over, so only roll if you'd open the new position on its own merits.</p></div>
+
+<h3>Alerts and the server</h3>
+<div class="faq"><div class="q">Can I just copy the alerts?</div><p>You can, but you'll learn little and you'll often get worse fills than the trader. You're better off understanding each alert, deciding whether it fits your rules, sizing it yourself, and managing your own exits. Paper trade alerts first.</p></div>
+<div class="faq"><div class="q">I saw the alert late. Should I still enter?</div><p>Only if the price is still close to the alert entry, roughly within 10&ndash;15%, and the risk to the stop still fits your rules. Otherwise skip it. There will be another one.</p></div>
+<div class="faq"><div class="q">Which trader should I follow?</div><p>One whose style fits your schedule, account size, and risk tolerance, with a track record you've actually reviewed: win rate, average win vs. loss, and how they handle losing trades. Start with one or two, not ten.</p></div>
+<div class="faq"><div class="q">Is it okay to ask "dumb" questions in the server?</div><p>Yes. Every experienced member was a beginner once. Specific questions ("why that strike?" or "why exit there?") get the best answers. Read this guide first so you can ask the deeper questions.</p></div>
+
+<h3>Money, taxes, and the rules</h3>
+<div class="faq"><div class="q">How are options taxed?</div><p>In the US, gains on options held a year or less are generally taxed as short-term capital gains at ordinary income rates. Certain index options (like SPX) may get different "60/40" treatment. The wash-sale rule can apply to options too. Rules vary by country and situation, so keep good records and talk to a tax professional.</p></div>
+<div class="faq"><div class="q">What's the PDT rule and does it affect me?</div><p>The long-standing US rule flags margin accounts that make 4+ day trades in 5 business days and requires $25,000 to keep day trading. FINRA has been working on changing it, so check your broker's current rules. Cash accounts aren't subject to PDT but must wait for funds to settle (T+1 for options).</p></div>
+<div class="faq"><div class="q">What are the hidden costs?</div><p>Per-contract fees, small regulatory fees, and most importantly the bid/ask spread. On illiquid options, the spread can cost more than all the fees combined. Use limit orders near the mid.</p></div>
+<div class="faq"><div class="q">What happens to my options if the stock splits or pays a special dividend?</div><p>The contract terms are adjusted (strike, number of shares, or both) so the option keeps its value. Adjusted options can be confusing and illiquid. Beginners are usually better off closing them.</p></div>
+<div class="faq"><div class="q">I just took a big loss. What now?</div><p>Stop trading for the day. Write down what happened in your journal: did you follow your rules? If not, which one did you break? Then shrink your size for the next few trades. Every trader has big losses; the ones who last are the ones who learn from them. Talking it through with the community helps too.</p></div>
+
+<!-- ============ GLOSSARY ============ -->
+<div class="pb"></div>
+<div class="banner">
+  <div class="kicker">Bonus</div>
+  <h1>Options Glossary &amp; Server Slang</h1>
+  <p class="lead">Every term and abbreviation you're likely to see in chat, in one place. Bookmark this page.</p>
+</div>
+
+<h3>Server shorthand</h3>
+<table class="t">
+  <tr><th style="width:14%">Term</th><th style="width:36%">Meaning</th><th style="width:14%">Term</th><th>Meaning</th></tr>
+  <tr><td><code>BTO</code></td><td>Buy to open (new long position)</td><td><code>STC</code></td><td>Sell to close (exit a long)</td></tr>
+  <tr><td><code>STO</code></td><td>Sell to open (new short position)</td><td><code>BTC</code></td><td>Buy to close (exit a short)</td></tr>
+  <tr><td><code>SL</code></td><td>Stop-loss</td><td><code>PT</code> / <code>TP</code></td><td>Price target / take profit</td></tr>
+  <tr><td><code>BE</code></td><td>Breakeven</td><td><code>Avg</code></td><td>Average entry price</td></tr>
+  <tr><td>Trim</td><td>Sell part of a position</td><td>Runners</td><td>The remaining contracts left to ride</td></tr>
+  <tr><td>Lotto</td><td>Tiny, high-risk position expected to go to zero</td><td>Scalp</td><td>Very short trade, minutes to hours</td></tr>
+  <tr><td>Swing</td><td>Trade held for days to weeks</td><td>DTE</td><td>Days to expiration</td></tr>
+  <tr><td>0DTE</td><td>Expires today</td><td>LEAPS</td><td>Options expiring more than a year out</td></tr>
+  <tr><td>C / P</td><td>Call / Put</td><td>Exp</td><td>Expiration date</td></tr>
+  <tr><td>Bag holding</td><td>Holding a losing position, hoping</td><td>Stopped out</td><td>Exited when the stop-loss hit</td></tr>
+</table>
+
+<h3>Options terms</h3>
+<div class="gloss">
+  <div><b>American-style</b>Can be exercised any time before expiration. Most US stock and ETF options.</div>
+  <div><b>Ask</b>The lowest price a seller will accept right now.</div>
+  <div><b>Assignment</b>When an option seller is required to fulfill the contract.</div>
+  <div><b>At the money (ATM)</b>Strike at or near the current stock price.</div>
+  <div><b>Bid</b>The highest price a buyer will pay right now.</div>
+  <div><b>Breakeven</b>The stock price where your trade neither makes nor loses money at expiration.</div>
+  <div><b>Call</b>The right to buy 100 shares at the strike price.</div>
+  <div><b>Cash-secured put</b>Selling a put while holding enough cash to buy the shares.</div>
+  <div><b>Contract</b>One option, normally covering 100 shares.</div>
+  <div><b>Covered call</b>Selling a call against 100 shares you own.</div>
+  <div><b>Debit / credit</b>Paying money to open a trade / collecting money to open a trade.</div>
+  <div><b>Delta</b>Approximate change in the option's price per $1 move in the stock.</div>
+  <div><b>European-style</b>Can only be exercised at expiration (e.g. SPX).</div>
+  <div><b>Exercise</b>Using your right to buy (call) or sell (put) at the strike.</div>
+  <div><b>Expiration</b>The date the contract ends.</div>
+  <div><b>Extrinsic value</b>The part of the premium above intrinsic value; time and volatility value.</div>
+  <div><b>Gamma</b>How fast delta changes as the stock moves.</div>
+  <div><b>Implied volatility (IV)</b>The market's expectation of future movement, built into option prices.</div>
+  <div><b>In the money (ITM)</b>An option with intrinsic value.</div>
+  <div><b>Intrinsic value</b>What the option would be worth if exercised right now.</div>
+  <div><b>IV crush</b>A sharp drop in IV after an event like earnings, which deflates option prices.</div>
+  <div><b>Limit order</b>An order that fills only at your price or better.</div>
+  <div><b>Liquidity</b>How easily you can trade at a fair price; tight spreads and high volume.</div>
+  <div><b>Long</b>You bought it; you profit if it rises in value.</div>
+  <div><b>Mid price</b>Halfway between the bid and ask.</div>
+  <div><b>Naked</b>Selling an option without owning the shares or a hedge. High risk.</div>
+  <div><b>Open interest (OI)</b>Number of contracts currently open.</div>
+  <div><b>Option chain</b>The list of all available strikes and expirations for a ticker.</div>
+  <div><b>Out of the money (OTM)</b>An option with no intrinsic value.</div>
+  <div><b>Premium</b>The price of an option.</div>
+  <div><b>Put</b>The right to sell 100 shares at the strike price.</div>
+  <div><b>Roll</b>Closing one option and opening another with a different strike or date.</div>
+  <div><b>Short</b>You sold it; you profit if it falls in value.</div>
+  <div><b>Spread (bid/ask)</b>The gap between bid and ask; a trading cost.</div>
+  <div><b>Spread (strategy)</b>A position combining two or more options, like a debit spread.</div>
+  <div><b>Strike</b>The price at which an option can be exercised.</div>
+  <div><b>Theta</b>Value an option loses per day from time passing.</div>
+  <div><b>Underlying</b>The stock or ETF an option is based on.</div>
+  <div><b>Vega</b>Change in option price per 1-point change in IV.</div>
+  <div><b>Volume</b>Contracts traded today.</div>
+  <div><b>Wheel</b>Repeatedly selling cash-secured puts, then covered calls after assignment.</div>
+</div>
+
+<!-- ============ ROADMAP ============ -->
+<div class="pb"></div>
+<div class="banner">
+  <div class="kicker">Finish</div>
+  <h1>Your 30-Day Roadmap</h1>
+  <p class="lead">A day-by-day plan for your first month. Check off each step as you go. By day 30 you'll be a different trader from the one who opened this guide.</p>
+  {{BAR:6}}
+</div>
+
+<div class="week">
+  <div class="wh"><b>Week 1: Learn the language</b><span>Levels 1&ndash;2</span></div>
+  <div class="wb"><ul class="check">
+    <li><b>Day 1:</b> Read "Welcome" and Level 1. Introduce yourself in the server.</li>
+    <li><b>Day 2:</b> Pass the Level 1 checkpoint. Decode 5 real alerts from the server: call or put, cost, max loss.</li>
+    <li><b>Day 3:</b> Read Level 2. Open any option chain and find delta, theta, and IV.</li>
+    <li><b>Day 4:</b> Pick one option and write down its price every day this week. Watch theta work.</li>
+    <li><b>Day 5:</b> Pass the Level 2 checkpoint. Ask one question in the server about something that confused you.</li>
+  </ul></div>
+</div>
+<div class="week">
+  <div class="wh"><b>Week 2: Set up and practice</b><span>Level 3</span></div>
+  <div class="wb"><ul class="check">
+    <li><b>Day 8:</b> Read Level 3. Open or set up a brokerage account with paper trading.</li>
+    <li><b>Day 9:</b> Place 3 paper trades using limit orders at the mid. Run the pre-trade checklist on each.</li>
+    <li><b>Day 10:</b> Find one liquid and one illiquid option. Compare their spreads and open interest.</li>
+    <li><b>Day 11:</b> Paper trade one alert from the server, applying the anti-chase rule.</li>
+    <li><b>Day 12:</b> Pass the Level 3 checkpoint. Review your first paper trades.</li>
+  </ul></div>
+</div>
+<div class="week">
+  <div class="wh"><b>Week 3: Build discipline</b><span>Levels 4&ndash;5</span></div>
+  <div class="wb"><ul class="check">
+    <li><b>Day 15:</b> Read Level 4. Set your max risk per trade and write it down.</li>
+    <li><b>Day 16:</b> Start your trade journal (template on the next page). Log every paper trade.</li>
+    <li><b>Day 17:</b> Read Level 5. Review the track records of 3 traders and pick 1 or 2 to study.</li>
+    <li><b>Day 18:</b> Paper trade 3 alerts with your own sizing, stops, and targets.</li>
+    <li><b>Day 19:</b> Pass the Level 4 and 5 checkpoints. Post your week's recap in the server.</li>
+  </ul></div>
+</div>
+<div class="week">
+  <div class="wh"><b>Week 4: Go further and review</b><span>Level 6</span></div>
+  <div class="wb"><ul class="check">
+    <li><b>Day 22:</b> Read Level 6. Paper trade one debit spread.</li>
+    <li><b>Day 23:</b> Fill in your personal trading rules table.</li>
+    <li><b>Day 24:</b> Keep paper trading alerts and your own ideas. Aim for 10+ journaled trades total.</li>
+    <li><b>Day 26:</b> Review your journal: win rate, average win vs. loss, rules broken.</li>
+    <li><b>Day 30:</b> Decide your next step: more paper trading, or a first live trade at minimum size. Either is a win.</li>
+  </ul></div>
+</div>
+
+<h2>Your milestones</h2>
+<p class="muted">Check off each one as you earn it. Share them in the server; the community loves seeing people level up.</p>
+<div class="ms">
+  <div><div class="ic">1</div><b>Fluent</b><span>Decoded 10 alerts without looking anything up</span></div>
+  <div><div class="ic">2</div><b>Greek Reader</b><span>Explained delta and theta to someone else</span></div>
+  <div><div class="ic">3</div><b>First Order</b><span>Placed your first limit order (paper counts)</span></div>
+  <div><div class="ic">4</div><b>Risk Manager</b><span>10 straight trades sized within your rules</span></div>
+  <div><div class="ic">5</div><b>Journal Keeper</b><span>25 trades logged with notes</span></div>
+  <div><div class="ic">6</div><b>Disciplined</b><span>Skipped a chase, and were glad you did</span></div>
+  <div><div class="ic">7</div><b>Spread Builder</b><span>Paper traded your first debit spread</span></div>
+  <div><div class="ic">8</div><b>Self-Reviewer</b><span>Completed a full monthly journal review</span></div>
+  <div><div class="ic">9</div><b>Mentor</b><span>Answered a newer member's question in the server</span></div>
+</div>
+
+<div class="avoid"><h2>Trade journal template</h2>
+<p class="muted small">Copy this into a spreadsheet or notebook. One row per trade, paper or real.</p>
+<table class="t jt" style="font-size:8.4pt;">
+  <tr><th>Date</th><th>Contract</th><th>Entry</th><th>Size</th><th>Why I took it</th><th>Target / Stop</th><th>Exit</th><th>P/L</th><th>Lesson</th></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+</div>
+
+<h2>Where to go from here</h2>
+<div class="co xt">
+  <div class="h">Your next steps in XTrades</div>
+  <ul>
+    <li><b>Introduce yourself</b> and tell people you've finished the beginner guide. It's a great conversation starter.</li>
+    <li><b>Pick one or two traders</b> to follow closely and study how they enter, exit, and handle losses.</li>
+    <li><b>Post a weekly recap</b> of your journal: what worked, what didn't, what you learned.</li>
+    <li><b>Keep asking questions.</b> Now that you know the basics, your questions will get sharper and the answers more useful.</li>
+    <li><b>Come back to this guide.</b> Reread Levels 2 and 4 after your first month. They'll make more sense with real trades behind you.</li>
+  </ul>
+</div>
+
+<div style="margin-top:22px;border:2px solid #0B1530;border-radius:14px;padding:20px 24px;text-align:center;break-inside:avoid;">
+  <div style="font-size:8.5pt;font-weight:800;letter-spacing:2.5px;color:#12B76A;text-transform:uppercase;">Guide complete</div>
+  <div style="font-family:'Inter Display';font-size:19pt;font-weight:800;color:#0B1530;margin:4px 0 6px;">You did the work. Now keep going.</div>
+  <p class="muted" style="margin-bottom:14px;">Completed all six levels of the XTrades Beginner Options Playbook.</p>
+  <div style="display:flex;justify-content:center;gap:40px;font-size:9pt;color:#475467;">
+    <div><span class="sig"></span><br>Name</div>
+    <div><span class="sig" style="min-width:140px;"></span><br>Date finished</div>
+  </div>
+</div>
