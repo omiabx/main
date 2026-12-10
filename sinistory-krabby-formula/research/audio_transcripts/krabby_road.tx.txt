@@ -1,0 +1,224 @@
+[    0.00-    2.00] Are you ready kids?
+[    2.00-    3.00] Aye aye, Captain!
+[    3.00-    5.00] I can't hear you!
+[    5.00-    7.00] Aye aye, Captain!
+[    7.00-   10.00] Oh!
+[   10.00-   12.00] Who lives in a pineapple under the sea?
+[   12.00-   13.00] SpongeBob SquarePitch!
+[   13.00-   16.00] Absorbent and yellow in porous is he!
+[   16.00-   17.00] SpongeBob SquarePitch!
+[   17.00-   20.00] If nautical nonsense be something you wish!
+[   20.00-   21.00] SpongeBob SquarePitch!
+[   21.00-   23.00] Then drop on the deck and flop like a fish!
+[   23.00-   25.00] SpongeBob SquarePitch!
+[   25.00-   26.00] Ready?
+[   26.00-   27.00] SpongeBob SquarePitch!
+[   27.00-   28.56] SpongeBob Squarepants!
+[   28.58-   29.20] Ready!
+[   29.24-   30.72] SpongeBob Squarepants!
+[   30.74-   32.78] SpongeBob Squarepants!
+[   32.82-   34.92] SpongeBob Squarepants!
+[   34.94-   38.36] WhiteyBob Squarepants!
+[   40.38-   42.42] Hazy discovered Animated Swim carefully!
+[   42.42-   70.86] Oh, how much chum get a sea slug chug if a sea slug could chug?
+[   70.86-   74.36] Mr. Krabs, you've got to get out of here!
+[   74.36-   76.36] It's a cold, blue situation!
+[   76.36-   78.86] Please deposit 25 cents to continue this call.
+[   78.86-   80.86] Uh, sure thing, Mr. K.
+[   82.36-   84.86] Mr. Krabs, you've got to get out of here!
+[   84.86-   86.86] It's a cold, blue situation!
+[   88.86-   90.36] What's the matter, boy?
+[   90.36-   93.36] I think Plankton wants to destroy our way of life!
+[   93.36-   96.36] Man alive! He's picking us down!
+[   96.36-  101.36] Get ready, Krabs! What a surprise of your life!
+[  103.36-  105.36] Brace yourselves!
+[  108.36-  109.36] Huh?
+[  111.36-  113.36] Plankton's destroying the chum bucket?
+[  114.36-  117.36] I guess he's finally given up on the restaurant business.
+[  117.36-  119.36] Couldn't take the competition.
+[  124.36-  125.36] What is that?
+[  126.36-  132.36] Greetings, citizens of Bikini Bottom!
+[  132.36-  136.36] Behold my imperial chum colosseum!
+[  140.36-  146.36] I vow to introduce to this fair city culture in the form of hand-to-hand grappling.
+[  146.36-  156.92] I intend to enrich your lives culturally by exhibiting the moist spectacle of gladiators
+[  156.92-  161.24] in mortal conflict.
+[  161.24-  165.96] My corporate underwriters told me to mention that it's free!
+[  165.96-  169.32] Come on, come on!
+[  169.32-  172.64] Remember, kids love gladiators.
+[  172.64-  173.64] Wow!
+[  173.64-  174.64] Real life conflict?
+[  174.64-  175.64] For free?
+[  175.64-  176.56] Free?
+[  176.64-  178.56] Let the horror show begin.
+[  178.64-  180.56] Free stuff!
+[  183.90-  187.48] Ha ha ha ha ha ha ha ha ha ha ha!
+[  187.56-  191.56] Oh, Karen, even though you're just a frigid machine,
+[  191.64-  195.02] your circuits must be welling up with emotion at my latest achievement.
+[  195.10-  200.06] Oh, yes, my resistors are simply gushing from their copper foil traces.
+[  200.14-  204.02] This will prove to be my greatest evil scheme ever!
+[  204.02-  207.82] That's what you said when you tried to boil crabs in a giant bisque.
+[  207.90-  210.40] I can still feel the burns.
+[  210.48-  214.12] Which is why I've removed all molten liquid from this maneuver.
+[  214.20-  218.66] And it's why this time, I will be the one with all the customers.
+[  218.74-  222.96] And crabs will be the pathetic one in an empty restaurant
+[  223.04-  224.96] stuck with a computer for a wife!
+[  225.96-  227.30] Uh, sorry, honey.
+[  228.04-  229.30] Uh-oh.
+[  230.08-  233.60] Wow! Looks like Plankton finally had some customers.
+[  234.02-  237.56] I agree. It's very suspicious.
+[  237.66-  240.16] And he may have lured a few of our fair-weather customers
+[  240.26-  241.76] in with some cheap entertainment,
+[  241.86-  245.36] but our loyal customers, no quality when they taste it.
+[  245.46-  248.34] So let's get in there and serve them up a burger
+[  248.44-  250.40] they tell their grand guppies about.
+[  250.50-  251.84] Whoa!
+[  253.44-  255.14] Where's all my loyal customers?
+[  255.24-  256.94] They've all taken their grand guppies
+[  257.04-  259.54] to see the guts and gore across the street.
+[  259.64-  263.38] Grr! That lower life form can slander me name.
+[  263.38-  265.34] and desecrate me mother's grave.
+[  265.48-  266.68] I'm right here.
+[  266.82-  269.08] But when he steals me customers,
+[  269.22-  271.18] then I push back.
+[  271.32-  273.36] Gentlemen, to the calcium!
+[  280.50-  282.56] This reeks of evil.
+[  282.70-  285.06] And I'm gonna sniff out this horse.
+[  290.70-  292.30] Welcome one and all
+[  292.30-  297.30] Oh, to the first bi-annual big arena of annihilation!
+[  297.30-  298.30] Whoa!
+[  298.30-  299.30] Whoa!
+[  301.30-  302.30] Whoo!
+[  304.30-  307.30] Brought to you by yours truly, so without further ado,
+[  307.30-  310.30] let the mauling begin!
+[  312.30-  313.30] All right!
+[  313.30-  314.30] Yeah!
+[  314.30-  315.30] Woohoo!
+[  315.30-  324.86] Isn't this a boatload of fun, Squidward?
+[  324.86-  329.46] I can't wait to see the poor sucker who has to go up against that beast.
+[  329.46-  330.86] You call this fun?
+[  330.86-  333.90] This is just cheap, uncultured way, Sport.
+[  333.90-  336.30] Now release the opponent!
+[  336.30-  337.30] Yes!
+[  337.30-  338.30] Go!
+[  338.30-  339.30] Woo!
+[  339.30-  340.30] Yes!
+[  340.30-  341.30] Yes!
+[  341.30-  342.30] Yes!
+[  342.30-  343.30] Yes!
+[  343.30-  348.30] Oh, good night. This is horrible.
+[  348.30-  353.30] This is fabulous.
+[  353.30-  358.30] Enough dilly-dallying. Send out the blood sausages.
+[  358.30-  363.30] Oh, what?
+[  363.30-  368.30] Let me dim with the blood sausages.
+[  368.30-  373.30] That pink dimwit doesn't stand a chance with those sausages round his throat.
+[  373.30-  378.30] As soon as the smell of sausage hits that ravenous lionfish's nostrils,
+[  378.30-  382.30] he'll be all over Patrick like mold on a shower curtain.
+[  382.30-  384.30] Let me sausages off!
+[  387.30-  389.30] Nice kitty.
+[  390.30-  392.30] Here kitty, want a sausage?
+[  392.30-  394.30] My nice.
+[  394.30-  396.30] Delicious.
+[  396.30-  402.30] Nice, delicious, tasty, rugged, and fun.
+[  405.30-  407.30] Son of a confounder, fish!
+[  407.30-  410.30] I can't sit here and watch this.
+[  410.30-  412.30] That's my best friend out there.
+[  415.30-  416.30] Look!
+[  422.30-  423.30] Patrick!
+[  423.30-  424.30] What?
+[  424.30-  426.84] Oh, it's you! Hey, how's it going, buddy?
+[  426.92-  428.72] No time for good job! Get in!
+[  429.14-  430.64] Hurry up, Nelly!
+[  430.72-  433.30] Here we go!
+[  433.38-  434.72] Boring!
+[  434.80-  437.14] I want to see some body parts!
+[  437.22-  438.22] More?
+[  439.90-  441.60] This is ridiculous!
+[  441.68-  445.14] I order a simple, brutal mauling for my denizens,
+[  445.22-  446.98] and I get a circus act!
+[  447.06-  449.56] Time for phase two!
+[  451.02-  452.24] Chum on a stick!
+[  452.24-  454.24] Get your fresh chum right here!
+[  454.24-  455.86] Some chum for you, miss.
+[  455.86-  458.66] Well, all this waiting around for someone to get mauled
+[  458.66-  460.32] is making me a bit hungry.
+[  460.32-  461.78] Here, take this one.
+[  461.78-  464.70] It's fresh and warm, like my hospitality.
+[  464.70-  465.74] Why, thank you.
+[  465.74-  467.50] Just $10, please.
+[  467.50-  468.74] $10?
+[  468.74-  471.34] Why would I pay $10 when I can go across the street
+[  471.34-  473.46] and get a Krabby Patty for $1?
+[  473.46-  475.00] Exactly!
+[  475.00-  475.96] Grr!
+[  475.96-  477.92] You don't get this kind of entertainment
+[  477.92-  479.84] with a Krabby Patty, do you?
+[  479.84-  481.68] No, I suppose not.
+[  481.68-  483.64] Ten dollars and the fight's off!
+[  484.64-  486.14] Fine, whatever.
+[  486.22-  487.44] There you are.
+[  487.52-  490.64] I'm sure I've made a satisfied customer of you already.
+[  494.56-  497.36] That was appalling! What was in that?
+[  497.44-  499.48] Oh, just the usual ingredients.
+[  499.56-  503.24] Some jellyfish squeezings, whale blubber, sea horse snout,
+[  503.32-  505.74] and a sprinkle of anchor rust.
+[  505.74-  511.74] Oh, barnacles, that's foul!
+[  511.74-  515.74] Now you're tired of coming and dancing your pants!
+[  518.74-  524.74] Now, I've been waiting for 20 years to have the amount of customers Krabs sees every day,
+[  524.74-  530.74] and I won't let that be ruined because the show's boring, or the food's inedible.
+[  530.74-  534.74] So sit down, enjoy the show, and buy some chum!
+[  535.74-  539.20] Oh, no, Patrick!
+[  539.28-  542.24] Don't worry, I'm already doing it.
+[  543.28-  544.28] No!
+[  544.78-  547.54] Patrick, now is not the time for eating.
+[  547.62-  551.20] Now is the time to avoid being eaten by that giant, huh?
+[  555.00-  557.76] Not good, Patrick. He's not chasing us.
+[  557.84-  563.14] He's chasing those tasty, tender, delicious, succulent sausages around your neck.
+[  565.74-  570.74] Come on a stick, get your chum!
+[  570.74-  571.74] What the...
+[  577.74-  578.74] Oh, great.
+[  578.74-  581.74] Now how am I going to entertain the masses?
+[  582.74-  584.74] Hey, watch, will ya...
+[  586.74-  588.74] Oh, dear!
+[  595.74-  596.74] Whew!
+[  596.74-  600.12] Good thing I thought ahead with that escape door.
+[  600.12-  603.12] Try and catch me now, you prissy feline!
+[  603.12-  605.62] Heh heh heh heh heh heh heh heh heh!
+[  605.62-  607.62] Gah!
+[  607.62-  609.62] No!
+[  609.62-  611.62] Nice kitty!
+[  611.62-  613.62] He wants some chum!
+[  613.62-  615.62] Heh heh heh!
+[  615.62-  617.62] You know I'm not one of them!
+[  617.62-  619.62] I'm not one of them!
+[  619.62-  621.62] I'm not one of them!
+[  621.62-  623.62] I'm not one of them!
+[  623.62-  626.56] You know, I'm not one to give out compliments lightly.
+[  626.70-  628.44] But I got to hand it to you, boy.
+[  628.56-  630.94] If you didn't throw those sausages into the audience,
+[  631.06-  632.44] we would have been dead meat.
+[  632.56-  633.98] My pleasure, Captain.
+[  634.10-  635.60] Yeah, thanks, buddy.
+[  635.74-  637.88] You really saved my behind.
+[  638.00-  639.10] No joke.
+[  639.24-  643.62] I think it's safe to say that no matter how diabolical
+[  643.74-  647.22] plankton's plans may be, he'll never have the loyalty
+[  647.34-  649.22] of me good customers.
+[  649.36-  651.36] One Krabby Patty, please.
+[  651.36-  655.36] But of course, my good customer, that'll be ten dollars.
+[  655.36-  658.36] Ten dollars? What happened to one dollar?
+[  658.36-  662.36] Perhaps you'd like to speak to our financial expert.
+[  665.36-  669.36] Stupid inflation. Thanks for your business.
+[  681.36-  707.74] H
+[  707.74-  712.74] Sounds like Squidward ate at Mario's last night.
+[  712.74-  716.74] Good thing no one's around to notice his embarrassing...
+[  716.74-  718.74] Hey, those construction workers!
+[  718.74-  721.74] Squidward will die of embarrassment if they hear his dilemma.
+[  721.74-  722.74] Poor Squidward.
+[  722.74-  725.74] He must be in too much pain to make courtesy noises.
+[  725.74-  727.74] Aah!
+[  727.74-  729.74] Aah!
+[  729.74-  731.74] Aah!
+[  731.74-  733.74] Aah!
+[  733.74-  735.74] Aah!
+[  735.74-  739.64] Oh, I'll cover for him
+[  744.82-  748.88] Sorry fellas, this sure is a noisy trial

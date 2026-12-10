@@ -1,0 +1,521 @@
+[  600.00-  601.72] I'm so convenient, see?
+[  602.22-  603.80] And what about me?
+[  604.68-  607.38] Don't worry, Squidward, you're fired!
+[  608.02-  611.48] Well, do I get rehired for a new job at the museum, too?
+[  612.02-  613.40] Nope, we're just fired.
+[  613.48-  616.32] What? No, you don't find me, I quit!
+[  616.40-  618.82] I've got my resignation letter all prepared.
+[  618.90-  620.06] Dear Mr. Krabs.
+[  620.14-  622.90] You have a ticket, sir. Can't be in a museum without a ticket.
+[  622.98-  624.66] What the? What? I...
+[  624.74-  628.32] I tendered my resignation from this greasy establishment!
+[  628.32-  631.62] Too long have I toiled under your iron claw.
+[  631.70-  633.28] Now I am free!
+[  633.58-  637.20] Free to live my dreams of being a ballet dancer, ha-ha!
+[  637.28-  641.62] And the first chair clarinet at the Bikini Bottom Orchestra, ha-ha!
+[  641.70-  646.62] And I am going to finally publish my mystery thriller novel,
+[  646.70-  649.72] Dial D for Dolly!
+[  651.80-  654.02] Ooh, that's a good question.
+[  654.10-  656.06] That's also fascinating.
+[  656.06-  658.86] Hello, and welcome to the Krusty Krab Museum,
+[  658.94-  660.66] the original home of the Krabby Patty,
+[  660.74-  664.16] now available in the frozen food section of your local supermarket.
+[  665.74-  668.74] Oh, and don't forget to buy souvenirs at the gift shop.
+[  668.82-  671.58] Attaboy! Embrace the future!
+[  686.06-  691.06] .
+[  691.06-  696.06] .
+[  696.06-  701.06] .
+[  701.06-  706.10] .
+[  706.10-  711.10] .
+[  711.10-  715.10] .
+[  715.10-  717.10] I'm going to a party.
+[  717.10-  721.10] A party to celebrate my friend's upcoming 400th commercial.
+[  721.10-  722.10] Uh-huh.
+[  722.10-  723.10] I brought ice cream.
+[  723.10-  725.10] Me and my best friend are going to share the ice cream.
+[  725.10-  726.10] Who knows?
+[  726.10-  728.10] Maybe we'll even get a chance to share our pants.
+[  728.10-  729.10] Baa!
+[  729.10-  730.10] Again?
+[  730.10-  732.10] You should get out.
+[  732.10-  733.10] Now.
+[  738.10-  739.10] Excuse me.
+[  739.10-  740.10] Excuse me.
+[  740.10-  741.10] Excuse me.
+[  741.10-  742.10] Pardon me.
+[  742.10-  743.10] Excuse me.
+[  743.10-  747.10] something through the mail because a yellow box just arrived for you.
+[  747.10-  748.10] SpongeBob!
+[  748.10-  749.10] Hey, Patrick.
+[  749.10-  752.10] Oh, I'm sure glad you made it to my party.
+[  752.10-  754.10] Excuse me, yellow box.
+[  754.10-  756.10] Are you feeling a little overheated?
+[  756.10-  761.10] Because I do, I say I do believe you are melting.
+[  765.10-  768.10] Yeah, I guess I should get this in the freezer.
+[  768.10-  769.10] Patrick, where's the kitchen?
+[  769.10-  770.10] I don't know.
+[  770.10-  772.10] It's just past the solid gold gym. Take a ride at the zoo.
+[  772.10-  774.10] Oh, come with me, SpongeBob.
+[  774.10-  776.10] He can find the kitchen by himself.
+[  776.10-  779.10] The breast needs some photos of you with your new mascot friends.
+[  786.10-  788.10] Yodeling!
+[  794.10-  796.10] This way!
+[  799.10-  801.10] The next day...
+[  802.10-  804.10] Whoa!
+[  804.10-  806.10] Ow.
+[  806.10-  808.10] Squidward, what are you doing here?
+[  808.10-  810.10] I thought you were off following your dreams.
+[  810.10-  814.10] I was. They turned out to be nightmares.
+[  814.10-  820.10] Apparently, you need more than 17 years behind a cash register to be qualified for dreams.
+[  820.10-  824.10] I never thought I would say this, but I'm begging you, SpongeBob.
+[  824.10-  827.10] Let me come back and work at the Krusty Krab museum.
+[  827.10-  830.10] I guess you could help out the animatronic, Squidward.
+[  830.10-  832.18] There's something about him that seems a little off.
+[  832.26-  835.34] I love my job! Thanks for coming!
+[  835.42-  836.72] Totally out of character.
+[  838.80-  840.42] I hate everyone.
+[  840.50-  841.80] Huh, much better.
+[  841.88-  843.30] Lay down.
+[  843.38-  846.30] Tastes so nice and very...
+[  846.38-  848.14] They taste like lice!
+[  848.22-  850.18] Oh, now we gotta start over!
+[  850.26-  853.30] Come on, someone fix that broken robot.
+[  853.38-  854.72] Huh?
+[  855.80-  857.06] What are you doing with that?
+[  857.14-  859.48] Tastes so nice that they taste nice.
+[  859.48-  862.74] Hey, Patrick. Rehearsing your big 400 commercial, huh?
+[  862.82-  865.44] Excuse me, yellow box. Mr. Star is not to be disturbed.
+[  865.52-  867.28] He's very, very busy right now.
+[  867.36-  869.36] Yeah, sure. I get it.
+[  870.16-  871.28] But it's my friend.
+[  871.36-  873.36] You're a star. You have no friends.
+[  875.74-  878.58] Uh... what am I doing again?
+[  878.66-  881.92] Stand over here and say your line.
+[  882.00-  884.00] And... action!
+[  884.00-  890.30] Tastes so nice, sir.
+[  890.40-  892.10] Ah...
+[  892.20-  896.00] I am loving you.
+[  898.10-  899.50] And cut!
+[  899.60-  901.50] All right, you guys can fix that in post, okay?
+[  901.60-  903.50] That's a wrap. Let's pack it up.
+[  903.60-  905.10] Okay, in here. And here.
+[  905.20-  907.10] Okay, next time, here. And again, here.
+[  907.20-  910.50] Patrick, there's something weird about these frozen Krabby Patties.
+[  914.00-  916.54] Looks like you've been hitting the patties pretty hard there.
+[  916.66-  918.16] Speak for yourself!
+[  918.80-  920.00] Oh, nothing's been the same
+[  920.14-  922.00] since those frozen patties came out.
+[  922.14-  924.08] I miss the old Krusty Krab.
+[  924.20-  925.58] I miss Patrick.
+[  925.70-  926.78] Oh!
+[  926.90-  928.24] Come on, Mr. Star,
+[  928.38-  930.64] you've got an 11 o'clock eyeball waxing.
+[  931.34-  934.92] Hmm... see you later, SpongeBob.
+[  935.68-  937.38] Oh...
+[  937.38-  939.38] Ahh!
+[  947.38-  950.38] Finally, now is my chance to strike!
+[  950.38-  953.38] Welcome to the original, Ponzi.
+[  954.38-  956.38] Curses! Boiled again!
+[  956.38-  958.38] Curses! Boiled again!
+[  958.38-  960.38] Never happened.
+[  962.38-  964.38] Now to make my escape!
+[  964.38-  969.72] Ha, ha, ha, ha, ha, ha, ha, ha, ha, ha, ha, ha, ha, ha, ha, ha, ha.
+[  969.82-  972.12] Aren't you gonna try and stop me?
+[  972.22-  973.92] That'll be $1.99, please.
+[  974.02-  975.62] What do you mean, $1.99?
+[  975.72-  977.26] You're not gonna step on me?
+[  977.36-  979.30] I've got the secret formula, you know.
+[  979.40-  981.56] Anyone can have a secret formula.
+[  981.66-  983.50] We sell them in the gift shop.
+[  985.60-  987.20] See, they're all just fakes.
+[  987.30-  989.10] Everything here is a fake.
+[  989.20-  990.68] Ah, forget it.
+[  990.78-  992.58] What's the world coming to?
+[  992.58-  995.08] All right, just give me one frozen Krabby Patty to go.
+[  995.58-  996.58] Ah!
+[  998.58- 1001.08] Ha-ha! Yes! You fools!
+[ 1001.08- 1003.58] Shouldn't we chase after him? He didn't pay.
+[ 1003.58- 1005.08] Oh, what's the point?
+[ 1005.08- 1008.08] These frozen Krabby Patties have ruined my life, Squidward,
+[ 1008.08- 1010.08] and it was all my idea!
+[ 1010.08- 1012.58] Who am I to fight the future?
+[ 1013.08- 1014.58] Ah...
+[ 1018.08- 1021.08] Ah...
+[ 1021.08- 1025.16] Ah, sand? It tastes like sand. Not good sand, either.
+[ 1025.24- 1028.92] Of course it does. What do you think Krabs uses as filler?
+[ 1029.00- 1033.08] Krabby Patties aren't made with sand. They're made with love.
+[ 1034.16- 1035.16] Yuck!
+[ 1043.50- 1044.38] Whoo!
+[ 1044.46- 1049.50] I am going to show the world what a fresh, not frozen Krabby Patty tastes like.
+[ 1049.50- 1052.46] And the first one is for my best friend Patrick.
+[ 1059.76- 1060.76] No.
+[ 1060.84- 1061.76] I can't.
+[ 1061.84- 1062.98] Just sign it.
+[ 1063.06- 1064.56] Patrick, baby, sweetheart,
+[ 1064.64- 1066.64] have you thought about that feature film I pitched?
+[ 1070.90- 1073.40] That's it! I can't take it anymore!
+[ 1073.48- 1075.36] Everybody out!
+[ 1075.44- 1076.90] Oh!
+[ 1079.50- 1082.66] I wish things could go back to the way they were.
+[ 1083.96- 1085.16] Hmm...
+[ 1086.16- 1089.96] I just want to be able to share one pair of pants with my best friend
+[ 1090.04- 1092.46] without it being in the papers!
+[ 1092.54- 1096.68] Freshly grilled Krabby Patty, you and I are going to save the world!
+[ 1096.76- 1098.60] And save a friendship.
+[ 1099.06- 1100.76] Patrick!
+[ 1100.84- 1103.18] SpongeBob!
+[ 1103.26- 1106.82] Patrick, the frozen bodies are made with sand!
+[ 1106.90- 1108.90] SpongeBob!
+[ 1108.90- 1109.90] What?
+[ 1111.10- 1115.28] How dare the frozen prawny patties are made with sword!
+[ 1115.36- 1118.82] I thought they tasted familiar!
+[ 1118.90- 1120.24] Whoa!
+[ 1120.32- 1121.82] Uh, SpongeBob?
+[ 1122.90- 1124.20] Ahh!
+[ 1125.08- 1126.00] Missed you.
+[ 1126.08- 1127.42] I missed you too.
+[ 1127.50- 1130.50] I got something for you. From one friend to another.
+[ 1130.58- 1133.88] No, no! I don't want to eat another one of those things!
+[ 1133.96- 1134.96] Ugh!
+[ 1138.90- 1142.90] Now, that's a real Krabby Patty.
+[ 1142.90- 1146.90] Oh, as delicious as our real friendship.
+[ 1146.90- 1148.90] Now that we saved our friendship,
+[ 1148.90- 1151.90] we have to save the reputation of the Krabby Patty.
+[ 1151.90- 1155.90] But I have to speak at a shareholders meeting tonight.
+[ 1155.90- 1158.90] How am I gonna say nice things about frozen patties?
+[ 1158.90- 1161.90] Now that I know they're filled with sand.
+[ 1163.90- 1166.90] Well, Patrick, you're just gonna have to listen to your heart
+[ 1166.90- 1175.90] Thank you, everyone, for coming to this gala event celebrating the meteoric success of
+[ 1175.90- 1178.66] Frozen Krabby Patty.
+[ 1178.66- 1183.94] In honor of this momentous occasion, we are going to premiere our 400th commercial.
+[ 1183.94- 1190.12] And here to say a few words is the face of the Frozen Krabby Patty, our own Patrick
+[ 1190.12- 1191.12] Star.
+[ 1191.12- 1192.12] Come on up, Patrick!
+[ 1192.12- 1193.12] Come on up, guys!
+[ 1193.12- 1194.12] Come on up!
+[ 1194.12- 1195.12] Come on up!
+[ 1195.12- 1196.12] Come on up!
+[ 1196.12- 1202.12] Good evening ladies, and the other ones.
+[ 1202.12- 1206.12] I know you're all excited to see the 400th commercial,
+[ 1206.12- 1209.12] but before we see it, I just want to say...
+[ 1212.12- 1213.12] ...that...
+[ 1215.12- 1220.12] ...that frozen Krabby Patties are...
+[ 1220.12- 1221.12] ...a...
+[ 1221.12- 1222.12] ...a...
+[ 1222.12- 1223.12] ...a...
+[ 1223.12- 1224.12] ...a...
+[ 1224.12- 1227.12] That was cute when you were rich.
+[ 1227.12- 1230.12] I'm out of here.
+[ 1230.12- 1232.12] And in shocking news today,
+[ 1232.12- 1235.12] it has been revealed that frozen Krabby Patties
+[ 1235.12- 1238.12] are made with sand.
+[ 1254.12- 1257.12] Well, it's gone.
+[ 1257.12- 1262.12] Everything I spent my life building is all gone.
+[ 1262.12- 1264.12] I'm ruined.
+[ 1264.12- 1266.12] Ha, ha, ha!
+[ 1266.12- 1267.12] Eh, what?
+[ 1267.12- 1270.12] Oh, that's the taste I remember.
+[ 1270.12- 1273.12] That's strange.
+[ 1273.12- 1275.12] Mr. Squidward!
+[ 1275.12- 1277.12] What is going on in here?
+[ 1277.12- 1280.12] Ah, I am animatronic Squidward.
+[ 1280.12- 1283.12] Ah, I am animatronic Squidward.
+[ 1283.12- 1285.12] I cannot answer questions.
+[ 1285.12- 1286.12] Squidward!
+[ 1286.12- 1287.12] It was SpongeBob's idea.
+[ 1287.12- 1288.12] Him and Patrick are behind this.
+[ 1288.12- 1289.12] They forced me to help.
+[ 1289.12- 1291.12] La, la, la, la, la, la.
+[ 1291.12- 1294.12] SpongeBob, did you do all this?
+[ 1294.12- 1295.12] Absolutely.
+[ 1295.12- 1297.12] Well, Patrick helped.
+[ 1297.12- 1299.12] A friend always helps.
+[ 1299.12- 1304.12] It's called frouping, and I was very frouple.
+[ 1304.12- 1308.12] But how did you get these customers to eat Krabby Patties?
+[ 1308.12- 1310.12] They know they're filled with sand.
+[ 1310.12- 1313.12] The frozen ones are, but these are made fresh.
+[ 1313.12- 1315.12] Oh! Fresh?
+[ 1315.12- 1317.12] Go on, have a bite.
+[ 1317.12- 1319.12] No, Coy.
+[ 1319.12- 1323.12] Crusty crabs, just a nibble.
+[ 1323.12- 1325.12] Mwah!
+[ 1325.12- 1327.12] Here, stop!
+[ 1327.12- 1332.12] Oh! The flavor!
+[ 1332.12- 1336.12] The sweet, greasy nectar of the gods!
+[ 1336.12- 1340.12] How much are you charging for these patties, boy-o?
+[ 1340.12- 1342.12] Nothing. We're not selling them.
+[ 1342.12- 1344.12] Yeah, we just give them away.
+[ 1344.12- 1346.12] Boo!
+[ 1346.12- 1349.12] SpongeBob, me boy! You've done a good thing here, lad.
+[ 1349.12- 1352.12] But you can use a little rope, I think.
+[ 1352.12- 1355.12] How about we partner up and I become your boss
+[ 1355.12- 1359.12] and pay you minimum wage while I work you mercilessly?
+[ 1359.12- 1360.12] What do you say?
+[ 1360.12- 1363.12] Yeah! The Krusty Krab is back in business!
+[ 1363.12- 1365.12] Great! Now get to work!
+[ 1365.12- 1365.96] Network!
+[ 1367.22- 1368.90] Ah-choo-choo-choo-choo-choo!
+[ 1368.90- 1371.90] ["Waltz of the Peace"]
+[ 1378.14- 1379.06] Hey!
+[ 1380.24- 1381.16] Watch this!
+[ 1384.38- 1385.22] Whoa!
+[ 1386.90- 1388.04] Ah-ha-ha-ha!
+[ 1388.04- 1389.28] Ha-ha-ha-ha!
+[ 1391.08- 1391.92] Ah!
+[ 1391.92- 1392.78] Hey!
+[ 1392.78- 1393.62] Hey!
+[ 1393.62- 1394.44] Hey!
+[ 1394.44- 1395.44] Hey!
+[ 1395.44- 1396.44] Aaargh!
+[ 1396.44- 1397.44] Hi-yah!
+[ 1397.44- 1398.44] Hi-yah!
+[ 1398.44- 1399.44] Hi-yah!
+[ 1399.44- 1400.44] Aaargh!
+[ 1400.44- 1401.44] Aaargh!
+[ 1401.44- 1402.44] Aaargh!
+[ 1402.44- 1403.44] Aaargh!
+[ 1403.44- 1404.44] Aaargh!
+[ 1404.44- 1405.44] Aaargh!
+[ 1405.44- 1406.44] Aaargh!
+[ 1406.44- 1407.44] Aaargh!
+[ 1407.44- 1408.44] Aargh!
+[ 1408.44- 1409.44] Aargh!
+[ 1409.44- 1410.44] Aargh!
+[ 1410.44- 1411.44] Aargh!
+[ 1411.44- 1412.44] Aargh!
+[ 1412.44- 1415.44] Isn't it a little early for autumn, Sandy?
+[ 1415.44- 1420.44] Yeah, it's only, um, June o'clock.
+[ 1420.44- 1423.44] It ain't autumn!
+[ 1423.44- 1426.94] Oh! Oh! My tree is dying!
+[ 1426.94- 1429.44] Good! We can use the wood!
+[ 1429.44- 1433.44] Patrick! Stop! I can save it! With science!
+[ 1433.44- 1435.44] Okay.
+[ 1442.44- 1444.44] Feed me!
+[ 1444.44- 1448.44] Jumping beans on a trampoline? You're starving!
+[ 1448.44- 1452.44] I gotta make you the best fertilizer known to critter kind!
+[ 1453.44- 1454.44] Whoa!
+[ 1454.44- 1455.44] Ah!
+[ 1459.44- 1460.44] Ugh!
+[ 1465.44- 1467.44] Ah, growth pills!
+[ 1473.44- 1474.44] Whoa!
+[ 1476.44- 1477.44] Hey!
+[ 1480.44- 1482.44] Nuts!
+[ 1483.44- 1486.44] Yee-haw!
+[ 1486.44- 1487.44] Uh-huh.
+[ 1487.44- 1488.44] La-la-la, uh-uh.
+[ 1488.44- 1489.44] Aww.
+[ 1489.44- 1492.44] I hope this is the pick-me-up you needed, old girl.
+[ 1492.44- 1494.44] Ah!
+[ 1494.44- 1496.44] Well, kiss my grits!
+[ 1496.44- 1499.44] This here is the biggest acorn I ever did see!
+[ 1499.44- 1500.44] Ah!
+[ 1500.44- 1501.44] Ah!
+[ 1501.44- 1502.44] Ah!
+[ 1502.44- 1503.44] Ah!
+[ 1503.44- 1504.44] Ah!
+[ 1504.44- 1505.44] Ah!
+[ 1505.44- 1506.44] Ah!
+[ 1506.44- 1507.44] Ah!
+[ 1507.44- 1508.44] Ah!
+[ 1508.44- 1509.44] Ah!
+[ 1509.44- 1510.44] Ah!
+[ 1510.44- 1511.44] Ah!
+[ 1511.44- 1515.44] And so are those!
+[ 1515.44- 1517.44] I better stop storing these for winter!
+[ 1519.44- 1523.44] I right need an alternate star solution.
+[ 1529.44- 1530.44] Phew!
+[ 1532.44- 1533.44] Uh...
+[ 1536.44- 1537.44] Hi there.
+[ 1537.44- 1540.44] SpongeBob, could you swing my life life?
+[ 1541.44- 1546.28] I love squirreling away nuts, but this is just too much.
+[ 1546.40- 1550.78] I'd say you've certainly got a real nut mare on your hands.
+[ 1551.28- 1554.62] Just don't be somewhere. I'm gonna put more under my bed.
+[ 1554.74- 1556.24] Yes, ma'am.
+[ 1560.28- 1561.28] Ah.
+[ 1561.42- 1562.58] Stop!
+[ 1563.26- 1564.42] Whoa, who are you?
+[ 1564.56- 1567.22] I am the spirit guide of the Shaman people.
+[ 1567.76- 1569.92] I am a Shaman.
+[ 1569.92- 1572.42] Oh, hey there, Shaman. My name is SpongeBob.
+[ 1572.56- 1575.92] Why do you dump your nuts on my people's land, SpongeBob?
+[ 1576.06- 1578.02] Oh, they're not mine. They're my friend Sandy's.
+[ 1578.16- 1580.72] Allow me to give you some sage advice.
+[ 1580.86- 1583.36] You must not squander nature's bounty.
+[ 1583.50- 1585.86] Nuts are meant to be eaten.
+[ 1586.20- 1587.44] It's all in my book.
+[ 1588.94- 1590.00] Oh!
+[ 1591.44- 1593.20] Meant to be eaten, eh?
+[ 1593.34- 1596.44] Of course. The Earth provides our food,
+[ 1596.58- 1599.04] and we must care for her in the turn.
+[ 1599.04- 1601.34] It's all about balance, my friend.
+[ 1601.44- 1602.64] Look at my gut.
+[ 1604.74- 1606.98] Wow. It's coming in great.
+[ 1608.58- 1610.08] Uh, I...
+[ 1610.18- 1612.38] No. Over there!
+[ 1613.98- 1615.18] Even better.
+[ 1617.86- 1619.92] So some shaman guy told you people
+[ 1620.02- 1622.12] would want to eat my nuts, and you believe it.
+[ 1622.22- 1624.96] Uh-huh, uh-huh. Surely the shaman isn't a sham.
+[ 1625.06- 1627.36] Certainly not. I mean, certainly not.
+[ 1627.36- 1628.80] Let's see what we can hook up.
+[ 1628.94- 1630.80] Age not free. Ghosted chili.
+[ 1630.94- 1633.70] How about nutty butter? Seems easy enough to make.
+[ 1635.34- 1636.60] Ah!
+[ 1636.74- 1638.14] Ah!
+[ 1638.28- 1639.74] Ah!
+[ 1639.88- 1641.04] Ah!
+[ 1641.18- 1642.22] Ah!
+[ 1642.34- 1643.42] Ah!
+[ 1643.54- 1644.48] Ah!
+[ 1644.62- 1645.72] Ah!
+[ 1649.86- 1652.82] Woohoo! That's delicious!
+[ 1652.96- 1654.82] Mm! Wow!
+[ 1654.96- 1656.52] Patrick will want to try this.
+[ 1656.52- 1657.52] Try one!
+[ 1657.52- 1658.52] Whoa!
+[ 1658.52- 1661.52] Hey!
+[ 1661.52- 1663.52] Patrick, that nutty butter is for eating.
+[ 1663.52- 1665.52] I know!
+[ 1665.52- 1667.52] Ow!
+[ 1667.52- 1669.52] Ow!
+[ 1669.52- 1671.52] Ow!
+[ 1671.52- 1673.52] Why don't you boys take some for the road?
+[ 1673.52- 1675.52] Thanks!
+[ 1678.52- 1679.52] Huh?
+[ 1679.52- 1681.52] Can I have some more?
+[ 1681.52- 1684.52] It's hard to eat off this side of me.
+[ 1684.52- 1686.52] I...
+[ 1686.52- 1688.52] Sure, Patrick. Here's the last of it.
+[ 1688.52- 1690.52] Thanks, Sandy.
+[ 1690.52- 1694.52] There. Everything's back to normal.
+[ 1694.52- 1696.52] What in tarnation?
+[ 1696.52- 1698.52] We love nutty butter!
+[ 1698.52- 1700.52] We love nutty butter!
+[ 1700.52- 1701.52] We love nutty butter!
+[ 1701.52- 1702.52] Hey, Sandy.
+[ 1702.52- 1704.52] Patrick, what's going on here?
+[ 1704.52- 1705.52] I want more nutty butter.
+[ 1705.52- 1707.52] Who are all these people?
+[ 1707.52- 1708.52] We love nutty butter!
+[ 1708.52- 1709.52] We love nutty butter!
+[ 1709.52- 1712.52] They licked the nutty butter off my back.
+[ 1714.52- 1716.48] And now they're here for more.
+[ 1716.48- 1719.86] Aw, gosh, Patrick, I don't have enough to feed everyone.
+[ 1719.86- 1722.86] But it's the only thing my boy will eat!
+[ 1722.86- 1726.36] Guess I'll have to go to bed hungry again.
+[ 1726.36- 1728.36] Aw, I can't believe it.
+[ 1728.36- 1730.86] Well, I don't want to let anyone down.
+[ 1730.86- 1733.36] I can make some more acorns.
+[ 1733.36- 1735.16] That can make some more acorns!
+[ 1748.96- 1751.88] Ah! Ah! Ah!
+[ 1751.96- 1752.96] Ooh!
+[ 1759.04- 1761.12] Making everyone's day with my nutty butter
+[ 1761.12- 1763.42] really gives me the warm and tinglies.
+[ 1763.50- 1764.62] Uh-huh.
+[ 1764.70- 1766.88] In fact, the man's been so high,
+[ 1766.96- 1769.54] I scienced up a way to increase my production.
+[ 1772.80- 1775.88] SpongeBob here scoops acorns onto the conveyor belt,
+[ 1775.96- 1777.96] then the two take them inside,
+[ 1778.04- 1780.38] where I turn them into nutty butter!
+[ 1783.92- 1785.92] Sandy, according to the shaman's book,
+[ 1786.02- 1789.02] we shouldn't try to force Nature to give us more than she's able.
+[ 1789.02- 1791.10] Don't worry about my trees, SpongeBob.
+[ 1791.18- 1793.86] Worry about the crowd of Nutty Butter fans outside.
+[ 1793.94- 1797.36] We want Nutty Butter! We want Nutty Butter!
+[ 1797.44- 1800.28] We're gonna need a lot more acorns to feed them all.
+[ 1813.08- 1815.74] Uh-oh, Sandy's tree's not looking so good.
+[ 1815.84- 1817.84] I don't think it can take much more of this, Patrick.
+[ 1817.84- 1821.74] Oh, it's like Sandy said, something, something,
+[ 1821.84- 1823.24] something science.
+[ 1823.34- 1826.34] And who are we to argue with science?
+[ 1826.44- 1828.94] Yup, yup, yup, yup.
+[ 1831.04- 1832.84] Oh, oh, oh, oh!
+[ 1832.94- 1835.04] Oh, no, the nut stopped!
+[ 1835.14- 1836.84] Hold on, I got this!
+[ 1836.94- 1838.34] Oh, oh!
+[ 1839.44- 1841.34] Ah!
+[ 1843.04- 1844.54] Ah!
+[ 1844.64- 1847.04] Oh, no! Patrick, we have to do something!
+[ 1847.04- 1849.54] Sandy'll never forgive us if we ruin her tree.
+[ 1849.68- 1852.88] Then I'll never forgive her if she runs out of nutty butter!
+[ 1853.02- 1856.08] Oh, oh, oh, oh, oh, oh, oh, oh, oh!
+[ 1856.22- 1857.96] Um...
+[ 1858.08- 1861.32] Ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah!
+[ 1861.46- 1864.20] Please, please, no pushing.
+[ 1864.32- 1868.16] I'll make more. Remember, Sandy's the squirrel.
+[ 1868.30- 1869.96] You can count on...
+[ 1870.10- 1872.26] Mmm!
+[ 1872.40- 1873.50] Oh, no!
+[ 1873.50- 1876.96] What in the Sam Hill's going on around here?
+[ 1877.10- 1878.46] The tree got real sick.
+[ 1878.60- 1880.80] Don't worry, I made more nutty butter
+[ 1880.94- 1882.50] with the rest of the nuts.
+[ 1882.64- 1885.30] You used all the nuts? Jumping, Jiminy!
+[ 1885.44- 1887.18] Time for another dose of fertilizer!
+[ 1887.30- 1889.74] Sally, wait! I don't think that's what your tree needs.
+[ 1889.88- 1891.44] The boy is right!
+[ 1891.58- 1893.22] Why do you hurt your tree?
+[ 1893.34- 1894.88] A tree would never hurt you.
+[ 1895.02- 1897.18] Ouch! Thanks, splinters!
+[ 1898.28- 1899.32] Charming?
+[ 1899.46- 1901.32] Wait, you're the one who said
+[ 1901.46- 1903.16] I should feed my nuts to the people?
+[ 1903.16- 1907.06] Indeed, but to feed so many from a single tree,
+[ 1907.16- 1909.46] let me share with you a story.
+[ 1909.56- 1912.84] Long ago, before fish walked the seas,
+[ 1912.94- 1915.54] they lived in the sky one sun.
+[ 1915.64- 1916.94] Baa!
+[ 1917.04- 1918.38] One star.
+[ 1918.48- 1919.48] Hello.
+[ 1919.58- 1920.68] And one moon.
+[ 1920.78- 1921.78] What the...
+[ 1921.88- 1925.18] During the day, the star would play with the sun.
+[ 1925.28- 1927.88] At night, the star would play with the moon.
+[ 1927.98- 1930.76] Get away from me!
+[ 1930.76- 1933.80] Well, the star did not want to let his friends down,
+[ 1933.88- 1937.30] but he alone could not keep up with both the sun and the moon.
+[ 1940.60- 1942.60] Finally, some peace.
+[ 1942.68- 1945.36] That is when the star had an idea.
+[ 1950.44- 1952.24] There goes the neighborhood.
+[ 1952.32- 1954.32] By creating many copies,
+[ 1954.40- 1960.16] the star was able to keep the sun and moon happy without wearing himself out.
+[ 1960.16- 1963.26] Do you understand why I tell you this tale?
+[ 1965.10- 1966.70] Hello? Wake up!
+[ 1966.80- 1969.30] I didn't know there was gonna be a test!
+[ 1969.40- 1971.90] Oh, I got so wrapped up in not letting anyone down
+[ 1972.00- 1975.50] that I asked too much of my tree and my friends.
+[ 1975.60- 1977.48] Perhaps with many trees,
+[ 1977.58- 1979.78] you could continue serving your community
+[ 1979.88- 1982.44] in a natural and sustainable manner.
+[ 1983.72- 1985.98] I mean, pretty much anything is better than this mess.
+[ 1986.08- 1987.08] Yeesh!
+[ 1987.08- 1990.62] Thanks, Shammy, but I'm a one-tree kind of squirrel.
+[ 1990.70- 1993.04] I'm gonna do what I should have done in the first place.
+[ 1993.12- 1997.04] Order the old girl some nutritious new dirt from Texas.
+[ 2001.60- 2003.56] Well, my work here is done.
+[ 2003.64- 2005.84] It's time I return to my people.
+[ 2011.48- 2013.68] Let me offer some sage advice.
+[ 2013.76- 2016.36] You must listen to the earth and the stars
+[ 2016.36- 2018.36] For only they can guide you.
+[ 2018.36- 2020.36] To my stop at the corner of Olive and Victory.
+[ 2020.36- 2023.36] Sir, stand behind the white line, please.
+[ 2023.36- 2026.36] Typical. It never ends!
+[ 2038.36- 2041.36] Ta-da-dee-doo, ta-da-dee-dee-doo.
+[ 2041.36- 2042.36] Oh!
+[ 2042.36- 2044.36] And how is your meal today, ma'am?
+[ 2044.36- 2045.82] Oh, delicious.
+[ 2045.96- 2050.16] I wish I could tell everyone how great my meal was.
+[ 2050.30- 2053.16] Hey, you're more than welcome to go to each table
+[ 2053.30- 2055.96] and tell them about your satisfactory experience.
+[ 2056.10- 2058.10] I don't really have time to do that.
+[ 2058.24- 2060.80] Perhaps I will mention it in my will.
+[ 2060.94- 2062.40] Well, if that's the way you want it.
+[ 2062.54- 2064.20] Wait! I have an idea!
+[ 2064.34- 2067.34] Shh, shh, shh, shh, shh, shh, shh, shh, shh, shh!
+[ 2067.48- 2069.74] Hold on a second, that's me corkboard!
+[ 2069.88- 2072.82] It's for all me... memos.
+[ 2074.36- 2079.66] Mr. Krabs, think of it now as a bulletin board for the community!
+[ 2079.74- 2083.16] A place where a yearning populace can express themselves freely.
+[ 2091.96- 2094.46] My Krusty Krab meal was delicious.
+[ 2094.54- 2096.46] I cannot recommend it enough.
+[ 2096.54- 2099.96] Well, I was just going to loiter, but now I think I'll get a Krabby pad.

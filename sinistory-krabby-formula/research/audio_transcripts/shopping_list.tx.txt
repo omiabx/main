@@ -1,0 +1,222 @@
+[ 9900.00- 9903.00] I'll get it. Hello.
+[ 9903.00- 9905.00] Where's me, Musty?
+[ 9913.00- 9916.00] Your mustard is coming right up.
+[ 9916.00- 9919.00] Wait! Now!
+[ 9930.00- 9932.00] Well, now, Ralley's.
+[ 9937.00- 9938.00] Hmm. Mm-hmm.
+[ 9938.00- 9939.00] Mm-hmm.
+[ 9939.00- 9940.00] Mm-hmm.
+[ 9940.00- 9941.00] Mm-hmm.
+[ 9941.00- 9942.00] Mm-hmm.
+[ 9942.00- 9943.00] Mm-hmm.
+[ 9943.00- 9944.00] Mm-hmm.
+[ 9944.00- 9945.00] All right.
+[ 9945.00- 9946.00] Take this, boyo.
+[ 9946.00- 9948.00] And study very carefully.
+[ 9948.00- 9949.00] Mm-hmm.
+[ 9949.00- 9950.00] Mm-hmm.
+[ 9950.00- 9951.00] Mm-hmm.
+[ 9951.00- 9952.00] Mm-hmm.
+[ 9952.00- 9953.00] Mm-hmm.
+[ 9953.00- 9954.00] Mm-hmm.
+[ 9954.00- 9955.00] Mm-hmm.
+[ 9955.00- 9956.00] Mm-hmm.
+[ 9956.00- 9957.00] Mm-hmm.
+[ 9957.00- 9958.00] Mm-hmm.
+[ 9958.00- 9960.20] to be very carefully.
+[ 9960.28- 9962.42] Right, oh, Mr. Krabs.
+[ 9964.08- 9965.50] Not that side.
+[ 9965.70- 9968.08] Oh, a shopping list?
+[ 9968.16- 9970.00] We're running low on secret ingredients.
+[ 9970.08- 9972.12] I need you to go shopping.
+[ 9972.30- 9974.76] But be careful not to lose the list.
+[ 9975.00- 9977.76] If you know who gets his hands on it,
+[ 9977.84- 9980.34] he'll know what goes into the Krabby Patty.
+[ 9980.54- 9982.34] You know where that leads.
+[ 9982.54- 9985.88] Total apocalypse!
+[ 9985.88- 9993.88] More like fun-pocalypse, I'll just follow that yellow nitwit and the secret ingredients will be mine!
+[ 9993.88- 9994.88] Mine!
+[10002.88-10006.88] Shopping's free, that's for me A list of goodies from the sea
+[10006.88-10009.88] Shopping's free, that's for me A list of goodies from the sea
+[10009.88-10013.88] Shopping's free, that's for me A list of goodies from the sea
+[10013.88-10014.78] Yeah?
+[10020.48-10022.08] Dun dun dun.
+[10022.16-10023.38] Dun dun ding.
+[10023.68-10026.02] nickel Ben doo doo doo doo.
+[10026.12-10027.86] Hee hee hee.
+[10029.38-10030.20] Uh!
+[10030.28-10032.42] Hee hee hee hee hee hee.
+[10033.06-10034.40] Aaah!
+[10038.48-10039.70] Aaaah!
+[10041.30-10042.50] Aaah!
+[10042.58-10043.84] Ooh!
+[10043.88-10047.38] Ow, ow, ow, ow, ow!
+[10047.88-10050.88] Wow, the stuff on this shopping list is pretty exotic.
+[10050.88-10052.88] I'm not gonna find any of this at Bargain Mart.
+[10055.88-10057.38] What you got there, SpongeBob?
+[10057.88-10058.88] Hold on.
+[10060.38-10062.38] Something super secret.
+[10062.88-10063.88] Oh?
+[10063.88-10066.88] Yeah, I guess you'd wanna keep this secret.
+[10068.38-10069.88] Not that side.
+[10069.88-10071.38] Holy moly!
+[10071.38-10074.14] You're gonna have to go to Tarnation and Bath to get all these things.
+[10074.22-10075.38] Oh, what'll I do?
+[10075.46-10078.84] Eh, no worries. I just souped up old Matilda here.
+[10083.44-10084.68] I think she likes ya.
+[10097.44-10100.66] Sandy, does it seem a little dry in here?
+[10101.38-10105.38] Huh? Oh, possum pins! How could I forget?
+[10113.38-10117.38] Ah, thanks. Buckle up!
+[10131.38-10133.38] Whew!
+[10133.38-10135.38] Ahh!
+[10139.38-10144.38] The first item on Mr. Krabs list is... hair from a yeti crab?
+[10144.38-10149.38] Well, that hairy hermit dwells right here on this mountain top.
+[10151.38-10153.38] Look, there he is!
+[10161.38-10165.38] He lives alone! He'll never know what's gone!
+[10165.38-10169.38] Krabs puts yeti hair in the Krabby Patties?
+[10169.38-10171.38] Eww!
+[10171.38-10173.38] Why didn't I think of that?
+[10173.38-10175.38] Eww!
+[10177.38-10179.38] Ah!
+[10179.38-10181.38] Ha ha!
+[10181.38-10183.38] Yeah!
+[10183.38-10185.38] Hee hee hee hee hee!
+[10185.38-10187.38] Ah!
+[10187.38-10189.38] Ah!
+[10189.38-10190.38] Ahh!
+[10191.38-10192.38] Ow!
+[10194.38-10195.38] Uh-oh!
+[10196.38-10199.38] Ouch! Ouch! Ouch! Oh, wow! Hey!
+[10202.38-10206.38] Could have been worse. Could have been a ten gallon hat.
+[10208.38-10212.38] The next item is milk from a giant fangtooth fish.
+[10212.38-10216.38] The deep ocean floor is the only place it inhabits.
+[10216.38-10218.38] Keep an eye out.
+[10218.38-10232.92] I found it what are we milk it we'll have to distract her first
+[10232.92-10234.92] Deploy, kiddo!
+[10242.92-10244.92] Ah!
+[10245.92-10246.92] No!
+[10246.92-10248.92] Is one otter better than an otter otter?
+[10248.92-10250.92] We'll just have to milk all!
+[10256.92-10258.92] Whoa!
+[10262.92-10264.42] Good girl.
+[10264.42-10265.68] Aah!
+[10265.68-10267.02] Aah!
+[10267.02-10268.02] Nelly!
+[10268.02-10271.02] Good girl!
+[10271.02-10272.02] Aah!
+[10272.02-10273.02] Aah!
+[10273.02-10274.02] Aah!
+[10274.02-10275.02] Aah!
+[10275.02-10276.02] Aah!
+[10276.02-10277.02] Aah!
+[10277.02-10278.02] Hee hee hee hee hee!
+[10278.02-10279.02] Hee hee hee hee!
+[10279.02-10280.02] Aah!
+[10280.02-10281.02] Aah!
+[10281.02-10282.02] Aah!
+[10282.02-10283.02] Aah!
+[10283.02-10284.02] Aah!
+[10284.02-10287.02] Don't you run dry on me, baby!
+[10287.02-10288.02] Aah!
+[10288.02-10289.02] Come on!
+[10289.02-10290.02] Low already!
+[10290.02-10291.02] Aah!
+[10291.02-10297.10] Uh, nice, busy, busy, I don't suppose you like jump-sicles.
+[10297.20-10299.74] Ahh!
+[10299.84-10301.10] Ahh!
+[10301.20-10302.60] Ahh!
+[10304.70-10308.08] Yeah! Thanks for the fish milk, Ugly!
+[10308.18-10310.04] Ha ha ha ha ha ha!
+[10310.14-10314.68] You're not Ugly, darling. You've got character.
+[10314.78-10316.08] Ahh!
+[10316.18-10317.82] Ha ha ha ha!
+[10317.92-10320.16] Ah, shrimp.
+[10320.16-10323.16] Guess I'll have to take the long walk to the back exit.
+[10324.96-10327.16] SpongeBob, what are we doing here?
+[10327.26-10330.46] The Flying Dutchman's about as welcoming as an outhouse breeze.
+[10330.56-10331.56] It's on the list.
+[10332.36-10333.76] See? Ghost dandruff.
+[10333.86-10334.86] Yeah!
+[10337.96-10343.06] With my face, I can say anything and make it sound scary.
+[10344.66-10348.86] One more skinny pumpkin latte with soy milk, please.
+[10350.16-10363.72] 40% chance of rain tonight as we head into the weekend.
+[10363.72-10367.22] B-A-R-H-A-H-A-K!
+[10367.72-10369.22] H-H-H-H-H-A-A-H-A-H!
+[10369.22-10371.96] H-H-A-R-O-H-A-H-H!
+[10371.96-10373.22] Huh? Huh?
+[10373.22-10374.22] Huh?
+[10374.22-10375.72] B-A-H-A-H-U-H!
+[10375.72-10377.72] H-H-H-U-H!
+[10377.72-10379.72] B-A-H-H!
+[10379.72-10381.72] B-A-H-H-H!
+[10381.72-10383.32] H-H-H-H-H-H...
+[10383.32-10385.72] H-H-H-H-H-H!
+[10385.72-10386.72] Skit!
+[10386.72-10387.72] Ow!
+[10387.72-10388.72] W-W-W-W-W-W!
+[10388.72-10391.92] How dare you steal my camera!
+[10391.92-10396.46] I've been drying me's scalp for centuries in order to achieve
+[10396.56-10400.26] the perfect dermatitis decrease.
+[10401.34-10403.68] Maybe some skull and shoulders would help?
+[10404.10-10406.10] Ahh!
+[10408.18-10409.68] Ahh!
+[10413.90-10415.56] Well, we got everything on the list.
+[10415.64-10419.06] Huh? Oh, Mr. Krabs will be so proud of me.
+[10419.06-10422.50] I hope so because that's the craziest group of ingredients I ever...
+[10422.60-10423.66] Whoa!
+[10423.76-10425.50] Whoa!
+[10425.60-10427.10] Oh, you're the one who...
+[10427.20-10428.54] Whoa!
+[10428.64-10432.70] There was one more thing I needed to get on my shopping list.
+[10432.80-10434.20] Everything!
+[10434.30-10437.18] Heh-heh! Thanks for doing it for me!
+[10437.28-10438.94] So long, chumps!
+[10439.04-10441.54] Whoa!
+[10441.64-10442.88] Yeah!
+[10442.98-10444.58] Whoo-hoo-hoo!
+[10444.68-10445.78] At last!
+[10445.88-10448.88] The Krabby Patty's secret ingredients are in...
+[10448.88-10450.42] It's my hand!
+[10450.50-10452.46] Yeah!
+[10453.72-10455.96] Aw, my ingredient!
+[10456.06-10458.26] To my submarine!
+[10460.02-10461.72] My hand!
+[10461.80-10462.80] Gah!
+[10462.90-10463.98] Later.
+[10468.82-10470.48] Thanks for the wig.
+[10471.56-10472.56] No problem.
+[10474.06-10475.32] It'll grow back.
+[10475.98-10477.90] And you even had enough to cover his buns.
+[10478.88-10487.88] Oh, Mr. Krabs, I got all the secret ingredients on your list but Plankton stole them all!
+[10487.88-10490.88] I made the apocalypse!
+[10490.88-10491.88] Ah ha ha ha!
+[10491.88-10492.88] Everyone!
+[10492.88-10494.88] Oh, I don't know about that.
+[10494.88-10498.88] Now, sir, you didn't make the apocalypse.
+[10498.88-10504.88] I couldn't afford to have Plankton following me while I was getting the real ingredients at the bargain mart, could I?
+[10504.88-10506.88] Whoa!
+[10506.88-10511.22] I tell you, my list was a fake, so no apocalypse?
+[10511.34-10513.04] No apocalypse!
+[10513.18-10514.84] I saved the world!
+[10514.98-10519.18] No! No! Apocalypse! No! Apocalypse!
+[10519.32-10522.38] No! Apocalypse! No! Apocalypse!
+[10522.52-10523.98] It's not go too far.
+[10524.12-10527.12] You mean you sent my best friend
+[10527.26-10528.82] on a dangerous wild goose chase
+[10528.96-10530.72] just so you could go shopping?
+[10531.36-10533.66] Excuse us, SpongeBob?
+[10534.30-10535.90] This is for my tail.
+[10535.90-10537.90] Hey!
+[10537.90-10539.90] This is for almost getting us killed!
+[10539.90-10541.90] Hey!
+[10543.90-10547.90] And this is for my son, the Rima Tilda!
+[10556.90-10559.90] I guess I had that coming.
+[10560.90-10562.90] Can you believe it, Karen?
+[10562.90-10567.24] After all these years, the secret ingredients are finally here!
+[10567.32-10571.04] And the final ingredient, ghost dandruff!
+[10571.12-10573.54] I wouldn't add that last one.
+[10573.62-10574.62] Yeah!
+[10575.84-10578.54] I can't wait to see the look on Krabs' face!
+[10579.54-10582.04] Ow!
+[10583.62-10584.80] Krabs?
+[10584.88-10585.88] Crankton?
