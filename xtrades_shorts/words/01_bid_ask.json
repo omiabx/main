@@ -1,0 +1,979 @@
+{
+"words": {
+"words": [
+{
+"text": "Bid",
+"type": "word",
+"start": 0.0,
+"end": 0.267
+},
+{
+"text": "and",
+"type": "word",
+"start": 0.32,
+"end": 0.533
+},
+{
+"text": "ask",
+"type": "word",
+"start": 0.56,
+"end": 1.067
+},
+{
+"text": "are",
+"type": "word",
+"start": 1.2,
+"end": 1.333
+},
+{
+"text": "the",
+"type": "word",
+"start": 1.36,
+"end": 1.493
+},
+{
+"text": "two",
+"type": "word",
+"start": 1.52,
+"end": 1.707
+},
+{
+"text": "prices",
+"type": "word",
+"start": 1.76,
+"end": 2.24
+},
+{
+"text": "on",
+"type": "word",
+"start": 2.32,
+"end": 2.56
+},
+{
+"text": "every",
+"type": "word",
+"start": 2.64,
+"end": 2.88
+},
+{
+"text": "stock,",
+"type": "word",
+"start": 2.96,
+"end": 3.68
+},
+{
+"text": "and",
+"type": "word",
+"start": 3.72,
+"end": 3.76
+},
+{
+"text": "the",
+"type": "word",
+"start": 3.8,
+"end": 3.84
+},
+{
+"text": "gap",
+"type": "word",
+"start": 3.92,
+"end": 4.16
+},
+{
+"text": "between",
+"type": "word",
+"start": 4.36,
+"end": 4.56
+},
+{
+"text": "them",
+"type": "word",
+"start": 4.64,
+"end": 4.88
+},
+{
+"text": "costs",
+"type": "word",
+"start": 5.08,
+"end": 5.32
+},
+{
+"text": "you",
+"type": "word",
+"start": 5.36,
+"end": 5.52
+},
+{
+"text": "money",
+"type": "word",
+"start": 5.68,
+"end": 5.84
+},
+{
+"text": "the",
+"type": "word",
+"start": 5.92,
+"end": 6.08
+},
+{
+"text": "second",
+"type": "word",
+"start": 6.16,
+"end": 6.48
+},
+{
+"text": "you",
+"type": "word",
+"start": 6.56,
+"end": 6.64
+},
+{
+"text": "buy.",
+"type": "word",
+"start": 6.84,
+"end": 7.6
+},
+{
+"text": "The",
+"type": "word",
+"start": 7.68,
+"end": 7.76
+},
+{
+"text": "bid",
+"type": "word",
+"start": 7.84,
+"end": 8.16
+},
+{
+"text": "is",
+"type": "word",
+"start": 8.24,
+"end": 8.32
+},
+{
+"text": "the",
+"type": "word",
+"start": 8.4,
+"end": 8.56
+},
+{
+"text": "highest",
+"type": "word",
+"start": 8.72,
+"end": 8.88
+},
+{
+"text": "price",
+"type": "word",
+"start": 8.96,
+"end": 9.2
+},
+{
+"text": "a",
+"type": "word",
+"start": 9.28,
+"end": 9.36
+},
+{
+"text": "buyer",
+"type": "word",
+"start": 9.52,
+"end": 9.68
+},
+{
+"text": "will",
+"type": "word",
+"start": 9.76,
+"end": 9.84
+},
+{
+"text": "pay",
+"type": "word",
+"start": 10.04,
+"end": 10.24
+},
+{
+"text": "right",
+"type": "word",
+"start": 10.36,
+"end": 10.48
+},
+{
+"text": "now.",
+"type": "word",
+"start": 10.56,
+"end": 11.28
+},
+{
+"text": "The",
+"type": "word",
+"start": 11.36,
+"end": 11.44
+},
+{
+"text": "ask",
+"type": "word",
+"start": 11.52,
+"end": 11.92
+},
+{
+"text": "is",
+"type": "word",
+"start": 12.0,
+"end": 12.08
+},
+{
+"text": "the",
+"type": "word",
+"start": 12.16,
+"end": 12.32
+},
+{
+"text": "lowest",
+"type": "word",
+"start": 12.52,
+"end": 12.72
+},
+{
+"text": "price",
+"type": "word",
+"start": 12.88,
+"end": 13.04
+},
+{
+"text": "a",
+"type": "word",
+"start": 13.12,
+"end": 13.2
+},
+{
+"text": "seller",
+"type": "word",
+"start": 13.32,
+"end": 13.44
+},
+{
+"text": "will",
+"type": "word",
+"start": 13.52,
+"end": 13.6
+},
+{
+"text": "take.",
+"type": "word",
+"start": 13.68,
+"end": 14.56
+},
+{
+"text": "Say",
+"type": "word",
+"start": 14.64,
+"end": 14.72
+},
+{
+"text": "a",
+"type": "word",
+"start": 14.8,
+"end": 14.88
+},
+{
+"text": "small",
+"type": "word",
+"start": 14.96,
+"end": 15.2
+},
+{
+"text": "stock",
+"type": "word",
+"start": 15.28,
+"end": 15.6
+},
+{
+"text": "shows",
+"type": "word",
+"start": 15.72,
+"end": 15.84
+},
+{
+"text": "a",
+"type": "word",
+"start": 15.88,
+"end": 15.92
+},
+{
+"text": "bid",
+"type": "word",
+"start": 16.0,
+"end": 16.16
+},
+{
+"text": "of",
+"type": "word",
+"start": 16.28,
+"end": 16.4
+},
+{
+"text": "$9.50",
+"type": "word",
+"start": 16.48,
+"end": 17.04
+},
+{
+"text": "and",
+"type": "word",
+"start": 17.12,
+"end": 17.2
+},
+{
+"text": "an",
+"type": "word",
+"start": 17.24,
+"end": 18.147
+},
+{
+"text": "ask",
+"type": "word",
+"start": 18.28,
+"end": 18.8
+},
+{
+"text": "of",
+"type": "word",
+"start": 18.88,
+"end": 18.96
+},
+{
+"text": "$10.",
+"type": "word",
+"start": 19.04,
+"end": 20.12
+},
+{
+"text": "You",
+"type": "word",
+"start": 20.16,
+"end": 20.24
+},
+{
+"text": "buy",
+"type": "word",
+"start": 20.32,
+"end": 20.56
+},
+{
+"text": "100",
+"type": "word",
+"start": 20.64,
+"end": 20.8
+},
+{
+"text": "shares",
+"type": "word",
+"start": 20.907,
+"end": 21.6
+},
+{
+"text": "and",
+"type": "word",
+"start": 21.64,
+"end": 21.68
+},
+{
+"text": "you",
+"type": "word",
+"start": 21.76,
+"end": 21.84
+},
+{
+"text": "pay",
+"type": "word",
+"start": 21.96,
+"end": 22.08
+},
+{
+"text": "the",
+"type": "word",
+"start": 22.16,
+"end": 22.24
+},
+{
+"text": "ask,",
+"type": "word",
+"start": 22.32,
+"end": 23.067
+},
+{
+"text": "so",
+"type": "word",
+"start": 23.173,
+"end": 23.28
+},
+{
+"text": "that's",
+"type": "word",
+"start": 23.36,
+"end": 23.6
+},
+{
+"text": "$1,000.",
+"type": "word",
+"start": 23.68,
+"end": 25.173
+},
+{
+"text": "If",
+"type": "word",
+"start": 25.227,
+"end": 25.28
+},
+{
+"text": "you",
+"type": "word",
+"start": 25.36,
+"end": 25.44
+},
+{
+"text": "sell",
+"type": "word",
+"start": 25.52,
+"end": 25.84
+},
+{
+"text": "one",
+"type": "word",
+"start": 25.92,
+"end": 26.08
+},
+{
+"text": "second",
+"type": "word",
+"start": 26.16,
+"end": 26.48
+},
+{
+"text": "later,",
+"type": "word",
+"start": 26.76,
+"end": 27.08
+},
+{
+"text": "you",
+"type": "word",
+"start": 27.12,
+"end": 27.2
+},
+{
+"text": "get",
+"type": "word",
+"start": 27.28,
+"end": 27.36
+},
+{
+"text": "the",
+"type": "word",
+"start": 27.44,
+"end": 27.52
+},
+{
+"text": "bid,",
+"type": "word",
+"start": 27.8,
+"end": 28.133
+},
+{
+"text": "which",
+"type": "word",
+"start": 28.187,
+"end": 28.24
+},
+{
+"text": "is",
+"type": "word",
+"start": 28.28,
+"end": 28.32
+},
+{
+"text": "only",
+"type": "word",
+"start": 28.4,
+"end": 28.64
+},
+{
+"text": "$950.",
+"type": "word",
+"start": 28.76,
+"end": 30.52
+},
+{
+"text": "You",
+"type": "word",
+"start": 30.56,
+"end": 30.64
+},
+{
+"text": "just",
+"type": "word",
+"start": 30.72,
+"end": 30.96
+},
+{
+"text": "lost",
+"type": "word",
+"start": 31.16,
+"end": 31.36
+},
+{
+"text": "$50,",
+"type": "word",
+"start": 31.44,
+"end": 32.507
+},
+{
+"text": "and",
+"type": "word",
+"start": 32.533,
+"end": 32.56
+},
+{
+"text": "the",
+"type": "word",
+"start": 32.64,
+"end": 32.72
+},
+{
+"text": "price",
+"type": "word",
+"start": 32.84,
+"end": 32.96
+},
+{
+"text": "on",
+"type": "word",
+"start": 33.04,
+"end": 33.12
+},
+{
+"text": "the",
+"type": "word",
+"start": 33.2,
+"end": 33.28
+},
+{
+"text": "chart",
+"type": "word",
+"start": 33.52,
+"end": 33.76
+},
+{
+"text": "never",
+"type": "word",
+"start": 33.84,
+"end": 34.16
+},
+{
+"text": "moved.",
+"type": "word",
+"start": 34.64,
+"end": 35.16
+},
+{
+"text": "That",
+"type": "word",
+"start": 35.2,
+"end": 35.44
+},
+{
+"text": "gap",
+"type": "word",
+"start": 35.64,
+"end": 35.84
+},
+{
+"text": "is",
+"type": "word",
+"start": 35.92,
+"end": 36.0
+},
+{
+"text": "called",
+"type": "word",
+"start": 36.08,
+"end": 36.24
+},
+{
+"text": "the",
+"type": "word",
+"start": 36.32,
+"end": 36.48
+},
+{
+"text": "spread.",
+"type": "word",
+"start": 36.96,
+"end": 37.52
+},
+{
+"text": "Stocks",
+"type": "word",
+"start": 37.6,
+"end": 37.88
+},
+{
+"text": "that",
+"type": "word",
+"start": 37.92,
+"end": 38.08
+},
+{
+"text": "trade",
+"type": "word",
+"start": 38.2,
+"end": 38.32
+},
+{
+"text": "a",
+"type": "word",
+"start": 38.36,
+"end": 38.4
+},
+{
+"text": "lot",
+"type": "word",
+"start": 38.48,
+"end": 38.8
+},
+{
+"text": "have",
+"type": "word",
+"start": 38.88,
+"end": 39.04
+},
+{
+"text": "tiny",
+"type": "word",
+"start": 39.12,
+"end": 39.44
+},
+{
+"text": "spreads,",
+"type": "word",
+"start": 39.52,
+"end": 40.32
+},
+{
+"text": "and",
+"type": "word",
+"start": 40.4,
+"end": 40.48
+},
+{
+"text": "SPY's",
+"type": "word",
+"start": 40.64,
+"end": 41.28
+},
+{
+"text": "spread",
+"type": "word",
+"start": 41.36,
+"end": 41.6
+},
+{
+"text": "is",
+"type": "word",
+"start": 41.68,
+"end": 41.84
+},
+{
+"text": "usually",
+"type": "word",
+"start": 41.92,
+"end": 42.24
+},
+{
+"text": "just",
+"type": "word",
+"start": 42.32,
+"end": 42.56
+},
+{
+"text": "one",
+"type": "word",
+"start": 42.64,
+"end": 42.88
+},
+{
+"text": "cent.",
+"type": "word",
+"start": 43.28,
+"end": 43.72
+},
+{
+"text": "Small",
+"type": "word",
+"start": 43.76,
+"end": 44.0
+},
+{
+"text": "stocks",
+"type": "word",
+"start": 44.08,
+"end": 44.56
+},
+{
+"text": "and",
+"type": "word",
+"start": 44.68,
+"end": 44.8
+},
+{
+"text": "many",
+"type": "word",
+"start": 44.92,
+"end": 45.04
+},
+{
+"text": "options",
+"type": "word",
+"start": 45.12,
+"end": 45.6
+},
+{
+"text": "can",
+"type": "word",
+"start": 45.68,
+"end": 45.76
+},
+{
+"text": "have",
+"type": "word",
+"start": 45.92,
+"end": 46.08
+},
+{
+"text": "big",
+"type": "word",
+"start": 46.2,
+"end": 46.32
+},
+{
+"text": "spreads,",
+"type": "word",
+"start": 46.4,
+"end": 47.227
+},
+{
+"text": "so",
+"type": "word",
+"start": 47.333,
+"end": 47.44
+},
+{
+"text": "look",
+"type": "word",
+"start": 47.52,
+"end": 47.6
+},
+{
+"text": "at",
+"type": "word",
+"start": 47.68,
+"end": 47.84
+},
+{
+"text": "both",
+"type": "word",
+"start": 47.96,
+"end": 48.08
+},
+{
+"text": "prices",
+"type": "word",
+"start": 48.16,
+"end": 48.56
+},
+{
+"text": "before",
+"type": "word",
+"start": 48.64,
+"end": 48.96
+},
+{
+"text": "you",
+"type": "word",
+"start": 49.0,
+"end": 49.04
+},
+{
+"text": "buy.",
+"type": "word",
+"start": 49.12,
+"end": 49.973
+},
+{
+"text": "A",
+"type": "word",
+"start": 50.027,
+"end": 50.08
+},
+{
+"text": "limit",
+"type": "word",
+"start": 50.16,
+"end": 50.32
+},
+{
+"text": "order",
+"type": "word",
+"start": 50.48,
+"end": 50.72
+},
+{
+"text": "lets",
+"type": "word",
+"start": 50.8,
+"end": 50.96
+},
+{
+"text": "you",
+"type": "word",
+"start": 51.04,
+"end": 51.12
+},
+{
+"text": "pick",
+"type": "word",
+"start": 51.2,
+"end": 51.28
+},
+{
+"text": "your",
+"type": "word",
+"start": 51.36,
+"end": 51.52
+},
+{
+"text": "own",
+"type": "word",
+"start": 51.6,
+"end": 51.84
+},
+{
+"text": "price",
+"type": "word",
+"start": 52.08,
+"end": 52.32
+},
+{
+"text": "instead",
+"type": "word",
+"start": 52.4,
+"end": 52.72
+},
+{
+"text": "of",
+"type": "word",
+"start": 52.8,
+"end": 52.88
+},
+{
+"text": "paying",
+"type": "word",
+"start": 52.96,
+"end": 53.2
+},
+{
+"text": "whatever",
+"type": "word",
+"start": 53.36,
+"end": 53.52
+},
+{
+"text": "the",
+"type": "word",
+"start": 53.56,
+"end": 53.6
+},
+{
+"text": "ask",
+"type": "word",
+"start": 53.76,
+"end": 54.0
+},
+{
+"text": "is.",
+"type": "word",
+"start": 54.08,
+"end": 54.76
+},
+{
+"text": "Join",
+"type": "word",
+"start": 54.8,
+"end": 54.96
+},
+{
+"text": "the",
+"type": "word",
+"start": 55.04,
+"end": 55.2
+},
+{
+"text": "free",
+"type": "word",
+"start": 55.36,
+"end": 55.52
+},
+{
+"text": "X-trades",
+"type": "word",
+"start": 55.68,
+"end": 56.08
+},
+{
+"text": "server,",
+"type": "word",
+"start": 56.16,
+"end": 56.853
+},
+{
+"text": "the",
+"type": "word",
+"start": 56.907,
+"end": 56.96
+},
+{
+"text": "link",
+"type": "word",
+"start": 57.08,
+"end": 57.2
+},
+{
+"text": "is",
+"type": "word",
+"start": 57.28,
+"end": 57.36
+},
+{
+"text": "in",
+"type": "word",
+"start": 57.44,
+"end": 57.52
+},
+{
+"text": "the",
+"type": "word",
+"start": 57.56,
+"end": 57.6
+},
+{
+"text": "description.",
+"type": "word",
+"start": 58.08,
+"end": 58.64
+}
+]
+},
+"text": "Bid and ask are the two prices on every stock, and the gap between them costs you money the second you buy. The bid is the highest price a buyer will pay right now. The ask is the lowest price a seller will take. Say a small stock shows a bid of $9.50 and an ask of $10. You buy 100 shares and you pay the ask, so that's $1,000. If you sell one second later, you get the bid, which is only $950. You just lost $50, and the price on the chart never moved. That gap is called the spread. Stocks that trade a lot have tiny spreads, and SPY's spread is usually just one cent. Small stocks and many options can have big spreads, so look at both prices before you buy. A limit order lets you pick your own price instead of paying whatever the ask is. Join the free X-trades server, the link is in the description."
+}
