@@ -2,11 +2,13 @@
 
 GREEN = "#12B76A"
 RED = "#F04438"
-NAVY = "#0B1530"
+NAVY = "#090F1F"
 INK = "#1D2939"
 MUTED = "#667085"
 GRID = "#E4E7EC"
-GOLD = "#F5A524"
+GOLD = "#E85331"
+PURPLE = "#5A2EDE"
+CYAN = "#1ABCE7"
 
 
 def _fmt_money(v):
@@ -124,11 +126,11 @@ def roadmap_svg(levels, w=640, h=150):
     n = len(levels)
     x0, x1, cy = 50, w - 50, 52
     out.append(f'<line x1="{x0}" x2="{x1}" y1="{cy}" y2="{cy}" stroke="{GRID}" stroke-width="6" stroke-linecap="round"/>')
-    out.append(f'<line x1="{x0}" x2="{x1}" y1="{cy}" y2="{cy}" stroke="{GREEN}" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14" opacity="0.7"/>')
+    out.append(f'<line x1="{x0}" x2="{x1}" y1="{cy}" y2="{cy}" stroke="{PURPLE}" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14" opacity="0.7"/>')
     for i, (num, name) in enumerate(levels):
         x = x0 + (x1 - x0) * i / (n - 1)
         out.append(f'<circle cx="{x:.1f}" cy="{cy}" r="22" fill="{NAVY}"/>')
-        out.append(f'<circle cx="{x:.1f}" cy="{cy}" r="22" fill="none" stroke="{GREEN}" stroke-width="3"/>')
+        out.append(f'<circle cx="{x:.1f}" cy="{cy}" r="22" fill="none" stroke="{[CYAN, PURPLE, GOLD][i % 3]}" stroke-width="3"/>')
         out.append(f'<text x="{x:.1f}" y="{cy+6}" text-anchor="middle" class="rn">{num}</text>')
         words = name.split(" ")
         lines, cur = [], ""
