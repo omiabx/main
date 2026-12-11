@@ -29,3 +29,9 @@ Real Patty Caper frame (Krabs' claw from the "ran out of the secret ingredient" 
 - A: scroll only
 - B: scroll + red SOLVED stamp
 - C: scroll + "IT'S NOT LOVE." (ragebait variant)
+
+## Measurement (final MP4, ffmpeg ebur128, peak=true)
+- Integrated: -14.1 LUFS
+- True peak: -1.3 dBTP
+- Loudness range: 3.6 LU
+- 1920x1080, 30 fps, H.264 High, AAC LC 320 kb/s, 48 kHz stereo, 15:36.27, 545 MB
