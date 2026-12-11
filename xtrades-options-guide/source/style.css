@@ -164,3 +164,22 @@ ul.check li::before { content: ""; position: absolute; left: 0; top: 2px; width:
 .closing p { color: #B6BDD0; margin-bottom: 16px; }
 .closing .sigs { display: flex; justify-content: center; gap: 40px; font-size: 9pt; color: #98A2B3; }
 .closing .sig { border-bottom-color: #475467; }
+
+/* Reward / thank-you page */
+.reward { background: #090F1F; color: #fff; border-radius: 18px; height: 9.2in; padding: 0.75in 0.7in; position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; break-inside: avoid; }
+.reward::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: linear-gradient(90deg, #1ABCE7 0 33.3%, #5A2EDE 33.3% 66.6%, #E85331 66.6%); }
+.reward::after { content: ""; position: absolute; right: -1.6in; top: -1.4in; width: 5.4in; height: 5.4in; border-radius: 50%; background: radial-gradient(circle, rgba(90,46,222,0.5), rgba(90,46,222,0) 66%); }
+.reward .glowb { position: absolute; left: -1.8in; bottom: -2in; width: 5.4in; height: 5.4in; border-radius: 50%; background: radial-gradient(circle, rgba(26,188,231,0.28), rgba(26,188,231,0) 66%); }
+.reward > *:not(.glowb) { position: relative; z-index: 2; }
+.reward .wm { height: 0.42in; margin-bottom: 0.45in; }
+.reward .k { font-size: 9pt; font-weight: 800; letter-spacing: 2.6px; text-transform: uppercase; color: #1ABCE7; }
+.reward h1 { color: #fff; font-size: 30pt; line-height: 1.1; font-weight: 800; letter-spacing: -0.6px; margin: 12px 0 14px; max-width: 5.6in; }
+.reward .lead { color: #C9CEDB; font-size: 11.5pt; line-height: 1.55; max-width: 5.2in; margin: 0 0 0.42in; }
+.reward .offer { display: flex; align-items: center; gap: 22px; background: rgba(255,255,255,0.05); border: 1.5px solid rgba(26,188,231,0.45); border-radius: 16px; padding: 18px 26px; margin-bottom: 0.38in; text-align: left; }
+.reward .pct { font-family: "Inter Display"; font-weight: 800; font-size: 50pt; line-height: 0.9; color: #1ABCE7; letter-spacing: -1.5px; }
+.reward .pct span { display: block; font-size: 13pt; letter-spacing: 4px; color: #E85331; margin-top: 6px; padding-left: 4px; }
+.reward .otext b { display: block; color: #fff; font-size: 13pt; margin-bottom: 4px; font-family: "Inter Display"; }
+.reward .otext span { color: #B6BDD0; font-size: 10pt; line-height: 1.45; display: block; max-width: 2.9in; }
+.reward a.btn { display: inline-block; background: linear-gradient(90deg, #1ABCE7, #5A2EDE); color: #fff; text-decoration: none; font-weight: 800; font-size: 13pt; padding: 15px 34px; border-radius: 40px; letter-spacing: 0.2px; }
+.reward a.url { display: block; margin-top: 16px; font-family: "JetBrains Mono", monospace; font-size: 10.5pt; color: #7DD8F3; text-decoration: none; }
+.reward .note { color: #8A93A8; font-size: 8.8pt; margin-top: 10px; }
