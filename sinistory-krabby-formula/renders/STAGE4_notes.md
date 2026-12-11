@@ -2,7 +2,7 @@
 
 ## Master
 - `renders/sinistory_krabby_formula_FINAL.mp4` (kept out of git; sent directly)
-- 1920x1080, 30 fps, H.264 High (CRF 18, tune animation), AAC 320 kb/s 48 kHz, faststart
+- 1920x1080, 30 fps, H.264 High (CRF 19.5, tune animation), AAC 320 kb/s 48 kHz, faststart
 - Length 15:36. Loudness and true peak are in the measurement block at the end of this file.
 
 ## How it was built (all scripts in `build/`)
@@ -34,4 +34,4 @@ Real Patty Caper frame (Krabs' claw from the "ran out of the secret ingredient" 
 - Integrated: -14.1 LUFS
 - True peak: -1.3 dBTP
 - Loudness range: 3.6 LU
-- 1920x1080, 30 fps, H.264 High, AAC LC 320 kb/s, 48 kHz stereo, 15:36.27, 545 MB
+- 1920x1080, 30 fps, H.264 High, AAC LC 320 kb/s, 48 kHz stereo, 15:36.27, 436 MiB
