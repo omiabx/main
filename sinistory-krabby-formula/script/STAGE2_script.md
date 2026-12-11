@@ -198,7 +198,7 @@ GFX: freeze, red circles on both claws. SFX: shutter
 
 GFX: the scroll comes fully into focus as the VO reads it. SFX: stamp ("SOLVED")
 
-**VO:** The Krabby Patty is the burger two kids invented and sold out of a dump. Flour, barnacle shavings, salt, too much seaweed sauce, groceries from the Barg'N-Mart, kept in jars with letters on them. Plankton knows all of that. Then there's one ingredient that went into the pot by accident, the day their friendship ended. Krabs has it delivered by truck, at a dollar ninety-nine a bottle. It's a teal liquid with a black X on the label. That bottle is the secret ingredient, and it's the one thing Plankton says he's missing.
+**VO:** The Krabby Patty is the burger two kids invented and sold out of a dump. Flour, barnacle shavings, salt, too much seaweed sauce, groceries from the Barg'N-Mart, kept in jars with letters on them. Plankton knows all of that. Then there's one ingredient that went into the pot by accident, the day their friendship ended. Krabs has it delivered by truck, at a dollar ninety-nine a delivery. It's a teal liquid with a black X on the label. That bottle is the secret ingredient, and it's the one thing Plankton says he's missing.
 
 **VO:** I do have to be straight with you about one thing. I put the bottle from the shelf next to the bottle from Patty Caper, and they're not the same bottle. One has a cork and a flame. The other has a screw cap and an X. Both are full of teal liquid. So I can't prove which of the seven containers did it. What I can show you is the one Krabs has delivered.
 
