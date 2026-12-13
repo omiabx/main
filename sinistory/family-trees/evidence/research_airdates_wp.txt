@@ -1,0 +1,20 @@
+WP season 2 | The Smoking Peanut | 2001-5-12
+WP season 2 | Krusty Love | 2002-9-6
+WP season 3 | The Algae's Always Greener | 2002-3-22
+WP season 4 | Dunces and Dragons | 2006-2-20
+WP season 4 | Enemy In-Law | 2005-10-14
+WP season 4 | Rule of Dumb | 2007-2-19
+WP season 6 | Single Cell Anniversary | 2009-6-3
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+  File "/usr/local/lib/python3.13/re/__init__.py", line 267, in split
+    return _compile(pattern, flags).split(string, maxsplit)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'
+WP season 7 | One Coarse Meal | 2010-3-25
+WP season 9 | Patrick! The Game | 2015-11-11
+WP season 9 | Married to Money | 2016-5-3
+WP season 11 | Goons on the Moon | 2018-11-25
+WP season 12 | The Krusty Bucket | 2019-8-10
+WP season 12 | Karen's Baby | 2019-8-10
+WP season 14 | Sheldon SquarePants | 2024-07-23
