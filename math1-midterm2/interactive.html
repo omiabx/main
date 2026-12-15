@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math 1 Midterm 2 practice</title>
+<meta name="claude:search" content="Integration practice for a Math 1 midterm: 65 commonly asked questions grouped by method and a 15-question predicted exam. Each answer is blurred until you tap it, and exam options can be tapped to check them. Clean white study page with two tabs, like a flashcard or self-check quiz.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1720);--ink:light-dark(#16181d,#e7eaee);--mut:light-dark(#6b7280,#9aa3ae);--line:light-dark(#eceef1,#243040);--acc:light-dark(#1e3a5f,#8fb3e0);--soft:light-dark(#f5f7fa,#17212d);--ok:light-dark(#137a3f,#5fd08c);--bad:light-dark(#b42318,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+header{max-width:860px;margin:0 auto;padding:36px 20px 8px}
+h1{font-size:34px;line-height:1.1;margin:0 0 6px;color:var(--acc)}
+.sub{color:var(--mut);font-size:15px;margin:0}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav div{max-width:860px;margin:0 auto;padding:10px 20px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+nav a,button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+nav a.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+nav .sp{flex:1}
+button:focus-visible,nav a:focus-visible,.ans:focus-visible,.opt:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:860px;margin:0 auto;padding:8px 20px 80px}
+h2{font-size:20px;color:var(--acc);margin:40px 0 4px;padding-bottom:8px;border-bottom:2px solid var(--acc)}
+.item{padding:26px 0;border-bottom:1px solid var(--line)}
+.top{display:flex;gap:16px;align-items:baseline}
+.num{flex:none;width:40px;font-weight:700;color:var(--acc);font-size:15px}
+.qtext{overflow-x:auto;overflow-y:hidden;padding:2px 0}
+.ans{margin:14px 0 0 56px;padding:12px 16px;border-radius:10px;background:var(--soft);cursor:pointer;position:relative;overflow-x:auto}
+.ans .in{filter:blur(9px);transition:filter .2s;user-select:none}
+.ans::after{content:"Tap to reveal";position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:13px;font-weight:600;color:var(--acc)}
+.ans.show .in{filter:none;user-select:auto}.ans.show::after{display:none}
+.hd{font-size:13px;font-weight:700;color:var(--acc);margin-bottom:8px}
+.intro{margin-bottom:6px}
+.part{margin-top:22px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:14px 0 0 56px}
+.opt{border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;cursor:pointer;display:flex;gap:8px;align-items:center;overflow-x:auto;background:var(--bg);color:var(--ink);font:inherit;text-align:start}
+.opt b{color:var(--mut);font-weight:600}
+.opt.right{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}
+.opt.wrong{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.score{color:var(--mut);font-size:14px}
+.katex{font-size:1.08em}
+@media(max-width:600px){h1{font-size:28px}.ans,.opts{margin-left:0}.num{width:32px}}
+@media(prefers-reduced-motion:reduce){.ans .in{transition:none}}
+</style></head><body>
+<header><h1>Math 1 · Midterm 2</h1><p class="sub">Solve each one first, then tap the blurred box to check your answer.</p></header>
+<nav><div><a href="#questions" id="t-questions">Commonly asked questions</a><a href="#exam" id="t-exam">Predicted exam</a><span class="sp"></span><span class="score" id="score"></span><button id="all">Reveal all</button></div></nav>
+<main id="main"></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+{
+const D = {"groups": [{"t": "By parts", "q": [{"n": 1, "q": "\\int 4x^3\\ln x\\,dx", "a": "x^4\\ln x-\\dfrac14x^4"}, {"n": 2, "q": "\\int \\dfrac{\\ln x}{\\sqrt x}\\,dx", "a": "2\\sqrt x\\ln x-4\\sqrt x"}, {"n": 3, "q": "\\int x^n\\ln x\\,dx\\ \\text{ needs parts how many times?}", "a": "\\text{once}"}, {"n": 4, "q": "\\int \\sin^{-1}x\\,dx", "a": "x\\sin^{-1}x+\\sqrt{1-x^2}"}, {"n": 5, "q": "\\int \\sinh^{-1}x\\,dx", "a": "x\\sinh^{-1}x-\\sqrt{1+x^2}"}, {"n": 6, "q": "\\int \\tan^{-1}x\\,dx\\ \\text{(two terms)}", "a": "x\\tan^{-1}x-\\dfrac12\\ln(x^2+1)"}, {"n": 7, "q": "\\int x\\sec^2x\\,dx\\ \\text{(two terms)}", "a": "x\\tan x+\\ln|\\cos x|"}, {"n": 8, "q": "\\int x\\csc^2x\\,dx\\ \\text{(one term)}", "a": "-x\\cot x+\\ln|\\sin x|"}, {"n": 9, "q": "\\int \\theta\\sec^2\\theta\\,d\\theta", "a": "\\theta\\tan\\theta-\\ln|\\sec\\theta|"}, {"n": 10, "q": "\\int x\\sinh x\\,dx", "a": "x\\cosh x-\\sinh x"}, {"n": 11, "q": "\\int x\\cos3x\\,dx\\ \\text{(method, two terms)}", "a": "\\text{parts: }\\dfrac13x\\sin3x+\\dfrac19\\cos3x"}, {"n": 12, "q": "\\int x\\Big[\\sin^2\\dfrac x2-\\cos^2\\dfrac x2\\Big]dx", "a": "-x\\sin x-\\cos x"}, {"n": 13, "q": "\\int \\dfrac{x}{\\sqrt{x+1}}\\,dx=2\\big[\\cdots\\big]", "a": "x\\sqrt{x+1}-\\int\\sqrt{x+1}\\,dx"}, {"n": 14, "q": "y=\\int\\cos\\sqrt[3]x\\,dx\\ \\text{(one term)}", "a": "3\\sqrt[3]{x^2}\\sin\\sqrt[3]x+6\\sqrt[3]x\\cos\\sqrt[3]x-6\\sin\\sqrt[3]x"}, {"n": 15, "q": "\\int 3x^2\\cos(x\\sqrt x)\\,dx=f\\sin(x\\sqrt x)+g\\cos(x\\sqrt x)", "a": "U=2x\\sqrt x,\\ f=2x\\sqrt x,\\ g=2"}]}, {"t": "Trig / hyperbolic substitution", "q": [{"n": 16, "q": "\\int \\dfrac{dx}{(x^2-1)^{3/2}}", "a": "x=\\sec\\theta\\ \\to\\ \\int\\dfrac{\\cos\\theta}{\\sin^2\\theta}d\\theta\\ \\to\\ -\\dfrac{x}{\\sqrt{x^2-1}}"}, {"n": 17, "q": "\\int \\dfrac{dx}{x^2\\sqrt{4+x^2}}", "a": "x=2\\tan\\theta\\ \\to\\ \\dfrac14\\int\\dfrac{\\cos\\theta}{\\sin^2\\theta}d\\theta\\ \\to\\ -\\dfrac{\\sqrt{4+x^2}}{4x}"}, {"n": 18, "q": "\\int \\dfrac{dx}{x^2\\sqrt{x^2-4}}", "a": "x=2\\sec\\theta\\ \\to\\ \\dfrac{\\sqrt{x^2-4}}{4x}"}, {"n": 19, "q": "\\int \\dfrac{\\sqrt{4x^2-16}}{x}\\,dx", "a": "x=2\\sec\\theta\\ \\to\\ \\int4\\tan^2\\theta\\,d\\theta\\ \\to\\ 2\\sqrt{x^2-4}-4\\sec^{-1}\\dfrac x2"}, {"n": 20, "q": "\\int \\dfrac{\\sqrt{x^2+25}}{x}\\,dx\\ \\text{(substitution)}", "a": "x=5\\sinh\\alpha\\ \\ (\\text{or }5\\tan\\theta)"}, {"n": 21, "q": "\\int x^2\\sqrt{x^2+1}\\,dx,\\ x=\\tan\\theta", "a": "\\int(\\sec^5\\theta-\\sec^3\\theta)\\,d\\theta"}, {"n": 22, "q": "\\int x^2\\sqrt{1+5x^2}\\,dx", "a": "x=A\\tan y,\\ A=\\dfrac1{\\sqrt5}"}, {"n": 23, "q": "\\int \\dfrac{x^2}{\\sqrt{4-x^2}}\\,dx,\\ x=2\\sin\\theta", "a": "4\\int\\sin^2\\theta\\,d\\theta"}, {"n": 24, "q": "\\int \\dfrac{x\\tan^{-1}x}{\\sqrt{1+x^2}}\\,dx", "a": "x=\\tan y\\to\\int y\\tan y\\sec y\\,dy\\to y\\sec y-\\ln|\\sec y+\\tan y|"}]}, {"t": "Trig powers", "q": [{"n": 25, "q": "\\int \\tan x\\sec^3x\\,dx", "a": "\\dfrac13\\sec^3x"}, {"n": 26, "q": "\\int \\sec^5x\\tan x\\,dx", "a": "\\dfrac15\\sec^5x"}, {"n": 27, "q": "\\int 3\\sec^3x\\tan x\\,dx", "a": "\\sec^3x"}, {"n": 28, "q": "\\int \\tan^3x\\sec^5x\\,dx", "a": "\\dfrac17\\sec^7x-\\dfrac15\\sec^5x"}, {"n": 29, "q": "\\int \\sin^3x\\sqrt{\\cos x}\\,dx", "a": "-\\dfrac23\\cos^{3/2}x+\\dfrac27\\cos^{7/2}x"}, {"n": 30, "q": "\\int \\dfrac{\\sin^3x}{\\sqrt{\\cos x}}\\,dx=\\int\\sqrt{\\sec x}\\sin^3x\\,dx", "a": "-2\\sqrt{\\cos x}+\\dfrac25\\cos^{5/2}x"}, {"n": 31, "q": "\\int \\sin2x\\cos^3x\\,dx", "a": "-\\dfrac25\\cos^5x"}, {"n": 32, "q": "\\int \\dfrac{\\cos x}{\\csc^4x}\\,dx", "a": "\\dfrac15\\sin^5x"}, {"n": 33, "q": "\\int \\cot^3x\\csc^5x\\,dx", "a": "\\dfrac15\\csc^5x-\\dfrac17\\csc^7x"}, {"n": 34, "q": "\\int \\cot^4x\\,dx", "a": "-\\dfrac13\\cot^3x+\\cot x+x"}, {"n": 35, "q": "\\int \\dfrac{dx}{\\sec^2(x/2)-1}", "a": "-2\\cot\\dfrac x2-x"}, {"n": 36, "q": "\\int \\cos^32x\\,d(\\cos2x)=A\\cos^42x", "a": "A=\\dfrac14"}, {"n": 37, "q": "\\int \\dfrac{dx}{\\cos^4x\\sqrt{\\tan x}}\\ \\text{(one term)}", "a": "2\\sqrt{\\tan x}+\\dfrac25\\tan^{5/2}x"}, {"n": 38, "q": "\\int \\dfrac{3\\sin(2\\tan x)}{\\sec(\\tan x)\\cos^2x}\\,dx", "a": "\\int A\\cos^mu\\,\\sin^nu\\,du,\\ u=\\tan x"}]}, {"t": "Substitution", "q": [{"n": 39, "q": "\\int \\dfrac{\\sqrt{\\cot x}}{\\cos^2x}\\,dx", "a": "2\\sqrt{\\tan x}"}, {"n": 40, "q": "\\int \\dfrac{3\\sin\\sqrt x}{\\sqrt x\\cos^7\\sqrt x}\\,dx", "a": "\\sec^6\\sqrt x"}, {"n": 41, "q": "\\int \\sin2x\\,e^{\\sin^2x}\\,dx", "a": "e^{\\sin^2x}"}, {"n": 42, "q": "\\int \\sin2x\\sin(\\sin x)\\,dx", "a": "2\\int y\\sin y\\,dy,\\ y=\\sin x"}, {"n": 43, "q": "\\int \\dfrac{\\tan^{-1}(1/x)}{1+x^2}\\,dx", "a": "-\\dfrac12\\big(\\tan^{-1}\\dfrac1x\\big)^2"}, {"n": 44, "q": "\\int \\dfrac{e^{3x}}{1+e^x}\\,dx=Ae^{2x}+Be^x+C\\ln|e^x+1|", "a": "A=\\dfrac12,\\ B=-1,\\ C=1"}, {"n": 45, "q": "\\int \\dfrac{dx}{2+e^x},\\ y=2+e^x", "a": "\\int\\dfrac{dy}{y(y-2)}"}, {"n": 46, "q": "\\int \\dfrac{\\sqrt{e^x}}{1+\\sqrt{e^x}}\\,dx", "a": "2\\ln\\big(1+\\sqrt{e^x}\\big)"}, {"n": 47, "q": "\\int \\sqrt{\\dfrac{e^x}{1-e^x}}\\,dx", "a": "2\\sin^{-1}\\sqrt{e^x}"}, {"n": 48, "q": "\\int x\\sqrt{x+1}\\,dx\\ \\ (x+1=y\\ \\text{or}\\ x+1=t^2?)", "a": "\\text{both};\\ \\dfrac25(x+1)^{5/2}-\\dfrac23(x+1)^{3/2}"}, {"n": 49, "q": "\\int \\dfrac{dx}{x+x^{2/3}}", "a": "x=y^3\\ \\to\\ 3\\ln|\\sqrt[3]x+1|"}, {"n": 50, "q": "\\int \\dfrac{x^2}{(x+2)^4}\\,dx,\\ \\text{term }A(x+2)^{-2}", "a": "A=2"}, {"n": 51, "q": "\\int \\dfrac{\\cos^3x}{5-\\cos^2x}\\,dx\\ \\text{(two terms)}", "a": "-\\sin x+\\dfrac52\\tan^{-1}\\dfrac{\\sin x}{2}"}]}, {"t": "Completing the square & table forms", "q": [{"n": 52, "q": "\\int \\dfrac{dx}{\\sqrt{4+2x-x^2}}", "a": "\\sin^{-1}\\dfrac{x-1}{\\sqrt5}"}, {"n": 53, "q": "\\int \\dfrac{x}{x^2+4x+7}\\,dx=f+g", "a": "f=\\dfrac12\\ln(x^2+4x+7),\\ g=-\\dfrac2{\\sqrt3}\\tan^{-1}\\dfrac{x+2}{\\sqrt3}"}, {"n": 54, "q": "\\int \\dfrac{dx}{\\sqrt{-x^2-4x-3}}", "a": "\\sin^{-1}(x+2)"}, {"n": 55, "q": "\\int \\dfrac{dx}{\\sqrt{x^2-4x+13}}", "a": "\\sinh^{-1}\\dfrac{x-2}{3}"}, {"n": 56, "q": "\\int \\dfrac{dx}{3+2x^2}", "a": "\\dfrac1{\\sqrt6}\\tan^{-1}\\Big(\\sqrt{\\dfrac23}\\,x\\Big)"}, {"n": 57, "q": "\\int_0^{0.5}\\dfrac{dx}{1-x^2}", "a": "\\tanh^{-1}0.5-\\tanh^{-1}0"}]}, {"t": "Trig identities first", "q": [{"n": 58, "q": "\\int 2\\sin^22x\\,dx", "a": "x-\\dfrac14\\sin4x"}, {"n": 59, "q": "\\int 4x\\sin(3x^2)\\cos(x^2)\\,dx", "a": "-\\dfrac12\\cos(2x^2)-\\dfrac14\\cos(4x^2)"}, {"n": 60, "q": "\\int \\sin5x\\sin3x\\,dx", "a": "\\dfrac14\\sin2x-\\dfrac1{16}\\sin8x"}, {"n": 61, "q": "\\int \\dfrac{dx}{1-4\\sin^2x\\cos^2x}", "a": "\\dfrac12\\tan2x"}, {"n": 62, "q": "\\int \\dfrac{\\cos4x}{(\\cos2x-\\sin2x)^2}\\,dx", "a": "-\\dfrac12\\ln|\\cos2x-\\sin2x|"}]}, {"t": "Definite integrals: geometry & symmetry", "q": [{"n": 63, "q": "\\int_{-3}^{3}\\big(2+\\sqrt{9-x^2}\\big)dx", "a": "12+\\dfrac{9\\pi}{2}"}, {"n": 64, "q": "\\int_{-1}^{1}\\dfrac{x^2+e^{x^2}\\sin^3x}{1+x^2}\\,dx", "a": "2-\\dfrac\\pi2"}, {"n": 65, "q": "f\\ \\text{odd}\\Rightarrow\\int_{-1}^{1}f(|x|)\\,dx", "a": "2\\int_0^1f(x)\\,dx"}]}], "exam": [{"h": "1 mark", "intro": "", "parts": [{"n": 1, "q": "\\(\\displaystyle\\int 9x^2\\ln x\\,dx=\\cdots+C\\)", "o": ["3x^3\\ln x-x^3", "x^3\\ln x-\\dfrac{x^3}{3}", "3x^3\\ln x+x^3", "3x^2\\ln x-x^3"], "c": 0, "a": "3x^3\\ln x-x^3"}]}, {"h": "1 mark", "intro": "", "parts": [{"n": 2, "q": "If \\(\\displaystyle y=\\int e^{\\sqrt x}\\,dx\\), then one of the terms of \\(y\\) is", "o": ["\\sqrt x\\,e^{\\sqrt x}", "2\\sqrt x\\,e^{\\sqrt x}", "2x\\,e^{\\sqrt x}", "\\dfrac{e^{\\sqrt x}}{2\\sqrt x}"], "c": 1, "a": "2\\sqrt x\\,e^{\\sqrt x}"}]}, {"h": "Q3\u2013Q4 \u00b7 2 \u00d7 1 marks", "intro": "For the integral \\(\\displaystyle\\int x\\csc^2x\\,dx\\):", "parts": [{"n": 3, "q": "one term of the answer is", "o": ["x\\cot x", "-x\\cot x", "\\dfrac12x^2\\csc^2x", "x\\csc x"], "c": 1, "a": "-x\\cot x"}, {"n": 4, "q": "another term of the answer is", "o": ["\\ln|\\sin x|", "\\ln|\\cos x|", "-\\ln|\\sin x|", "\\ln|\\sec x|"], "c": 0, "a": "\\ln|\\sin x|"}]}, {"h": "1 mark", "intro": "", "parts": [{"n": 5, "q": "\\(\\displaystyle\\int 2x\\cos(3x^2)\\cos(x^2)\\,dx=\\cdots+C\\)", "o": ["\\dfrac14\\sin(4x^2)+\\dfrac12\\sin(2x^2)", "\\dfrac18\\sin(4x^2)-\\dfrac14\\sin(2x^2)", "\\dfrac18\\sin(4x^2)+\\dfrac14\\sin(2x^2)", "-\\dfrac18\\cos(4x^2)-\\dfrac14\\cos(2x^2)"], "c": 2, "a": "\\dfrac18\\sin(4x^2)+\\dfrac14\\sin(2x^2)"}]}, {"h": "1 mark", "intro": "", "parts": [{"n": 6, "q": "\\(\\displaystyle\\int\\frac{dx}{\\sqrt{5-4x-x^2}}=\\cdots+C\\)", "o": ["\\sinh^{-1}\\dfrac{x+2}{3}", "\\sin^{-1}\\dfrac{x+2}{3}", "\\dfrac13\\sin^{-1}\\dfrac{x+2}{3}", "\\sin^{-1}\\dfrac{x-2}{3}"], "c": 1, "a": "\\sin^{-1}\\dfrac{x+2}{3}"}]}, {"h": "Q7\u2013Q8 \u00b7 2 \u00d7 1 marks", "intro": "\\(\\displaystyle\\int\\frac{e^{2x}}{e^x+2}\\,dx=Ae^x+B\\ln(e^x+2)+C\\).", "parts": [{"n": 7, "q": "\\(A=\\cdots\\)", "o": ["1", "2", "-1", "\\dfrac12"], "c": 0, "a": "A=1"}, {"n": 8, "q": "\\(B=\\cdots\\)", "o": ["-2", "2", "-\\dfrac12", "1"], "c": 0, "a": "B=-2"}]}, {"h": "1 mark", "intro": "", "parts": [{"n": 9, "q": "\\(\\displaystyle\\int 6\\cos^2 3x\\,dx=\\cdots+C\\)", "o": ["2\\cos^33x", "3x+\\sin6x", "3x+\\dfrac12\\sin6x", "3x-\\dfrac12\\sin6x"], "c": 2, "a": "3x+\\dfrac12\\sin6x"}]}, {"h": "1 mark", "intro": "", "parts": [{"n": 10, "q": "\\(\\displaystyle\\int \\tan x\\sec^4x\\,dx=\\cdots+C\\)", "o": ["\\dfrac15\\sec^5x", "\\dfrac14\\tan^4x", "\\dfrac12\\tan^2x", "\\dfrac14\\sec^4x"], "c": 3, "a": "\\dfrac14\\sec^4x"}]}, {"h": "1 mark", "intro": "", "parts": [{"n": 11, "q": "\\(\\displaystyle\\int \\frac{\\sin\\sqrt x}{\\sqrt x\\,\\cos^3\\!\\sqrt x}\\,dx=\\cdots+C\\)", "o": ["\\dfrac12\\sec^2\\sqrt x", "-\\sec^2\\sqrt x", "\\sec^2\\sqrt x", "\\dfrac23\\sec^3\\sqrt x"], "c": 2, "a": "\\sec^2\\sqrt x"}]}, {"h": "1 mark", "intro": "", "parts": [{"n": 12, "q": "\\(\\displaystyle\\int \\cos^3x\\sqrt{\\sin x}\\,dx=\\cdots+C\\)", "o": ["\\dfrac23\\sin^{3/2}x+\\dfrac27\\sin^{7/2}x", "\\dfrac23\\cos^{3/2}x-\\dfrac27\\cos^{7/2}x", "\\dfrac25\\sin^{5/2}x-\\dfrac29\\sin^{9/2}x", "\\dfrac23\\sin^{3/2}x-\\dfrac27\\sin^{7/2}x", "\\dfrac16\\cos^4x\\sin^{3/2}x"], "c": 3, "a": "\\dfrac23\\sin^{3/2}x-\\dfrac27\\sin^{7/2}x"}]}, {"h": "Q13\u2013Q15 \u00b7 3 \u00d7 1 marks", "intro": "Consider \\(\\displaystyle I=\\int\\frac{dx}{x^2\\sqrt{x^2+9}}\\).", "parts": [{"n": 13, "q": "A suitable substitution is \\(x=\\cdots\\)", "o": ["3\\sin\\theta", "3\\sec\\theta", "3\\tan\\theta", "9\\tan\\theta"], "c": 2, "a": "x=3\\tan\\theta"}, {"n": 14, "q": "The integral becomes \\(\\int\\cdots\\,d\\theta\\)", "o": ["\\dfrac19\\int\\dfrac{\\sin\\theta}{\\cos^2\\theta}\\,d\\theta", "\\dfrac19\\int\\dfrac{\\cos\\theta}{\\sin^2\\theta}\\,d\\theta", "9\\int\\dfrac{\\cos\\theta}{\\sin^2\\theta}\\,d\\theta", "\\dfrac13\\int\\sec\\theta\\,d\\theta"], "c": 1, "a": "\\dfrac19\\int\\dfrac{\\cos\\theta}{\\sin^2\\theta}d\\theta"}, {"n": 15, "q": "Hence \\(I=\\cdots+C\\)", "o": ["-\\dfrac{\\sqrt{x^2+9}}{9x}", "\\dfrac{\\sqrt{x^2+9}}{9x}", "-\\dfrac{x}{9\\sqrt{x^2+9}}", "-\\dfrac{\\sqrt{x^2+9}}{3x}"], "c": 0, "a": "-\\dfrac{\\sqrt{x^2+9}}{9x}"}]}]};
+const L = "abcdefghij";
+const M = s => "\\(\\displaystyle " + s + "\\)";
+const main = document.getElementById("main");
+let view = "questions", picked = {};
+
+function questions(){
+  return D.groups.map(g => `<h2>${g.t}</h2>` + g.q.map(x => `
+    <div class="item"><div class="top"><span class="num">${x.n}</span><div class="qtext">${M(x.q)}</div></div>
+    <div class="ans" tabindex="0" role="button" aria-label="Reveal answer ${x.n}"><div class="in">${M(x.a)}</div></div></div>`).join("")).join("");
+}
+function exam(){
+  return `<h2>Predicted exam · 15 marks · 45 minutes</h2>` + D.exam.map(e => `
+    <div class="item"><div class="hd">${e.h}</div>${e.intro ? `<div class="intro">${e.intro}</div>` : ""}
+    ${e.parts.map(p => `<div class="part"><div class="top"><span class="num">Q${p.n}</span><div class="qtext">${p.q}</div></div>
+      <div class="opts">${p.o.map((o, i) => `<button class="opt" data-q="${p.n}" data-i="${i}" data-c="${p.c}"><b>(${L[i]})</b><span>${M(o)}</span></button>`).join("")}</div>
+      <div class="ans" tabindex="0" role="button" aria-label="Reveal answer Q${p.n}"><div class="in"><b>(${L[p.c]})</b> &nbsp;${M(p.a)}</div></div></div>`).join("")}</div>`).join("");
+}
+function score(){
+  const ks = Object.keys(picked);
+  document.getElementById("score").textContent = view === "exam" && ks.length ? `${ks.filter(k => picked[k]).length} / ${ks.length} correct` : "";
+}
+function render(){
+  view = location.hash === "#exam" ? "exam" : "questions";
+  for (const v of ["questions", "exam"]) document.getElementById("t-" + v).classList.toggle("on", v === view);
+  main.innerHTML = view === "exam" ? exam() : questions();
+  if (window.renderMathInElement) renderMathInElement(main, {delimiters:[{left:"\\(",right:"\\)",display:false}], throwOnError:false});
+  document.getElementById("all").textContent = "Reveal all";
+  score();
+}
+main.addEventListener("click", ev => {
+  const a = ev.target.closest(".ans");
+  if (a) { a.classList.toggle("show"); return; }
+  const o = ev.target.closest(".opt");
+  if (o) {
+    const box = o.parentElement, c = +o.dataset.c, i = +o.dataset.i;
+    box.querySelectorAll(".opt").forEach(b => b.classList.remove("right", "wrong"));
+    o.classList.add(i === c ? "right" : "wrong");
+    box.children[c].classList.add("right");
+    box.nextElementSibling.classList.add("show");
+    picked[o.dataset.q] = i === c; score();
+  }
+});
+main.addEventListener("keydown", ev => {
+  const a = ev.target.closest(".ans");
+  if (a && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); a.classList.toggle("show"); }
+});
+document.getElementById("all").addEventListener("click", ev => {
+  const show = ev.target.textContent === "Reveal all";
+  main.querySelectorAll(".ans").forEach(a => a.classList.toggle("show", show));
+  ev.target.textContent = show ? "Hide all" : "Reveal all";
+});
+addEventListener("hashchange", () => { picked = {}; render(); });
+render();
+}
+</script></body></html>
