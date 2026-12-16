@@ -199,7 +199,7 @@ ov = ["<!DOCTYPE html><html><head><meta charset='utf-8'><style>@page{size:Letter
       ".pg{width:8.5in;height:11in;position:relative;break-after:page}"
       ".f{position:absolute;left:.78in;right:.78in;bottom:.4in;display:flex;justify-content:space-between;align-items:center;"
       "font-size:7.5pt;color:#98A2B3;border-top:1px solid #EAECF0;padding-top:7px}.f b{color:#090F1F}"
-      ".f .dc{color:#5A2EDE;font-weight:700;text-decoration:none}.f .lg{display:flex;align-items:center;gap:8px}.f .chip{height:15px}</style></head><body>"]
+      ".f .dc{color:#5A2EDE;font-weight:700;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}.f .lg{display:flex;align-items:center;gap:8px}.f .chip{height:15px}</style></head><body>"]
 for i in range(n):
     ov.append(f"<div class='pg'><div class='f'><span class='lg'><img class='chip' src='{CHIP}'>Trade Troubleshooting Guide</span>"
               f"<a class='dc' href='https://discord.gg/3TKwgWMTQa'>Discord Server</a>"
