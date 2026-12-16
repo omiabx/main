@@ -1,0 +1,81 @@
+/* Category colors */
+.c1 { --cc: #1ABCE7; --ct: #E3F6FC; --cd: #0A7FA6; }
+.c2 { --cc: #5A2EDE; --ct: #EEE9FD; --cd: #4A22C4; }
+.c3 { --cc: #E85331; --ct: #FDECE7; --cd: #C23C1C; }
+.c4 { --cc: #D92D20; --ct: #FEE4E2; --cd: #B42318; }
+.c5 { --cc: #F79009; --ct: #FEF0C7; --cd: #B54708; }
+.c6 { --cc: #0E9384; --ct: #CCFBEF; --cd: #107569; }
+
+/* 5 steps */
+.steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 9px; margin: 8px 0 12px; }
+.steps div { border: 1px solid #EAECF0; border-radius: 10px; padding: 10px 10px 4px; break-inside: avoid; position: relative; }
+.steps .sn { display: inline-block; width: 26px; height: 26px; border-radius: 50%; background: #090F1F; color: #1ABCE7; font: 800 11pt "Inter Display"; text-align: center; line-height: 26px; margin-bottom: 6px; }
+.steps b { display: block; font-size: 10pt; }
+.steps p { font-size: 8.6pt; color: #475467; line-height: 1.4; margin: 3px 0 6px; }
+
+/* Good/bad loss matrix */
+.matrix { display: grid; grid-template-columns: 120px 1fr 1fr; grid-template-rows: 26px 1fr 1fr; gap: 8px; margin: 14px 0; }
+.matrix .ax-x { grid-column: 2 / 4; grid-row: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.matrix .ax-y { grid-column: 1; grid-row: 2 / 4; display: grid; grid-template-rows: 1fr 1fr; gap: 8px; }
+.matrix .ax-x span, .matrix .ax-y span { display: flex; align-items: center; justify-content: center; font-size: 8.4pt; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: #475467; text-align: center; }
+.matrix .ax-y span { background: #F2F4F7; border-radius: 8px; padding: 6px; }
+.matrix .cell { border-radius: 10px; padding: 14px 16px 8px; min-height: 92px; }
+.matrix .cell b { font: 800 13pt "Inter Display"; display: block; margin-bottom: 4px; }
+.matrix .cell p { font-size: 9.4pt; margin: 0 0 6px; }
+.matrix .good { grid-column: 2; grid-row: 2; background: #E3F6FC; } .matrix .good b { color: #0A7FA6; }
+.matrix .okay { grid-column: 3; grid-row: 2; background: #EEE9FD; } .matrix .okay b { color: #4A22C4; }
+.matrix .warn { grid-column: 2; grid-row: 3; background: #FEF0C7; } .matrix .warn b { color: #B54708; }
+.matrix .bad { grid-column: 3; grid-row: 3; background: #FDECE7; } .matrix .bad b { color: #C23C1C; }
+
+/* Six categories */
+.cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 10px 0; }
+.cats div { border: 1px solid #EAECF0; border-top: 4px solid var(--cc); border-radius: 10px; padding: 10px 12px 4px; break-inside: avoid; }
+.cats span { display: inline-block; width: 22px; height: 22px; border-radius: 6px; background: var(--cc); color: #fff; font: 800 10pt "Inter Display"; text-align: center; line-height: 22px; margin-right: 7px; }
+.cats b { font-size: 11pt; }
+.cats p { font-size: 9pt; color: #475467; margin: 6px 0; line-height: 1.4; }
+
+/* Flowchart */
+.flow { margin-top: 4px; }
+.flow svg { width: 100%; height: auto; display: block; }
+
+/* Section headers in library */
+h2.sec { display: flex; align-items: center; gap: 10px; font-size: 15pt; margin-top: 20px; }
+h2.sec span { flex: none; width: 30px; height: 30px; border-radius: 8px; background: var(--cc); color: #fff; font: 800 13pt "Inter Display"; text-align: center; line-height: 30px; }
+
+/* Failure card */
+.fc { border: 1px solid #EAECF0; border-left: 4px solid var(--cc); border-radius: 10px; margin: 0 0 10px; break-inside: avoid; overflow: hidden; }
+.fc .fh { padding: 8px 14px; font: 700 11pt "Inter Display"; color: #090F1F; background: #F9FAFB; border-bottom: 1px solid #EAECF0; display: flex; align-items: center; gap: 10px; }
+.fc .tag { font: 800 7.2pt "Inter"; letter-spacing: 1.3px; text-transform: uppercase; background: var(--ct); color: var(--cd); padding: 3px 8px; border-radius: 5px; }
+.fc .fb { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; padding: 9px 14px 6px; font-size: 9pt; line-height: 1.45; color: #344054; }
+.fc .fb i { display: block; font-style: normal; font-weight: 800; font-size: 7.6pt; letter-spacing: 1.2px; text-transform: uppercase; color: var(--cd); margin-bottom: 3px; }
+.fc .fr { padding: 6px 14px 7px; font-size: 9pt; background: var(--ct); color: #344054; }
+.fc .fr b { color: var(--cd); }
+
+/* Case files */
+.case { margin: 0 0 18px; break-inside: avoid; }
+.case .ch { font: 800 13pt "Inter Display"; color: #090F1F; margin-bottom: 6px; display: flex; align-items: center; gap: 10px; }
+.case .ch span { font: 800 8pt "Inter"; letter-spacing: 1.4px; text-transform: uppercase; background: #090F1F; color: #1ABCE7; padding: 4px 9px; border-radius: 6px; }
+.case .ex { margin: 6px 0 8px; }
+.case .dx { border: 1px solid #EAECF0; border-radius: 10px; padding: 4px 14px; background: #F9FAFB; }
+.case .dx div { font-size: 9.4pt; padding: 6px 0; border-bottom: 1px dashed #EAECF0; }
+.case .dx div:last-child { border-bottom: none; }
+
+/* Worksheets */
+table.ws td { height: 25px; }
+table.ws td.l { font-weight: 600; color: #344054; width: 24%; background: #F9FAFB !important; }
+table.ws tr.tall td { height: 48px; }
+table.ws th[colspan] { text-align: left; }
+.opt { display: inline-block; border: 1.3px solid #D0D5DD; border-radius: 20px; padding: 1px 9px; margin: 2px 4px 2px 0; font-size: 8.6pt; color: #475467; }
+table.log td { height: 30px; }
+table.tally td { vertical-align: middle; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--cc); margin-right: 7px; }
+
+/* Prevention checklist */
+.prev { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 6px; }
+.pc { border: 1px solid #EAECF0; border-top: 4px solid var(--cc); border-radius: 10px; padding: 10px 12px 2px; break-inside: avoid; }
+.pc > b { display: flex; align-items: center; gap: 8px; font: 800 11pt "Inter Display"; margin-bottom: 7px; }
+.pc > b span { width: 20px; height: 20px; border-radius: 5px; background: var(--cc); color: #fff; font-size: 9pt; text-align: center; line-height: 20px; }
+.pc ul.check li { font-size: 9pt; margin-bottom: 5px; line-height: 1.4; }
+.flow svg { width: auto; max-width: 100%; height: 7.15in; margin: 0 auto; }
+.steps { margin: 6px 0 8px; }
+.steps p { margin: 3px 0 4px; }
