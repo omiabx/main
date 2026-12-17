@@ -18,8 +18,41 @@ def asset(name):
     return "data:image/png;base64," + base64.b64encode((D / "assets" / name).read_bytes()).decode()
 
 
-doc = pdfium.PdfDocument(str(PDF))
-pages = [b64png(doc[i].render(scale=1.8).to_pil()) for i in range(len(doc))]
+def cover_chart():
+    import random
+    random.seed(5)
+    w, h, n = 620, 440, 22
+    price, data = 100.0, []
+    for i in range(n):
+        o = price
+        drift = 0.9 if i < 7 else -1.6
+        c = o + random.gauss(drift, 1.6)
+        if i in (10, 15):
+            c = o + abs(random.gauss(1.2, 0.5))
+        hi = max(o, c) + abs(random.gauss(0.6, 0.4))
+        lo = min(o, c) - abs(random.gauss(0.6, 0.4))
+        data.append((o, hi, lo, c))
+        price = c
+    lo_all, hi_all = min(d[2] for d in data), max(d[1] for d in data)
+    Y = lambda v: 12 + (hi_all - v) / (hi_all - lo_all) * (h - 24)
+    stp = w / n
+    bw = stp * 0.55
+    out = [f"<svg style='width:100%;height:auto;overflow:visible' viewBox='0 0 {w} {h}' xmlns='http://www.w3.org/2000/svg' style='overflow:visible'>"]
+    for i, (o, hi, lo, c) in enumerate(data):
+        x = stp * i + stp / 2
+        col = "#1ABCE7" if c >= o else "#E85331"
+        op = "1" if 11 <= i <= 17 else ".72"
+        out.append(f"<g opacity='{op}'><line x1='{x:.1f}' x2='{x:.1f}' y1='{Y(hi):.1f}' y2='{Y(lo):.1f}' stroke='{col}' stroke-width='3'/>")
+        out.append(f"<rect x='{x-bw/2:.1f}' y='{Y(max(o,c)):.1f}' width='{bw:.1f}' height='{max(Y(min(o,c))-Y(max(o,c)),2):.1f}' rx='2' fill='{col}'/></g>")
+    mx = stp * 14.5
+    my = (Y(data[12][0]) + Y(data[17][3])) / 2
+    r = 92
+    out.append(f"<circle cx='{mx:.1f}' cy='{my:.1f}' r='{r}' fill='rgba(26,188,231,.08)' stroke='#1ABCE7' stroke-width='6'/>")
+    hx, hy = mx + r * 0.72, my + r * 0.72
+    out.append(f"<line x1='{hx:.1f}' y1='{hy:.1f}' x2='{hx+46:.1f}' y2='{hy+46:.1f}' stroke='#7B5CF0' stroke-width='16' stroke-linecap='round'/>")
+    out.append("</svg>")
+    return out and "".join(out)
+
 WORDMARK, MARK = asset("wordmark.png"), asset("mark.png")
 
 HTML = f"""<!DOCTYPE html><html><head><meta charset='utf-8'><style>
@@ -39,6 +72,7 @@ h1{{position:absolute;left:120px;top:380px;margin:0;font-family:'Inter Display';
 .chips{{position:absolute;left:120px;top:810px;display:flex;gap:16px;}}
 .chips div{{font-size:25px;font-weight:700;padding:13px 22px;border-radius:12px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.14);display:flex;align-items:center;gap:12px;}}
 .chips b{{width:12px;height:12px;border-radius:3px;display:inline-block;}}
+.chart{{position:absolute;left:1010px;top:200px;width:800px;}}
 .pg{{position:absolute;width:560px;border-radius:10px;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);}}
 .p3{{left:1300px;top:150px;transform:rotate(8deg);}}
 .p2{{left:1150px;top:170px;transform:rotate(1deg);}}
@@ -60,8 +94,7 @@ h1{{position:absolute;left:120px;top:380px;margin:0;font-family:'Inter Display';
 <div><b style='background:#7B5CF0'></b>18 fixes</div>
 <div><b style='background:#E85331'></b>Post-mortem sheet</div>
 </div>
-<img class='pg p3' src='{pages[2]}'><img class='pg p2' src='{pages[1]}'><img class='pg p1' src='{pages[0]}'>
-<div class='badge'><div class='n'>3</div><div class='t'>Pages</div></div>
+<div class='chart'>{cover_chart()}</div>
 </div></body></html>"""
 
 (work / "thumb.html").write_text(HTML)
