@@ -26,11 +26,33 @@ MARKER = lambda s: font('permanent-marker', s)
 COURIER = lambda s: font('courier-prime', s)
 
 # ---------------------------------------------------------------- timeline
-# VO is cut in three pieces: the episode clip goes in after "Then he says
-# this." (+3.6 s) and a 0.4 s gap is opened for the record scratch (+4.0 s).
-VO_CUTS = [(0.0, 17.45, 0.0), (17.45, 29.6, 3.6), (29.6, 99.0, 4.0)]
-CLIP = ('s1d2.mp4', 8226.3, 3.6, 17.45)          # src, start, dur, out time
-TOTAL = 59.5
+# Every cut is anchored to a word in the VO take (ElevenLabs word timestamps),
+# so a new take only needs a new words file. The VO is cut in three pieces:
+# the episode clip goes in after "Then he says this." (+3.6 s) and a 0.4 s gap
+# is opened after "shoes." for the record scratch (+4.0 s total).
+VO_FILE = os.path.join(G, 'media', 'vo', 'test60_vo_v3.mp3')
+WORDS = json.load(open(os.path.join(G, 'media', 'vo', 'test60_vo_v3_words.json')))
+
+def _find(word, n):
+    hits = [i for i, w in enumerate(WORDS) if w[0].strip('.,?!') == word]
+    return hits[n - 1]
+
+def ws(word, n=1): return WORDS[_find(word, n)][1]          # word start (VO time)
+def we(word, n=1): return WORDS[_find(word, n)][2]          # word end (VO time)
+
+CLIP_DUR, GAP = 3.6, 0.4
+CUT1 = (we('this') + ws('Poriferan')) / 2
+CUT2 = (we('shoes') + ws('And')) / 2
+VO_CUTS = [(0.0, CUT1, 0.0), (CUT1, CUT2, CLIP_DUR), (CUT2, 999.0, CLIP_DUR + GAP)]
+CLIP = ('s1d2.mp4', 8226.3, CLIP_DUR, CUT1)        # src, start, dur, out time
+
+def T(word, n=1, d=0.0):
+    """Output time of a word start, after the clip and gap are inserted."""
+    t = ws(word, n)
+    for a, b, off in VO_CUTS:
+        if a <= t < b: return round(t + off + d, 3)
+
+TOTAL = round(we('Gary', 6) + CLIP_DUR + GAP + 1.8, 2)
 
 def ease(x):
     x = min(max(x, 0.0), 1.0); return x * x * (3 - 2 * x)
@@ -298,26 +320,32 @@ def with_circle(shot, t_circle, box):
     return n, frame
 
 # ---------------------------------------------------------------- shot list
-SHOTS = [
-    (0.00, 3.60, lambda d: video_shot('s1d2.mp4', 8056.0, d, 'SLEEPY TIME · 2000', y=100)),
-    (3.60, 6.10, lambda d: video_shot("s2d1.mp4", 666.0, d, "YOUR SHOE'S UNTIED · 2001", y=60)),
-    (6.10, 7.95, lambda d: polaroid_shot('s1d2.mp4', 8150.0, 'Sleepy Time, 2000', d)),
-    (7.95, 10.30, lambda d: video_shot('s1d2.mp4', 8155.0, d, 'SLEEPY TIME · 2000', y=80)),
-    (10.30, 13.40, lambda d: video_shot('s1d2.mp4', 8180.0, d, 'SLEEPY TIME · 2000', y=40)),
-    (13.40, 17.45, lambda d: video_shot('s1d2.mp4', 8195.0, d, 'SLEEPY TIME · 2000', y=50, z=(1.0, 1.08))),
-    (17.45, 21.05, lambda d: video_shot('s1d2.mp4', 8226.3, d, 'SLEEPY TIME · 2000', y=60, z=(1.0, 1.02))),
-    (21.05, 24.95, lambda d: dictionary_shot(d, t_under=24.0 - 21.05)),
-    (24.95, 28.10, lambda d: video_shot('s1d2.mp4', 8210.0, d, 'SLEEPY TIME · 2000', y=20)),
-    (28.10, 30.70, lambda d: video_shot("s2d1.mp4", 680.0, d, "YOUR SHOE'S UNTIED · 2001", y=120)),
-    (30.70, 33.20, lambda d: video_shot("s2d1.mp4", 683.0, d, "YOUR SHOE'S UNTIED · 2001", y=70, z=(1.0, 1.06))),
-    (33.20, 37.80, lambda d: video_shot('s9d4.mp4', 4586.0, d, 'PINEAPPLE INVASION · 2016', z=(1.0, 1.10), anchor=(0.6, 0.5))),
-    (37.80, 43.70, lambda d: record_wide_shot(d, t_stamp=41.76 - 37.80)),
-    (43.70, 48.90, lambda d: record_close_shot(d, t_hl1=44.07 - 43.70, t_hl2=47.32 - 43.70)),
-    (48.90, 52.10, lambda d: video_shot('s9d4.mp4', 4463.3, d, 'PINEAPPLE INVASION · 2016', z=(1.0, 1.06), anchor=(0.7, 0.6))),
-    (52.10, 55.90, lambda d: chapter_shot(d, 'PART 1', ['WHO ACTUALLY RUNS', 'THE PINEAPPLE?'])),
-    (55.90, TOTAL, lambda d: with_circle(video_shot('s9d4.mp4', 4318.3, d, 'PINEAPPLE INVASION · 2016', z=(1.0, 1.08), anchor=(0.45, 0.5), freeze=True),
-                                         57.55 - 55.90, (830, 330, 1170, 720))),
+C1, G0 = CUT1, CUT2 + CLIP_DUR                    # clip in, scratch gap start (output)
+BOUNDS = [0.0, T("He's"), T('But'), T('SpongeBob', 2, -0.03), T('and', 1, -0.01), T('reading', 1, -0.04),
+          C1, C1 + CLIP_DUR, T('So', 1, -0.02), T('and', 2, -0.01), T('forgets', 1, -0.03),
+          G0, T('In', 1), T('is', 4, -0.05), T('So', 2, -0.03), T('Part', 1, -0.02), T('Because', 1, -0.01), TOTAL]
+SH = "YOUR SHOE'S UNTIED · 2001"
+MAKERS = [
+    lambda d: video_shot('s1d2.mp4', 8056.0, d, 'SLEEPY TIME · 2000', y=100),
+    lambda d: video_shot("s2d1.mp4", 666.0, d, SH, y=60),
+    lambda d: polaroid_shot('s1d2.mp4', 8150.0, 'Sleepy Time, 2000', d),
+    lambda d: video_shot('s1d2.mp4', 8155.0, d, 'SLEEPY TIME · 2000', y=80),
+    lambda d: video_shot('s1d2.mp4', 8180.0, d, 'SLEEPY TIME · 2000', y=40),
+    lambda d: video_shot('s1d2.mp4', 8195.0, d, 'SLEEPY TIME · 2000', y=50, z=(1.0, 1.08)),
+    lambda d: video_shot('s1d2.mp4', 8226.3, d, 'SLEEPY TIME · 2000', y=60, z=(1.0, 1.02)),
+    lambda d: dictionary_shot(d, t_under=T('sponge') - BOUNDS[7]),
+    lambda d: video_shot('s1d2.mp4', 8210.0, d, 'SLEEPY TIME · 2000', y=20),
+    lambda d: video_shot("s2d1.mp4", 680.0, d, SH, y=120),
+    lambda d: video_shot("s2d1.mp4", 683.0, d, SH, y=70, z=(1.0, 1.06)),
+    lambda d: video_shot('s9d4.mp4', 4586.0, d, 'PINEAPPLE INVASION · 2016', z=(1.0, 1.10), anchor=(0.6, 0.5)),
+    lambda d: record_wide_shot(d, t_stamp=T('government') - BOUNDS[12]),
+    lambda d: record_close_shot(d, t_hl1=T("Gary's", 2) - BOUNDS[13], t_hl2=T('ancient') - BOUNDS[13]),
+    lambda d: video_shot('s9d4.mp4', 4463.3, d, 'PINEAPPLE INVASION · 2016', z=(1.0, 1.06), anchor=(0.7, 0.6)),
+    lambda d: chapter_shot(d, 'PART 1', ['WHO ACTUALLY RUNS', 'THE PINEAPPLE?']),
+    lambda d: with_circle(video_shot('s9d4.mp4', 4318.3, d, 'PINEAPPLE INVASION · 2016', z=(1.0, 1.08), anchor=(0.45, 0.5), freeze=True),
+                          T('Gary', 6) - BOUNDS[16], (830, 330, 1170, 720)),
 ]
+SHOTS = [(BOUNDS[i], BOUNDS[i + 1], m) for i, m in enumerate(MAKERS)]
 
 # ---------------------------------------------------------------- SFX (synthesized originals)
 def bandpass(x, lo, hi):
@@ -386,16 +414,16 @@ def sfx_pop():
 def norm(y, peak): return y / (np.abs(y).max() + 1e-9) * peak
 
 SFX = [  # (out time, sound, peak)
-    (6.10, norm(sfx_shutter(), 0.45)),
-    (21.15, norm(sfx_typewriter(1.2), 0.30)),
-    (24.00, norm(sfx_pop(), 0.30)),
-    (33.18, norm(sfx_scratch(), 0.42)),
-    (37.78, norm(sfx_whoosh(), 0.30)),
-    (41.76, norm(sfx_stamp(), 0.65)),
-    (44.07, norm(sfx_pop(), 0.25)),
-    (47.32, norm(sfx_pop(), 0.25)),
-    (52.08, norm(sfx_whoosh(0.5), 0.30)),
-    (57.55, norm(sfx_pop(), 0.25)),
+    (BOUNDS[2], norm(sfx_shutter(), 0.45)),
+    (T('Poriferan', 1, 0.05), norm(sfx_typewriter(1.2), 0.30)),
+    (T('sponge'), norm(sfx_pop(), 0.30)),
+    (G0 - 0.02, norm(sfx_scratch(), 0.42)),
+    (BOUNDS[12] - 0.02, norm(sfx_whoosh(), 0.30)),
+    (T('government'), norm(sfx_stamp(), 0.65)),
+    (T("Gary's", 2), norm(sfx_pop(), 0.25)),
+    (T('ancient'), norm(sfx_pop(), 0.25)),
+    (BOUNDS[15] - 0.02, norm(sfx_whoosh(0.5), 0.30)),
+    (T('Gary', 6), norm(sfx_pop(), 0.25)),
 ]
 
 # ---------------------------------------------------------------- audio
@@ -415,7 +443,7 @@ def build_audio(path):
     mix = np.zeros(int((TOTAL + 0.5) * SR))
     def add(t, y):
         s = int(t * SR); e = min(len(mix), s + len(y)); mix[s:e] += y[:e - s]
-    vo = decode(os.path.join(G, 'media', 'vo', 'test60_vo.mp3'))
+    vo = decode(VO_FILE)
     vo = vo / np.abs(vo).max() * 0.8
     for a, b, off in VO_CUTS:
         seg = vo[int(a * SR):int(min(b, len(vo) / SR) * SR)]

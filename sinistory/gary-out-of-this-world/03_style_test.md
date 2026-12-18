@@ -1,7 +1,7 @@
 # Stage 3: 60-second style test (cold open + start of part one)
 
 **File:** `renders/test60.mp4` (git-ignored; I sent it to you directly)
-**Specs (measured):** 59.5 s, 1920x1080, 30 fps, H.264 (CRF 17), AAC 320k stereo, **-13.8 LUFS integrated, -1.4 dBTP**.
+**Specs (measured):** 59.0 s, 1920x1080, 30 fps, H.264 (CRF 17), AAC 320k stereo, **-13.8 LUFS integrated, -1.5 dBTP**.
 **Built by:** `tools/build_test60.py`. Every frame is drawn in Python and piped to one encoder; the same pipeline will render the full video.
 
 ## What's in it
@@ -25,12 +25,12 @@
 | 0:55.9 | Gary reading the paper in the armchair, red marker circle on "Gary" | s9d4 4318 (freeze, slow zoom) |
 
 ## Rules followed
-- **Voiceover:** ElevenLabs, Jeremy (snODv2VnG1inLn1Ba0dk), eleven_multilingual_v2, stability 0.60, similarity 0.60. One take.
+- **Voiceover:** ElevenLabs, Jeremy (snODv2VnG1inLn1Ba0dk), **eleven_v3**, stability 0.5 (v3 "Natural"; v3 only takes 0.0, 0.5 or 1.0), similarity 0.60. One take, 53.9 s. Re-voiced from the first v2 take after feedback that it sounded off.
 - **Sound:** no music, ambience or noise beds. The episode footage under the voiceover is muted. The only episode audio is the quoted line. All the effects (shutter, typewriter, pop, record scratch, whoosh, stamp) are synthesized from scratch in the script.
 - **On-screen look:** taken from Family Trees (navy and parchment textures, polaroid with a marker caption, index card, red stamp, typewriter labels, the small "EPISODE · YEAR" bug bottom-left, red marker circle). The fonts are Anton, Special Elite, Courier Prime and Permanent Marker, all open-licence.
 - **Episode footage:** 4:3 episodes (seasons 1 and 2) are cropped to 16:9 and framed per shot. No stock or AI footage.
 
 ## Notes
 - Whisper hears Jeremy's "Poriferan" and Gary's "poriferan" the same way ("Peripheron"), so the pronunciation should match the episode. Worth one listen.
-- Each cut sits on a word boundary from ElevenLabs' word timestamps. The episode line is inserted after "Then he says this." and a 0.4 s gap opens before "And the more you dig…" for the record scratch.
-- ElevenLabs cost: 374 credits for this 54-second take.
+- Each cut sits on a word boundary from ElevenLabs' word timestamps. The episode line is inserted after "Then he says this." and a 0.4 s gap opens before "And the more you dig…" for the record scratch. The renderer reads the word timestamps from `media/vo/test60_vo_v3_words.json` and derives every cut and SFX hit from them, so a new take only needs a new words file.
+- ElevenLabs cost: 374 credits per 54-second take (same for v2 and v3).
