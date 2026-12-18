@@ -1,7 +1,16 @@
-# Stage 2: Script
+# Stage 2: Script (v2, rewritten in Spot's style)
 **Video:** Gary Is Out of This World (LITERALLY) / Why Gary Isn't REALLY a Snail...
 **Angle:** 1, "The File on Gary"
-**Status:** waiting for your approval. Every quote and action has been checked against episode audio and frames (log at the bottom). One caption word is open (see Open questions).
+**Status:** waiting for your approval. This is the voiceover rewritten in Spot's style (see `research/spot_style_notes.md`). Every clip, quote and fact is the same one checked against the episode audio and frames in v1; the log at the bottom is unchanged. Nothing new was added to the voiceover that needs checking, apart from the season numbers, which are all from Wikipedia's season pages.
+
+What changed from v1:
+- **Hook.** It opens on Gary and a question instead of an air date, then sends you into the video in about 40 seconds.
+- **Episode names.** Episodes are named by season ("the season nine episode Tutor Sauce"), the way Spot does it. Dates stay on the polaroids on screen.
+- **Parts.** They're said out loud, and each one opens on a question.
+- **Plants and payoffs.** The shell (part one into part three), baby Gary at Camp Coral (part four into the crowned snails in part five), and the poriferan line (cold open into the ending).
+- **Fake ending.** "Thanks for watching… is what I'd say" before part three.
+- **Comments, side note, reactions.** One heads off the comments (the conchs). The cone snail fact becomes a "quick side note". There are more reactions in his register ("This dude did his research.", "You're telling me that's a snail?").
+- **Shorter where Spot already went.** The beats his Gary ALIEN Theory video already covered are trimmed, and the weight sits on what he doesn't have. **The Secret Box beat is cut** (he used it, and it was on v1's cut list). Pineapple Invasion loses the girl scout for the same reason.
 
 How to read this:
 - `[CLIP: ...]` is a real line, played with the original audio. Its timecode is in the verification log.
@@ -10,246 +19,258 @@ How to read this:
 
 ---
 
-## COLD OPEN (0:00 to 0:55)
+## COLD OPEN
 
-[GFX: polaroid "SLEEPY TIME · 2000" on navy] [SFX: shutter]
+[GFX: polaroid "SLEEPY TIME · SEASON 1 · 2000"] [SFX: shutter]
 
-On January seventeenth, two thousand, SpongeBob climbed into his snail's dream.
+Gary is supposed to be the simplest character in SpongeBob. He's a pet snail who meows.
 
-Inside, Gary is tall, he's wearing a robe in a private library, and he's holding a book in his own two hands. He reads SpongeBob a poem, tells him who wrote it, and then sends him on his way with this.
+But in season one, SpongeBob climbs into Gary's dream, and Gary is standing in a library, in a robe, reading poetry out of a book. Then he says this.
 
 [CLIP: Dream Gary: "Beware of your wandering eye, you little poriferan."]
 
 [GFX: dictionary card "PORIFERA: the sponges"] [SFX: typewriter]
 
-Poriferan is the scientific word for a sponge. Gary knows which phylum SpongeBob belongs to. SpongeBob, a year later, forgets how to tie his shoes.
+Poriferan is the scientific word for a sponge. So Gary knows the scientific name for his owner, and his owner, one season later, forgets how to tie his own shoes.
 
 [SFX: record scratch]
 
-Twenty years after that episode, Paramount filed a document with the United States government. The first name in it is Gary's, and a few words later it mentions an ancient cat god. And the artist who painted concepts for that movie painted baby Gary next to two grown snails wearing crowns.
+And the more you dig into Gary, the less he seems like a snail. In twenty twenty, Paramount filed a document with the U.S. government, and the first name in it is Gary's. A few words later, it mentions an ancient cat god.
 
-We'll get there.
+So let's figure out what Gary actually is.
 
-## GROUND RULES (0:55 to 1:19)
+## PART ONE: WHO ACTUALLY RUNS THE PINEAPPLE?
 
-[GFX: index card "GROUND RULES"] [SFX: pop]
+[GFX: chapter card "PART 1: WHO ACTUALLY RUNS THE PINEAPPLE?"] [SFX: whoosh]
 
-Quick ground rules. If an episode shows it or says it out loud, it counts. If it comes from behind the scenes, I'll flag it on screen, and anything from the government gets its own stamp.
+Part one. Who actually runs the pineapple? Because honestly, it might be Gary.
+
+Quick side note before we start. I went through all eleven hundred and eighty transcripts on the SpongeBob wiki for this, so when I say something only happens once, I checked.
 
 [GFX: transcript search box, counter ticks to 1,180] [SFX: ding]
 
-I also searched every transcript on the SpongeBob wiki for this. That's eleven hundred and eighty pages. So when I say "only", I checked.
+[GFX: polaroid "JELLYFISH HUNTER · SEASON 2 · 2001"]
 
-## CHAPTER 1: THE PET RUNS THE HOUSE (1:19 to 4:03)
-
-[GFX: chapter card "1. THE PET RUNS THE HOUSE"] [SFX: whoosh]
-
-Start with something simple. Who pays the bills in the pineapple?
-
-[GFX: polaroid "JELLYFISH HUNTER · 2001"]
-
-On September twenty-eighth, two thousand one, someone cuts SpongeBob's power and the house goes dark. SpongeBob doesn't panic. He has a theory.
+Take the season two episode Jellyfish Hunter. Somebody cuts the power to the pineapple, and SpongeBob already knows who to blame.
 
 [CLIP: SpongeBob: "I guess Gary forgot to pay the electric bill!"]
 
-He says it like Gary is a roommate who's behind on his share.
+Paying the bills is Gary's job? He says it like Gary's a roommate who's late with his half.
 
-[GFX: polaroid "TUTOR SAUCE · 2015"]
+[GFX: polaroid "TUTOR SAUCE · SEASON 9 · 2015"]
 
-In twenty fifteen, Mr. Krabs decides he's going to teach SpongeBob to drive. It goes about how you'd expect, so he tries a pep talk.
+In the season nine episode Tutor Sauce, Mr. Krabs tries to teach SpongeBob how to drive, and when that goes badly, he tries a pep talk.
 
 [CLIP: Mr. Krabs: "Why, your little pet snail could do it." / Gary: "Meow."]
 
-SpongeBob assumes that's a figure of speech. Mr. Krabs puts Gary on the steering wheel.
+SpongeBob thinks that's a figure of speech. Mr. Krabs means it, and he puts Gary right on the steering wheel.
 
 [CLIP: Mr. Krabs: "But he's also gonna teach you how to drive. Now, go!"]
 
-And Gary does it. He takes the boat through a packed intersection, past a wall of road signs, while the actual student sits in the driver's seat with his hands over his eyes. A cop sees the whole thing.
+And Gary just does it. He takes the boat through a packed intersection while the actual student sits there with his hands over his eyes. And of course, a cop saw the whole thing.
 
 [CLIP: Officer: "And did I just see you let a snail negotiate this vehicle through a dangerous intersection?"]
 [CLIP: Officer: "By putting a snail behind the wheel." / Mr. Krabs: "Well, I mean, really, he was more on top of the wheel."]
 
-Notice nobody says the snail drove badly. Gary's driving was fine. The problem was the license.
+What's crazy is that nobody, not even the cop, says Gary drove badly. The whole complaint is that he's a snail.
 
-[GFX: polaroid "PINEAPPLE INVASION · 2016"]
+[GFX: polaroid "PINEAPPLE INVASION · SEASON 9 · 2016"]
 
-On July fourteenth, twenty sixteen, SpongeBob takes the Krabby Patty secret formula home and leaves the snail in charge of it.
+Then in Pineapple Invasion, also season nine, SpongeBob takes the Krabby Patty secret formula home and leaves the snail in charge of it.
 
 [CLIP: SpongeBob: "Now remember, Gary. I'm entrusting you with the secret formula."]
 
-Plankton shows up dressed as a salesman, and Gary slams the door on him. Then Gary settles into SpongeBob's armchair with the newspaper, Plankton comes back as a girl scout, and Gary slams it again. When Plankton finally chews his way in, a light bulb pops out of Gary's eye, and he builds a trap out of his own slime, a mattress, the ceiling fan and a basketball hoop.
+Plankton shows up dressed as a salesman, and Gary slams the door in his face, then goes back to reading the newspaper in SpongeBob's armchair like he owns the place. When Plankton finally chews through the wall, a light bulb pops out of Gary's eye, and he builds a trap out of his own slime, a mattress, the ceiling fan and a basketball hoop.
 
 [SFX: ding on the light bulb]
 
-Mr. Krabs needs safes to stop Plankton. Gary used the furniture.
+Think about that. Mr. Krabs needs a safe to keep Plankton away from that formula. Gary did it with furniture.
 
-[GFX: polaroid "YOUR SHOE'S UNTIED · 2001"]
+[GFX: polaroid "YOUR SHOE'S UNTIED · SEASON 2 · 2001"]
 
-Which brings us back to the shoes. On February seventeenth, two thousand one, SpongeBob can't tie his shoes, so he gives up and gets into bed. Gary meows at him a few times, politely. Then he stops being polite.
+Now, remember SpongeBob forgetting how to tie his shoes? That's Your Shoe's Untied, season two. SpongeBob gives up and gets into bed, and Gary meows at him a few times, nicely. Then he stops being nice.
 
 [CLIP: Gary roars. SpongeBob: "Okay, Gary, you have my attention."]
 
-Gary ties the shoes for him. Then he lifts his shell, and he's wearing little two-tone bowling shoes, which means there's something under there to put shoes on. He lifts it again, and there's a record player under there too.
+Gary ties the shoes for him. Then he lifts up his shell, and he's wearing little two-tone bowling shoes, which means there's something under there to put shoes on. He lifts it again, and there's a record player under there too.
 
-## CHAPTER 2: HE KNOWS EXACTLY WHAT HE'S DOING (4:03 to 6:48)
+Keep that shell in mind, because we're going to end up inside it.
 
-[GFX: chapter card "2. HE KNOWS EXACTLY WHAT HE'S DOING"] [SFX: whoosh]
+## PART TWO: DOES HE KNOW EXACTLY WHAT HE'S DOING?
 
-So Gary is capable. The darker question is whether he uses it on SpongeBob, and the show keeps saying yes.
+[GFX: chapter card "PART 2: HE KNOWS EXACTLY WHAT HE'S DOING"] [SFX: whoosh]
 
-[GFX: polaroid "GARY TAKES A BATH · 2003"]
+Part two. Does Gary know exactly what he's doing?
 
-On July twenty-sixth, two thousand three, SpongeBob spends a whole episode trying to give Gary a bath. He hears Gary meowing up a tree, climbs a ladder, and sprays him with water. It's a gramophone, playing a record of Gary's meows, with the horn painted like his shell and a pair of fake eyes on top. SpongeBob's first thought, when it shorts out, is this.
+So Gary can obviously do a lot. But does he ever use it against SpongeBob? Well, the show keeps saying yes.
+
+[GFX: polaroid "GARY TAKES A BATH · SEASON 2 · 2003"]
+
+In the season two episode Gary Takes a Bath, SpongeBob hears meowing up in a tree, climbs a ladder and blasts it with water, and it shorts out. Because what he's been spraying is a gramophone playing Gary's meows, with the horn painted like his shell and fake eyes stuck on top. SpongeBob's first thought is this.
 
 [CLIP: SpongeBob: "Oh, no! I bathed Gary too hard and removed his skin."]
 
-Meanwhile, the real Gary takes the ladder away, and SpongeBob is stuck up the tree.
+Come on, SpongeBob. Meanwhile, the real Gary takes the ladder away, and SpongeBob's stuck up the tree.
 
-[GFX: polaroid "TREATS! · 2012"]
+[GFX: polaroid "TREATS! · SEASON 8 · 2012"]
 
-In Treats!, on April tenth, twenty twelve, Gary gets hooked on a snack called Snail Bites. When SpongeBob tries to sleep, Gary writes the word TREATS on the bedroom wall in his own slime, at four in the morning.
+Then in the season eight episode Treats!, Gary gets hooked on a snack called Snail Bites, and when SpongeBob tries to sleep, Gary writes TREATS on the bedroom wall, in his own slime, at four in the morning.
 
 [CLIP: SpongeBob: "Gary, it is four o'clock in the morning. What exactly do you want from me?"]
 
 [GFX: red circle on the slime letters] [SFX: stamp]
 
-Later, when SpongeBob finally works up the nerve to say no, Gary hands him a framed picture.
+But that's not even the worst part. When SpongeBob finally says no, Gary hands him a framed picture.
 
 [CLIP: SpongeBob: "It's a framed photo of the moment I picked you out of the pound."]
 
-SpongeBob gets as far as tearing up before he figures it out.
+And SpongeBob almost falls for it. He's tearing up, and then it clicks.
 
 [CLIP: SpongeBob: "Oh! Nice try, Gary."]
 
-Gary keeps a framed photo of his own adoption for leverage. Same episode, SpongeBob calls him by his full name, Gary Wilson Junior. That name comes up once in every transcript on the wiki, right here, and nobody has ever mentioned a Gary Wilson Senior.
+This snail kept a framed photo of his own adoption to use on his owner. That's a long game.
+
+Also in this episode, SpongeBob calls him by his full name, Gary Wilson Junior.
 
 [GFX: transcript search "Gary Wilson" → 1 RESULT] [SFX: ding]
 
-[GFX: polaroid "THE SECRET BOX · 2001"]
-
-And sometimes Gary's just right. On September seventh, two thousand one, SpongeBob plans to sneak into Patrick's house and open his secret box, and he runs it past the snail.
-
-[CLIP: SpongeBob: "Good idea, eh, Gary?" / Gary, deep voice: "No." / SpongeBob: "Oh, what do you know? You're a snail."]
-
-SpongeBob goes anyway. It does not go well.
+And yeah, I searched it. That name shows up in exactly one transcript, and we never hear about a Gary Wilson Senior. So who was he?
 
 [GFX: fast polaroid montage, one per beat] [SFX: shutter on each]
 
-In his spare time, Gary performs poetry at the talent show.
+And when he's not guarding secret formulas, Gary has hobbies. In Culture Shock, he does poetry at the talent show.
 
 [CLIP: Squidward: "And now, poetry. By... Gary." / Gary: "Meow, meow, meow, meow." / Sandy: "Oh, he has such a way with words."]
 
-He plays the violin while SpongeBob cries over a pile of onions. He plays a clarinet. And in Library Cards, in twenty eighteen, he's sitting in an armchair reading a cookbook called Cooking Without Salt.
+He plays the violin while SpongeBob cries over a pile of onions. He plays a clarinet. And in the season eleven episode Library Cards, he's chilling in an armchair reading a cookbook called Cooking Without Salt.
 
-Salt is the classic way to kill a snail. SpongeBob even says it to Gary's face at bedtime.
+Now, salt is the classic way to kill a snail, and SpongeBob knows it, because he says it to Gary's face at bedtime.
 
 [CLIP: SpongeBob (Sleepy Time): "Oh, Gary, you know what they say. Curiosity salted the snail."]
 
-Gary did the reading.
+So Gary went and found the one cookbook with no salt in it. This dude did his research.
 
-## CHAPTER 3: THAT IS NOT A SNAIL (6:48 to 9:13)
+## FAKE ENDING
 
-[GFX: chapter card "3. THAT IS NOT A SNAIL"] [SFX: whoosh]
+[GFX: fake end screen, "THANKS FOR WATCHING"] [SFX: ding]
 
-Which raises the real question. Is Gary even a snail?
+So that's it. Gary's just a really, really smart snail. Thanks for watching.
+
+[SFX: record scratch]
+
+Is what I'd say, if I was sure Gary was actually a snail.
+
+## PART THREE: IS GARY EVEN A SNAIL?
+
+[GFX: chapter card "PART 3: IS GARY EVEN A SNAIL?"] [SFX: whoosh]
+
+Part three. Is Gary even a snail?
 
 [GFX: newspaper clipping style card, quoting the outlet] [SFX: typewriter]
 
-Stephen Hillenburg, who created this show, taught marine biology at the Orange County Marine Institute before he went into animation. He knew what a sea snail looks like, and Gary doesn't look like one.
+Stephen Hillenburg, the guy who created SpongeBob, taught marine biology at the Orange County Marine Institute before he got into animation. He knew exactly what a sea snail looks like, and Gary doesn't really look like one.
 
 [GFX: side-by-side diagram, eyes at tentacle tips vs eyes at base] [SFX: pop]
 
-On land snails, the eyes sit at the very tips of the long tentacles. A lot of sea snails keep their eyes down at the base instead. Gary's eyes are on the tips, like something you'd find on a garden wall. To be fair to him, conchs carry their eyes up on stalks too, so he's got one defense.
+On land snails, the eyes sit right at the tips of the long tentacles. A lot of sea snails keep their eyes down at the base instead. Gary's eyes are on the tips, like a snail you'd find on a garden wall.
 
-Then there's the voice. Gary meows like a cat. On Opposite Day, he does the opposite of a cat.
+And before this floods the comments, yes, I know conchs carry their eyes up on stalks too. So Gary's got one defense.
+
+Then there's the noise. Gary meows like a cat, and in the season one episode Opposite Day, he does the opposite of a cat.
 
 [CLIP: SpongeBob: "Gary, where's your holiday spirit?" / Gary: "Woof."]
 
-I searched every transcript for Gary speaking in actual sentences, in the show and the movies. It happens twice. Once inside a dream, and once through a translator collar. Everything else is meows, and the odd bark.
+I also searched for every time Gary talks in actual sentences, in the show and the movies. It happens twice, once in a dream and once through a translator collar. Everything else is meowing, plus the odd bark.
 
-[GFX: polaroid "KARATE ISLAND · 2006"]
+[GFX: polaroid "KARATE ISLAND · SEASON 4 · 2006"]
 
-And then there's the shell. In Karate Island, SpongeBob opens it up "to check under the hood" and climbs inside. There's a room in there, with a light bulb and a picture on the wall, still trashed from New Year's Eve, and he finds his favorite T-shirt.
+And then there's the shell. Remember how I said we'd end up inside it? In the season four episode Karate Island, SpongeBob opens Gary's shell "to check under the hood" and climbs in, and there's a room in there, with a light bulb and a picture on the wall. It's still a mess from New Year's Eve, and SpongeBob finds his favorite T-shirt in it.
 
-In Pineapple Invasion, Plankton climbs in too, convinced the formula is hidden in there.
+Then in Pineapple Invasion, Plankton climbs in there too, because he's convinced that's where the formula is.
 
 [CLIP: Plankton: "SpongeBob's hidden the secret formula inside Gary's shell!"]
 
-Inside, there's a tunnel full of junk, then a spiral staircase with stained-glass windows. Plankton gets lost.
+And it goes way deeper than a shell should. There's a tunnel full of junk, then a spiral staircase with stained-glass windows, and Plankton gets lost.
 
 [CLIP: Plankton: "Ha! I lost him! And now I'm lost!"]
 
-Then he falls down a spiral and lands at the bottom.
+Then he falls all the way down and lands at the bottom.
 
 [CLIP: Plankton: "My head! I must be in the center of the shell!"]
 
-In a real snail, the shell is where the organs live. Gary keeps a T-shirt in his.
+In a real snail, the shell is where the organs are. Gary keeps a T-shirt in his. You're telling me that's a snail?
 
 [GFX: "DARK FACT" card, NIH source line] [SFX: hit]
 
-Honestly, Gary being fake is the good news, because real sea snails are scarier. Cone snails hunt with a venom harpoon, there's no antivenom, and a medical review in twenty sixteen counted thirty-six recorded human deaths from them, most of those from one species, the geographic cone.
+Quick side note. If Gary isn't a real snail, that's honestly good news, because real sea snails are way scarier. Cone snails hunt by firing a venom harpoon, and there's no antivenom for it. A medical review in twenty sixteen counted thirty-six recorded human deaths, most of them from one species, the geographic cone.
 
-Bikini Bottom got the snail that plays clarinet. It could have been a lot worse.
+So yeah, Bikini Bottom got the snail that plays clarinet. Could've been a lot worse.
 
-## RAGEBAIT + CTA (9:13 to 9:34)
+## RAGEBAIT + CTA
 
 [GFX: ranking card, "SMARTEST IN BIKINI BOTTOM" 1. Gary 2. Sandy] [SFX: stamp]
 
-So, going purely on what the show has put on screen, Gary is the smartest character in SpongeBob. Sandy is second. Fight me in the comments.
+So if we're going purely off what the show puts on screen, Gary is the smartest character in SpongeBob. Sandy's second, and honestly, it's not that close. Fight me in the comments.
 
 [GFX: "FIGHT ME in the comments" card]
 
-If you're enjoying this, subscribing is free. Gary would do it himself, but somebody has to pay the electric bill. It really does help the channel.
+And if you're enjoying this, subscribing is free. Gary would do it himself, but somebody's got to pay the electric bill. It genuinely helps the channel a ton.
 
-## CHAPTER 4: THREE ORIGIN STORIES (9:34 to 11:33)
+## PART FOUR: WHERE DID GARY EVEN COME FROM?
 
-[GFX: chapter card "4. THREE ORIGIN STORIES"] [SFX: whoosh]
+[GFX: chapter card "PART 4: WHERE DID GARY COME FROM?"] [SFX: whoosh]
 
-For a pet this capable, you'd think the show would know where he came from. It has three answers.
+Part four. Where did Gary even come from?
 
-[GFX: polaroid "PLANKTON'S PET · 2013"]
+You'd think the show would at least know where SpongeBob got him. Well, it has three different answers.
 
-On January nineteenth, twenty thirteen, SpongeBob helps Plankton pick out a pet, and he looks straight at the camera for this one.
+[GFX: polaroid "PLANKTON'S PET · SEASON 9 · 2013"]
+
+In the season nine episode Plankton's Pet, SpongeBob helps Plankton pick out a pet, and he looks straight at the camera when he says this.
 
 [CLIP: SpongeBob: "You should try the local animal shelter. That's where I found my Gary."]
 
-A year earlier, in Treats!, it was the pound. You could argue that's the same place.
+Okay, a shelter. But remember the framed photo in Treats!? There, it was the pound. You could argue that's the same place, so fine.
 
 [GFX: polaroid "SPONGE ON THE RUN · 2020"]
 
-Then in twenty twenty, Sponge on the Run shows us the day they met, and it's neither one.
+But then the twenty twenty movie Sponge on the Run shows us the actual day they met, and it's neither of those.
 
 [CLIP: SpongeBob: "Oh, Gary... I loved you since the first day we met."]
 
 [GFX: on-screen sign reads "CAMP CORAL"]
 
-Young SpongeBob is sitting on a rock at summer camp eating a Krabby Patty, a pair of eyes peeks up from behind the rock, and there's baby Gary, out in the wild, with no owner and no paperwork.
+Young SpongeBob is sitting on a rock at summer camp, eating a Krabby Patty, and a pair of eyes peeks up from behind the rock. It's baby Gary, out in the wild, with no owner and no paperwork.
 
 [CLIP: Young SpongeBob: "Hello, little snail."]
 
+Remember this one, because it's going to matter in a minute.
+
 [GFX: three index cards "SHELTER" "POUND" "THE WILD", red string between them]
 
-So depending on who's telling it, Gary was adopted from a shelter, picked out at a pound, or found behind a rock at summer camp. That's the backstory of a guy in witness protection.
+So depending on who's telling the story, Gary was adopted from a shelter, picked out of a pound, or found behind a rock at summer camp. That's the backstory of a guy in witness protection.
 
-[GFX: polaroid "HAVE YOU SEEN THIS SNAIL? · 2005"]
+[GFX: polaroid "HAVE YOU SEEN THIS SNAIL? · SEASON 4 · 2005"]
 
-And the show has been very clear about what happens to snails who end up with the wrong owner. On November eleventh, two thousand five, Gary runs away and gets picked up by an old lady who calls him Miss Tuffsy and feeds him around the clock. Then, while she's checking on the meatloaf, Gary opens a closet door, and a pile of empty snail shells comes pouring out on top of him.
+And the show's been pretty clear about what happens to snails with the wrong owner. In the season four special Have You Seen This Snail?, Gary runs away and gets taken in by an old lady who calls him Miss Tuffsy and feeds him around the clock. While she's checking on the meatloaf, Gary opens a closet, and a pile of empty snail shells comes pouring out on top of him.
 
-By this point he's been fed so much that his body is splitting out of his own shell. Then the photo on her wall speaks up. It's Gramma, surrounded by snails, and the snails have one piece of advice.
+By now he's been fed so much that his body is bursting out of his own shell. Then a photo on the wall starts talking. It's Gramma, surrounded by snails, and the snails have one piece of advice.
 
 [CLIP: Snails in the photo: "Run!"]
 
-The episode never says what happened to them.
+And the episode never tells us what happened to them. For a kids' show, that's kind of messed up.
 
-## CHAPTER 5: THE FILE (11:33 to 14:39)
+## PART FIVE: THE FILE
 
-[GFX: chapter card "5. THE FILE"] [SFX: whoosh]
+[GFX: chapter card "PART 5: THE FILE"] [SFX: whoosh]
 
-Which brings us to the file.
+Part five. The file.
+
+Now, people have been calling Gary an alien for years, mostly based on stuff from the episodes. What doesn't come up is the paperwork.
 
 [GFX: Copyright Office record screenshot, "PRE000011276" highlighted] [STAMP: "U.S. GOVERNMENT RECORD"] [SFX: stamp]
 
-On February twenty-seventh, twenty twenty, Paramount Animation filed a preregistration with the U.S. Copyright Office for The SpongeBob Movie: Sponge on the Run. That's something a studio can file while a movie is still being made, and it comes with a short description. Here it is, word for word.
+On February twenty-seventh, twenty twenty, Paramount Animation filed a preregistration with the U.S. Copyright Office for The SpongeBob Movie: Sponge on the Run. Basically, a studio can file one while a movie's still being made, and it comes with a short description of the plot. Here it is, word for word.
 
 [GFX: description text, words highlight as read]
 
@@ -257,46 +278,50 @@ On February twenty-seventh, twenty twenty, Paramount Animation filed a preregist
 
 [SFX: record scratch]
 
-So at least on paper, the plan was cats, and the cats needed Gary to wake up their god. The record says work on it started in June twenty eighteen. And if you search the Copyright Office database for the word Galcatacus, this is the only record that comes back.
+Did you catch that? At least on paper, the villains were cats, and they needed Gary to free their god. Work on it started in June twenty eighteen, and if you search the Copyright Office database for Galcatacus, this is the only record that comes back.
 
-Why would cats need a snail to free their god? The record doesn't say. The concept art might.
+So why would a bunch of cats need a snail to free their god? The record doesn't say. But the concept art might.
 
 [GFX: off-screen source index card: "ARTIST'S PORTFOLIO"]
 
-Kristina Vardazaryan's portfolio has a page called "Sponge Bob Movie". There are cats with weapons on it, so we know which version of the movie it was for. On that same page there's a whole town built for snails, with houses shaped like shells. There's baby Gary on a cliff with two grown snails. In a closer painting, those two snails are wearing gold crowns. There's an escape pod blasting out of a hatch. And there's Gary, sealed inside a glass dome.
+An artist named Kristina Vardazaryan has a page in her portfolio called "Sponge Bob Movie". There are cats with weapons on it, so we know which version it was for. On that same page there's a whole town built for snails, with houses shaped like shells. There's an escape pod blasting out of a hatch, and there's Gary, sealed inside a glass dome.
+
+And then there's this one, with baby Gary on a cliff next to two grown-up snails. In a closer painting, those two snails are wearing gold crowns.
+
+Remember baby Gary at Camp Coral, alone behind a rock, no parents anywhere? In this version, he had parents, and they had crowns.
 
 [ARCHIVAL: Universal Newsreel rocket launch, 1950s/60s] [SFX: whoosh]
 
-Put those in order and you get Superman. A baby from a royal family in a world full of snails, sent away in a pod, landing somewhere he doesn't belong, and raised by a sponge who thinks he's a pet. I'm putting paintings in order here, so the sequence is my guess. The crowns are in the paintings.
+Now, put those paintings in order and you basically get Superman. A royal baby from a town full of snails gets sent away in a pod and raised by a sponge who thinks he's a pet. To be clear, the order is my guess, so take that however far you want. The crowns are real, though. They're in the paintings.
 
 [GFX: stamp "SCRAPPED"] [SFX: stamp]
 
-That version is gone. The movie that came out in twenty twenty has no cats and no snail town.
+But that version of the movie is gone. The Sponge on the Run that actually came out has no cats and no snail town.
 
-But look at what survived. In the real movie, Gary still gets kidnapped, this time for King Poseidon, who rubs snails on his face for the slime.
+Except look at what survived. In the real movie, Gary still gets kidnapped, this time for King Poseidon, who rubs snails on his face for the slime.
 
 [CLIP: Chancellor: "Here you go, sire. Your royal snail." / Poseidon: "Oh, oh, oh, thank you. This mollusk has the rejuvenating power of a thousand facials."]
 
-When one runs dry, he throws it away and asks for another.
+And when a snail runs dry, he just tosses it and asks for a new one.
 
 [CLIP: Poseidon: "Take it away! Bring me another sea snail at once!"]
 [CLIP: Chancellor: "We're out of snails. In fact, the entire snail population has been... What's the word? Oh yeah, depleted."]
 
 That's why they come for Gary.
 
-So Gary is still the one snail everybody wants, and the word "royal" survived the rewrite. It just moved off his parents' heads and onto his job title.
+So even after the rewrite, Gary's still the one snail everybody wants, and the word "royal" made it into the final movie. It just moved off his parents' heads and onto his job title.
 
-## ENDING (14:39 to 15:29)
+## ENDING
 
-[GFX: polaroid "CHATTERBOX GARY · 2018"]
+[GFX: polaroid "CHATTERBOX GARY · SEASON 11 · 2018"]
 
-On February twelfth, twenty eighteen, the show finally gave Gary a voice outside a dream. SpongeBob buys him a translation collar, and the first thing Gary does, after a mic check, is call him Papa Bob. SpongeBob is thrilled, and asks what he dreams about.
+Which brings us to the one time the show let Gary talk in full sentences outside of a dream. In the season eleven episode Chatterbox Gary, SpongeBob buys him a collar that translates his meows, and after a mic check, Gary calls him Papa Bob. SpongeBob is thrilled, so he asks what Gary dreams about.
 
-[CLIP: Gary's collar: "Mostly, I dream I'm flying above it all." / SpongeBob: "Oh, that's sweet." / Gary's collar: "While I breathe fiery destruction upon my enemies."] (caption wording: see the open question in the log)
+[CLIP: Gary's collar: "Mostly, I dream I'm flying above it all." / SpongeBob: "Oh, that's sweet." / Gary's collar: "While I breathe fiery destruction upon my enemies."]
 
 [Hold on the vision: Gary over Bikini Bottom, the fire, the town running] [no SFX]
 
-SpongeBob gulps and moves on to question two. Gary's long-term goal, by the way, is to finish restoring his hot rod. It's shaped like his shell. So he does drive.
+SpongeBob gulps and moves on to question two. By the way, Gary's long-term goal is finishing his hot rod, and it's shaped like his shell. So yeah, he does drive.
 
 Eighteen years before that, in a library inside his own head, Gary had already warned him.
 
@@ -309,26 +334,27 @@ Eighteen years before that, in a library inside his own head, Gary had already w
 ---
 
 ## Word count and timing
-Estimated at 152 wpm for voiceover, plus clip length and about 0.8 s of handle per clip. The CTA lands at about the 60% mark, the same spot as in Family Trees and Krabby Formula.
+Estimated at 152 wpm for voiceover, plus clip length and about 0.8 s of handle per clip (same method as v1). The CTA lands at about 58% (9:42).
 
 | Section | VO words | Clips | Est. length | Starts at |
 |---|---|---|---|---|
-| COLD OPEN | 131 | 1 | 0:55 | 0:00 |
-| GROUND RULES | 60 | 0 | 0:23 | 0:55 |
-| CHAPTER 1: THE PET RUNS THE HOUSE | 320 | 7 | 2:43 | 1:19 |
-| CHAPTER 2: HE KNOWS EXACTLY WHAT HE'S DOING | 317 | 7 | 2:44 | 4:03 |
-| CHAPTER 3: THAT IS NOT A SNAIL | 327 | 4 | 2:25 | 6:48 |
-| RAGEBAIT + CTA | 52 | 0 | 0:20 | 9:13 |
-| CHAPTER 4: THREE ORIGIN STORIES | 267 | 4 | 1:59 | 9:34 |
-| CHAPTER 5: THE FILE | 413 | 3 | 3:05 | 11:33 |
-| ENDING | 92 | 3 | 0:49 | 14:39 |
-| **Total** | **1979** | **29** | **15:29** | |
+| COLD OPEN | 127 | 1 | 0:53 | 0:00 |
+| PART ONE: WHO ACTUALLY RUNS THE PINEAPPLE? | 382 | 7 | 3:07 | 0:53 |
+| PART TWO: DOES HE KNOW EXACTLY WHAT HE'S DOING? | 329 | 6 | 2:43 | 4:01 |
+| FAKE ENDING | 26 | 0 | 0:10 | 6:44 |
+| PART THREE: IS GARY EVEN A SNAIL? | 386 | 4 | 2:48 | 6:54 |
+| RAGEBAIT + CTA | 60 | 0 | 0:24 | 9:42 |
+| PART FOUR: WHERE DID GARY EVEN COME FROM? | 309 | 4 | 2:16 | 10:06 |
+| PART FIVE: THE FILE | 482 | 3 | 3:32 | 12:22 |
+| ENDING | 102 | 3 | 0:53 | 15:54 |
+| **Total** | **2203** | **28** | **16:47** | |
 
-This runs about two and a half minutes over the 13:00 in the outline, in the same range as Family Trees (14:18) and Krabby Formula (15:36). If you want it at 13:00, these cuts don't break anything:
-1. The cone snail aside in Chapter 3 (about 25 s).
-2. The Secret Box beat in Chapter 2 (about 20 s).
+That's about 78 seconds longer than v1 (15:29), because Spot's way of talking takes more words ("Part one.", "Quick side note", the fake ending, the reactions). The Secret Box beat is already cut. If you want it closer to 15:00, these cuts don't break anything:
+1. The cone snail side note in part three (about 25 s).
+2. The Gary Wilson Junior beat in part two (about 20 s).
 3. The second police clip in Tutor Sauce (about 6 s).
 4. The Poseidon "another sea snail" clip (about 5 s).
+5. The "people have been calling Gary an alien" line at the top of part five (about 9 s). Only cut it if you'd rather not point at the existing theory at all.
 
 ## Verification log
 Every quoted line was located in the episode audio with faster-whisper (small.en, word timestamps; medium.en where two readings disagreed), and every described action was checked on frames. Times are seconds into the source file listed. Sources: Internet Archive DVD rips (Season 1 discs 1–3, Season 2 discs 1–3, Season 8 disc 4, Season 9 discs 2 and 4, Third 100 disc 4 title 4), the Sponge on the Run Blu-ray rip (parts 6 and 7), and two captioned DVD rips used for checking only.
@@ -359,7 +385,7 @@ Every quoted line was located in the episode audio with faster-whisper (small.en
 | Your Shoe's Untied: SpongeBob in bed, Gary meows (3 audible), "Just leave me and my untied shoes alone, Gary." → roar → "Okay, Gary. You have my attention." | s2d1.mp4 663.6–681.3 | matched; the roar has no words (whisper skips it) | 672 SpongeBob on bed; 677.5 Gary rearing up, mouth wide, SpongeBob blown off the bed; 678.5 SpongeBob on the floor | VERIFIED. Script says "a few times" (the wiki's four includes one off-screen) |
 | Your Shoe's Untied: Gary ties the shoe; shoes under his shell; record player under the shell | s2d1.mp4 686–696 | "Gary! Well, I'll be. You can tie sho-" 686.5–690 | 686 eye stalks tying a bow; 692 two-tone shoes under Gary; 696 shell tipped up, record player underneath | VERIFIED. Corrected "record inside the shell" to "record player under the shell" |
 | Gary Takes a Bath: SpongeBob on the ladder sprays "Gary" in the tree → it's a gramophone with a shell-painted horn and fake eye stalks; "Oh, no! I bathed Gary too hard and removed his skin."; ladder taken; "Bring that ladder back this instant." | s2d2.mp4 6725.1–6761.1 | matched | 6726 SpongeBob with ladder; 6736 spraying the silhouette; 6744 gramophone decoy; 6748 SpongeBob's line; 6756 SpongeBob stranded on the branch, ladder gone | VERIFIED |
-| The Secret Box: "Good idea, hey, Gary?" / Gary (deep): "No." / "Oh, what do you know? You're a snail." | s2d2.mp4 8584.8–8590.3 | matched. Audio is a deep "No" (the wiki writes "Meeh-No"); "eh"/"hey" is ambiguous, so the caption uses "eh" | 8585 SpongeBob in underwear by bed; 8587.3 Gary on newspapers, mouth open | VERIFIED |
+| (v2: cut from the script, kept here for reference) The Secret Box: "Good idea, hey, Gary?" / Gary (deep): "No." / "Oh, what do you know? You're a snail." | s2d2.mp4 8584.8–8590.3 | matched. Audio is a deep "No" (the wiki writes "Meeh-No"); "eh"/"hey" is ambiguous, so the caption uses "eh" | 8585 SpongeBob in underwear by bed; 8587.3 Gary on newspapers, mouth open | VERIFIED |
 | Something Smells: Gary plays the violin while SpongeBob cries over onions | s2d1.mp4 1474.3–1485 | "Ah, here we go! Onions! Ready, Gary?" / "Meow." | 1479 Gary bowing a violin; 1482–1485 SpongeBob slicing onions, eyes streaming | VERIFIED |
 | Have You Seen This Snail?: closet door opens, empty shells pour out onto Gary; Gramma "Oh, the meatloaf's not quite ready yet, but Gramma knows how hungry you are, Miss Tuffsy. So she whipped up a quick batch of cookies."; Gary's body bulging out of his shell; snails in a framed photo of Gramma yell "Run!" | wheres_gary.mp4 (DVD with burned-in captions, verification only) 1231–1255.4 | matched (audio "Grandma"/"Gramma", the caption reads GRAMMA) | 1232.5 Gary opening the door; 1234–1235 shells spilling out; 1250 Gramma with cookies; 1252–1253.5 Gary's body bursting the strap and his shell cracking; 1255 photo of Gramma with about a dozen snails, caption "SNAILS: Run!" | VERIFIED. **Render needs a clean source** (first-100 disc 08 ISO) |
 | Sponge on the Run: Chancellor "Here you go, Sire. Your royal snail."; Poseidon "Oh, oh, oh, thank you. This mollusk has the rejuvenating power of a thousand facials."; "Is it empty?"; "Take it away! Bring me another sea snail at once!"; "Okay, full disclosure, man. We're out of snails. In fact, the entire snail population has been... What's the word? Oh yeah, depleted." | sotr_06.mp4 (Blu-ray rip part 6 of 28) 95.2–133.0 | matched. "facials" confirmed by medium.en (small heard "face shields"); audio has "sea snail", the wiki has "snail" | 96 snail presented; 101/108 Poseidon rubbing a snail on his face; 113 Poseidon; 123–131 Chancellor | VERIFIED |
@@ -399,9 +425,10 @@ Every quoted line was located in the episode audio with faster-whisper (small.en
 | Cone snails: venom harpoon, no antivenom, 36 recorded deaths, most of them from the geographic cone | NIH/NCBI StatPearls "Cone Snail Toxicity"; PubMed 27285461 (2016 review) |
 
 ## Open questions for you
-1. **Chatterbox Gary, one word.** "Mostly, I dream **I'm** flying above it all" or "dream **of** flying"? Two of three speech models hear "I'm". The 9-second clip is attached; it only matters for the on-screen caption.
-2. **Spot's Gary ALIEN Theory video.** I still couldn't read it (YouTube blocks this machine). If you paste its transcript, I'll check whether he used the copyright record or the paintings before we lock the script.
-3. **"LITERALLY" in the title.** The record says cats want Gary to free their god, and the paintings show a pod launching. The script never claims Gary is from space, only that the scrapped version gave him a royal snail family somewhere else and a pod. I think that's fair for the title, but it's your call.
+1. **Does it sound like Spot now?** The breakdown of his moves and what was borrowed is in `research/spot_style_notes.md`. None of his lines are reused, only his techniques.
+2. **Overlap with Spot's Gary ALIEN Theory video.** He used eleven of our scenes, including **the Chatterbox Gary fire dream as his final piece of evidence**. He has none of our part four or part five material (copyright filing, concept paintings, Poseidon, origin stories, the closet of shells). I kept the fire dream as our ending because it's the strongest clip we have and it matches the "giant Gary over Bikini Bottom" thumbnail, but his viewers will recognize it. If you'd rather end on something only we have, the alternative is to end part five on "That's why they come for Gary." and move Chatterbox Gary into part three, where the "talks twice" line is.
+3. **Chatterbox Gary, one word.** This is now three speech recognizers to one for "dream **I'm** flying": YouTube's own auto-captions (from Spot's transcript) agree with medium.en and tiny.en. The caption stays "I'm" unless your ear says otherwise.
+4. **"LITERALLY" in the title.** Same as v1. The script never claims Gary is from space, only that the scrapped version had a royal snail family, a snail town and a pod.
 
 ## Notes for Stage 3/4 (rendering)
 - Two of the verified scenes come from DVD rips with captions burned into the picture: **Have You Seen This Snail?** and **Karate Island**. Clean sources are the First-100 ISO discs 08 and 09, to be downloaded and converted before the render.
