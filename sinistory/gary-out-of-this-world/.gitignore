@@ -1,0 +1,7 @@
+# Repo is public: keep copyrighted media and renders out of git.
+media/
+renders/
+*.mp4
+*.mov
+*.wav
+*.mp3
