@@ -30,8 +30,8 @@ COURIER = lambda s: font('courier-prime', s)
 # so a new take only needs a new words file. The VO is cut in three pieces:
 # the episode clip goes in after "Then he says this." (+3.6 s) and a 0.4 s gap
 # is opened after "shoes." for the record scratch (+4.0 s total).
-VO_FILE = os.path.join(G, 'media', 'vo', 'test60_vo_v3.mp3')
-WORDS = json.load(open(os.path.join(G, 'media', 'vo', 'test60_vo_v3_words.json')))
+VO_FILE = os.path.join(G, 'media', 'vo', 'test60_vo_v4.mp3')
+WORDS = json.load(open(os.path.join(G, 'media', 'vo', 'test60_vo_v4_words.json')))
 
 def _find(word, n):
     hits = [i for i, w in enumerate(WORDS) if w[0].strip('.,?!') == word]
