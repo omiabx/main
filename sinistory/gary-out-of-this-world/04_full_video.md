@@ -1,7 +1,7 @@
 # Stage 4: Full video
 
-**File:** `renders/full.mp4` (not in git; sent directly)
-**Specs:** 15:41.8, 1920x1080, 30 fps, H.264 High (CRF 17), AAC 320k stereo 48 kHz, −13.8 LUFS integrated, −1.4 dBTP, LRA 3.9 LU
+**Files:** `renders/full_upload.mp4` (sent; 3.0 Mbps two-pass, 366 MiB, to fit the 400 MiB chat limit) and `renders/full_master_crf17.mp4` (master, 613 MiB, not sendable here). Neither is in git.
+**Specs:** 15:41.8, 1920x1080, 30 fps, H.264 High, AAC 320k stereo 48 kHz, −13.8 LUFS integrated, −1.4 dBTP, LRA 3.9 LU
 **Edit:** 215 shots, 28 original-audio clips, 62 synthesized SFX. No music, ambience or noise beds.
 **Voiceover:** ElevenLabs eleven_v4, Jeremy (snODv2VnG1inLn1Ba0dk), stability 0.60, similarity 0.60, English. Nine section takes in `media/vo/full/`; the cold open is the approved style-test take.
 
