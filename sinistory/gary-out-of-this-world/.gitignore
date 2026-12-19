@@ -5,3 +5,4 @@ renders/
 *.mov
 *.wav
 *.mp3
+__pycache__/
