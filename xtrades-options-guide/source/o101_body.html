@@ -1,0 +1,110 @@
+<!-- ============ PAGE 1 ============ -->
+<div class="banner">
+  <div class="kicker">Options 101</div>
+  <h1>What Are <span style="color:#1ABCE7">Options</span><span style="color:#7B5CF0">?</span></h1>
+  <p class="lead">Everything a beginner needs to understand options, in 3 pages. No jargon you can't handle and no math you can't do on a phone calculator.</p>
+</div>
+
+<div class="big1">
+  <div class="h">Options in one sentence</div>
+  <p>An option is a <b>contract</b> that gives you the <b>right, but not the obligation</b>, to buy or sell <b>100 shares</b> of a stock at a <b>set price</b>, on or before a <b>set date</b>.</p>
+</div>
+
+<div class="co plain">
+  <div class="h">Think of it like a deposit</div>
+  <p>A house is for sale at $300,000. You pay the owner $5,000 to lock in that price for 60 days. If the neighborhood booms and the house is now worth $350,000, you still get it for $300,000, and your $5,000 turned into a $50,000 edge. If prices drop, you walk away. You only lose the $5,000. <b>That deposit is an option.</b> The $5,000 is the <i>premium</i>, $300,000 is the <i>strike price</i>, and 60 days is the <i>expiration</i>.</p>
+</div>
+
+<h2>The two types: calls and puts</h2>
+<div class="cp">
+  <div class="call">
+    <div class="cph"><span>&#9650;</span><div><b>Call option</b><em>You think the stock goes <u>up</u></em></div></div>
+    <p>The right to <b>buy</b> 100 shares at the strike price. It gains value as the stock rises above the strike.</p>
+    <div class="eg"><b>Example:</b> XYZ is $100. A $105 call pays off if XYZ climbs well above $105 before expiration.</div>
+  </div>
+  <div class="put">
+    <div class="cph"><span>&#9660;</span><div><b>Put option</b><em>You think the stock goes <u>down</u></em></div></div>
+    <p>The right to <b>sell</b> 100 shares at the strike price. It gains value as the stock falls below the strike.</p>
+    <div class="eg"><b>Example:</b> XYZ is $100. A $95 put pays off if XYZ drops well below $95 before expiration.</div>
+  </div>
+</div>
+
+<h2>How to read an option</h2>
+<p class="muted small" style="margin-top:-4px">This is what you'll see in an alert or on your broker's screen.</p>
+<div class="anat">
+  <div class="a1"><span>XYZ</span><i>Ticker</i><em>The stock it's tied to</em></div>
+  <div class="a2"><span>Jan 15</span><i>Expiration</i><em>When the contract ends</em></div>
+  <div class="a3"><span>$105</span><i>Strike</i><em>The locked-in price</em></div>
+  <div class="a4"><span>Call</span><i>Type</i><em>Call (up) or put (down)</em></div>
+  <div class="a5"><span>@ $2.00</span><i>Premium</i><em>Price per share</em></div>
+</div>
+<div class="math">One contract controls <b>100 shares</b>, so the real cost is <b>$2.00 &times; 100 = $200</b>. That $200 is the most you can lose when you buy an option.</div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="pb"></div>
+<h2 style="margin-top:0">How you make (or lose) money</h2>
+<p>Let's follow the contract above. XYZ trades at <b>$100</b>. You expect it to rise, so you buy <b>1 XYZ $105 call</b>, 30 days out, for <b>$2.00</b> ($200 total).</p>
+<div class="chartbox">{{CALLCHART}}</div>
+<table class="t sc">
+  <tr><th>If XYZ is at expiration&hellip;</th><th>Option is worth</th><th>Your profit / loss</th><th>What happened</th></tr>
+  <tr><td><b>$115</b></td><td>$10.00 ($1,000)</td><td class="g">+$800 (+400%)</td><td>Big move up. $10 above the strike.</td></tr>
+  <tr><td><b>$107</b></td><td>$2.00 ($200)</td><td>$0</td><td>Breakeven: strike + premium paid.</td></tr>
+  <tr><td><b>$104</b></td><td>$0</td><td class="r">&minus;$200 (&minus;100%)</td><td>Up 4%, but never passed the strike.</td></tr>
+  <tr><td><b>$90</b></td><td>$0</td><td class="r">&minus;$200 (&minus;100%)</td><td>Loss is capped at what you paid.</td></tr>
+</table>
+
+<div class="duo">
+  <div class="co tip"><div class="h">You don't have to wait</div>
+    <p>Most traders <b>sell the option before expiration</b> to lock in a profit or cut a loss. You never need to buy the 100 shares.</p></div>
+  <div class="co warn"><div class="h">The catch</div>
+    <p>The stock has to move <b>far enough</b> and <b>fast enough</b>. Being right about direction isn't enough if it's too little, too late.</p></div>
+</div>
+
+<h2>What moves an option's price</h2>
+<div class="forces">
+  <div class="c1"><b>1. The stock price</b><p>The main driver. Calls rise when the stock rises; puts rise when it falls. <i>Delta</i> tells you roughly how much: a 0.50 delta option moves about $0.50 for every $1 the stock moves.</p></div>
+  <div class="c3"><b>2. Time</b><p>Options lose a little value every day, even if the stock doesn't move. This is <i>time decay</i> (theta), and it speeds up in the last 30 days.</p></div>
+  <div class="c2"><b>3. Volatility</b><p>When big moves are expected (like before earnings), options get more expensive. After the news, that extra value can vanish overnight. This is <i>IV crush</i>.</p></div>
+</div>
+
+<!-- ============ PAGE 3 ============ -->
+<div class="pb"></div>
+<h2 style="margin-top:0">Words you'll hear every day</h2>
+<div class="gl">
+  <div><b>Premium</b>The price of the option. Quoted per share, so multiply by 100.</div>
+  <div><b>Strike price</b>The price you can buy (call) or sell (put) the stock at.</div>
+  <div><b>Expiration</b>The date the contract ends. Shorter = cheaper, but riskier.</div>
+  <div><b>DTE</b>"Days to expiration." A 30 DTE option has 30 days left.</div>
+  <div><b>In the money (ITM)</b>A call with the stock above the strike, or a put with the stock below it.</div>
+  <div><b>Out of the money (OTM)</b>The opposite. Cheaper, but needs a bigger move to pay off.</div>
+  <div><b>At the money (ATM)</b>Strike is about equal to the stock price.</div>
+  <div><b>Breakeven</b>Where you stop losing money at expiration. Calls: strike + premium.</div>
+  <div><b>Bid / ask</b>What buyers will pay / what sellers want. The gap is the <i>spread</i>.</div>
+  <div><b>Contract</b>One option. Controls 100 shares of the stock.</div>
+</div>
+
+<div class="cols2">
+  <div class="pc2 good"><b>Why traders use options</b>
+    <ul><li><b>Less money up front.</b> Control 100 shares for a fraction of the cost of buying them.</li>
+    <li><b>Defined risk.</b> When you buy, the most you can lose is the premium.</li>
+    <li><b>Profit either way.</b> Calls for up moves, puts for down moves.</li></ul></div>
+  <div class="pc2 bad"><b>The risks to respect</b>
+    <ul><li><b>They can go to zero.</b> Losing 100% of a trade is common.</li>
+    <li><b>Time works against you.</b> Every day you hold, the option loses some value.</li>
+    <li><b>Moves are amplified.</b> A 3% stock move can mean a 30%+ swing in the option.</li></ul></div>
+</div>
+
+<h2>Your first steps</h2>
+<div class="steps4">
+  <div><span class="sn">1</span><b>Paper trade first</b><p>Practice with fake money on your broker's simulator for 2&ndash;4 weeks.</p></div>
+  <div><span class="sn">2</span><b>Start with 1 contract</b><p>Keep each trade's risk to 1&ndash;2% of your account.</p></div>
+  <div><span class="sn">3</span><b>Buy enough time</b><p>Beginners do better with 30+ days to expiration.</p></div>
+  <div><span class="sn">4</span><b>Ask questions</b><p>Nothing is too basic. Post it in <b>#questions</b></p></div>
+</div>
+
+<div class="co xt">
+  <div class="h">Keep learning</div>
+  <p>Ready for the next step? Grab the <b>Beginner Options Playbook</b> and follow along with the traders in the server. Every expert in here started exactly where you are now.</p>
+</div>
+
+<p class="disc"><b>Important:</b> For education only; not financial, investment, legal, or tax advice. Options carry substantial risk, and you can lose the entire amount you put into a trade. All tickers and prices are made-up examples. Before trading options, read <i>Characteristics and Risks of Standardized Options</i> from the Options Clearing Corporation.</p>
