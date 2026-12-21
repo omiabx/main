@@ -1,0 +1,21 @@
+# SpongeBob clip candidates (YouTube)
+
+- 01a_NastyPatty_bury: https://www.youtube.com/watch?v=6lR1wUh-4Jk
+- 01b_NastyPatty_bury_alt: https://www.youtube.com/watch?v=GzC8dCqdz7Y
+- 01c_NastyPatty_inspector_pass: https://www.youtube.com/watch?v=hhXpKUbcum4
+- 01d_NastyPatty_inspector_pass_alt: https://www.youtube.com/watch?v=roU9w4Dv2Rc
+- 02a_OneCoarseMeal_whale: https://www.youtube.com/watch?v=PQu2yQBWEic
+- 02b_OneCoarseMeal_whale_alt: https://www.youtube.com/watch?v=qik4f9qAT-Y
+- 03a_EnemyInLaw: https://www.youtube.com/watch?v=owQrvzo0sqI
+- 03b_EnemyInLaw_robot_alt: https://www.youtube.com/watch?v=7jVGpiuo9JM
+- 04a_MaunaLoa: https://www.youtube.com/watch?v=_WVXLaZ97Nc
+- 04b_MaunaLoa_alt: https://www.youtube.com/watch?v=StiOkiK6Ph4
+- 05a_Fiasco_art: https://www.youtube.com/watch?v=-sA2vzX39kQ
+- 05b_Fiasco_art_alt: https://www.youtube.com/watch?v=QDydtLDjk-4
+- 06_GooGooGas_babies: https://www.youtube.com/watch?v=sSUwFUtM5Fs
+- 07a_JellyfishHunter_bike: https://www.youtube.com/watch?v=iYWAgyXA_xY
+- 07b_JellyfishHunter_factory: https://www.youtube.com/watch?v=oFIJDIpkvhA
+- 08a_Jailbreak: https://www.youtube.com/watch?v=TsSXiuExKM4
+- 08b_Jailbreak_alt: https://www.youtube.com/watch?v=5c-vB88WgeE
+- 09a_Movie_frozenKrabs: https://www.youtube.com/watch?v=OIt7j8K4CMc
+- 09b_Movie_frozenKrabs_alt: https://www.youtube.com/watch?v=-VutPP6KnzI
