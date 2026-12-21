@@ -1,6 +1,6 @@
 # Is Plankton REALLY a Worse Criminal Than Mr. Krabs?
 
-Draft 2. About 17 to 18 minutes with clips.
+Draft 2, with three lines corrected after checking the clips. About 17 to 18 minutes with clips.
 **[CLIP]** is footage you supply. **[GFX]** is an original graphic I build.
 
 ---
@@ -47,7 +47,7 @@ It's small stuff, so it's only a two, but he never gets in trouble for any of it
 
 But stealing isn't even close to the worst thing these two have done, so what happens when regular people get involved?
 
-In the episode Enemy In-Law, Plankton builds a giant robot that grabs people off the street and drops them inside the Chum Bucket. That's kidnapping, and he does it to a whole crowd. But the reason he does it is so they'll buy lunch, and once they find that out they just get annoyed and walk out. It's an eight for how bad it is, and since the kidnapping part actually worked, I'm giving him half. That's four points.
+In the episode Enemy In-Law, Plankton builds a giant robot that grabs people off the street and drops them inside the Chum Bucket. That's kidnapping, and he does it to a whole crowd. But the reason he does it is so they'll buy lunch, and once they find that out they just get annoyed and walk out. Then he falls in love with this lady, who turns out to be Mr. Krabs' mom, and he uses the same robot to burn a giant love letter into the middle of town. It's an eight for how bad all of that is, and nobody ever arrests him for it. But she does end up punching him all the way back across the street, so I'm giving him half. That's four points.
 
 **[CLIP: Enemy In-Law, the robot]**
 
@@ -55,11 +55,11 @@ Then in the episode Goo Goo Gas, he turns Mr. Krabs into a baby to get the key t
 
 **[GFX: PLANKTON 10]**
 
-So does Mr. Krabs have anything like this? Yeah, he does, and people don't talk about it enough. In the episode The Wreck of the Mauna Loa, he finds this old abandoned ride and opens it to the public without checking if it's safe. And obviously it isn't, because it breaks apart while there are people on it, including a kid. He does get arrested for this one, and the officer even tells him he'd be safer in prison because of how angry the parents are. That's a six, and he was caught, so he gets three points.
+So does Mr. Krabs have anything like this? Yeah, he does, and people don't talk about it enough. In the episode The Wreck of the Mauna Loa, he finds this old abandoned ride and opens it to the public without checking if it's safe. And obviously it isn't, because it breaks apart while there are people on it, including a kid. He does get arrested for this one, and the officer even tells him he'd be safer in prison because of how angry everyone is. That's a six, and he was caught, so he gets three points.
 
 **[CLIP: The Wreck of the Mauna Loa, the arrest]**
 
-And in the episode Jellyfish Hunter, he gets SpongeBob to catch as many jellyfish as he can, but he doesn't tell him what they're for. It turns out he has a whole factory where machines take the jelly out of them and throw them away after. What's really creepy is that when SpongeBob finds the place, Mr. Krabs is just working out on an exercise bike with his headphones on, like it's a normal day for him. SpongeBob ends up freeing them all, so that's another six with half the points.
+And in the episode Jellyfish Hunter, he gets SpongeBob to catch as many jellyfish as he can, but he doesn't tell him what they're for. It turns out he has a whole factory where machines take the jelly out of them and throw them away after. What's really creepy is that when SpongeBob finds the place, Mr. Krabs is just working out on an exercise bike with his headphones on, like it's a normal day for him. SpongeBob tries to break them out and he can't, but then Mr. Krabs brags that the door only opens if he says the word open. So obviously it opens, and they all get out. That's another six with half the points.
 
 **[GFX: PLANKTON 10, KRABS 8]**
 

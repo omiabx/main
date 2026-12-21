@@ -26,6 +26,9 @@ def label(t,s=96,strip=None,px=44,py=28):
     if strip: ImageDraw.Draw(im).rectangle((0,0,im.width,13),fill=strip)
     im.alpha_composite(x,(px,py)); return shadow(im)
 @functools.lru_cache(None)
+def tag(t):
+    x=text(t,'t',30,CREAM); im=Image.new('RGBA',(x.width+44,56),(10,10,12,235)); im.alpha_composite(x,(22,28-x.height//2)); return im
+@functools.lru_cache(None)
 def stamp(t,s=92,col=RED):
     x=text(t,'a',s,col+(255,)); im=Image.new('RGBA',(x.width+70,x.height+56)); d=ImageDraw.Draw(im)
     d.rounded_rectangle((5,5,im.width-6,im.height-6),14,outline=col+(255,),width=10); im.alpha_composite(x,(35,28))
@@ -96,14 +99,22 @@ def scrib(c,x0,y,x1,t,t0,w=12):
     if t>=t0: ImageDraw.Draw(c).line([(x0+(x1-x0)*k*i/30,y+5*math.sin(i*.7)) for i in range(31)],fill=RED,width=w,joint='curve')
 # footage from the user's own earlier video: (T0,T1,src0)
 FOOT=[(7.2,9.15,659.55),(9.15,11.1,664.2),(11.1,13.7,667.65),(13.7,15.6,670.3),(18.6,24.35,671.65)]
+# clips the user supplied for this video: (T0,T1,src0,frames dir,first second)
+FOOT2=[(26.85,29.2,14.7,'np',10),(29.2,30.4,40.2,'np',10),(30.4,31.65,43.45,'np',10),(31.65,34.7,72.7,'ps',70)]
 def foot(t):
+    for a,b,s,d,o in FOOT2:
+        if a<=t<b:
+            im=Image.open(S+'work/%s/%04d.jpg'%(d,1+int((s-o+t-a)*30+.01))).convert('RGBA'); put(im,tag('NASTY PATTY · 2002'),52+tag('NASTY PATTY · 2002').width/2,996); return im
     for a,b,s in FOOT:
         if a<=t<b:
             im=Image.open(S+'work/fr/%04d.jpg'%(1+int((s-655+t-a)*30+.01))).convert('RGBA'); return im
 CUTS=[0,3.85,7.2,15.6,18.6,24.35,26.85,31.65,34.7,37.4,44.1,50.4]
 def frame(t):
     f=foot(t)
-    if f: c=f
+    if f:
+        c=f
+        if 26.85<=t<29.2: pop(c,label('MR. KRABS',120,RED),690,890,t,27.75,-2)
+        if 31.65<=t<34.7: pop(c,label('SAME NIGHT',110),1390,880,t,33.4,-2)
     elif t<3.85:
         c=bg('board').copy(); pop(c,chart(),560,540,t,.1,3); pop(c,label('PLANKTON',150,GREEN),1330,390,t,.45,-2); slam(c,stamp('MOST DANGEROUS',116),1330,650,t,1.1,5)
         if t>2.1: put(c,arrow(),690,680,1,0,cl((t-2.1)/.2)); 
@@ -115,13 +126,6 @@ def frame(t):
         for i in range(3):pop(c,text('?','a',190,RED),930+i*130,620,t,17.0+i*.18,(-8,4,10)[i])
     elif t<26.85:
         c=bg('cream').copy(); put(c,sheet('CHARGE SHEET'),960,560,1.03,-1.5); d=ImageDraw.Draw(c); d.text((560,430),'NAME: PLANKTON',font=font('t',54),fill=INK); typed(c,'CRIME: TRIED TO STEAL A RECIPE',560,515,t,24.45,34,sz=54,col=INK); slam(c,stamp("THAT'S IT",150),1130,730,t,25.4,7)
-    elif t<31.65:
-        c=bg('board').copy(); pop(c,label('MR. KRABS',150,RED),1270,360,t,27.3,-2); slam(c,exhibit(),560,540,t,29.1,3)
-        typed(c,'BURIED:',900,560,t,29.55,28,sz=76); typed(c,'1 HEALTH INSPECTOR',900,660,t,29.9,28,sz=76)
-    elif t<34.7:
-        c=bg('board').copy(); k=eo((t-31.65)/.35); put(c,sheet('HEALTH INSPECTION',1000,620),960,560+900*(1-k),1,1.5); 
-        if k>.98: typed(c,'RESTAURANT: THE KRUSTY KRAB',545,425,t,32.0,60,sz=48,col=INK); typed(c,'DATE: SAME NIGHT',545,510,t,33.35,30,sz=48,col=INK)
-        slam(c,stamp('PASS',200,GREEN),1130,720,t,32.2,-9)
     elif t<37.4:
         c=bg('board').copy(); put(c,folder('PLANKTON',GREEN),540,560,.95,2); put(c,folder('MR. KRABS',(170,34,40)),1380,560+10*math.sin(3*t),.95,-2)
         k=eo((t-35.65)/.2); put(c,bars(),540,540-1000*(1-k),1); slam(c,stamp('FREE TO GO',100,CREAM),1380,700,t,36.7,8)
@@ -171,8 +175,8 @@ def audio(out):
     v=load(S+'work/vo4.mp3'); rv=np.sqrt(np.mean(v[np.abs(v)>.02]**2))
     for a,b,o in VO: add(fade(v[int(a*R):int(b*R)]),a+o,1)
     q=load(S+'ref/crim.mp4',671.65,5.75); add(fade(q),18.6,rv/np.sqrt(np.mean(q[np.abs(q)>.02]**2)))
-    E=[('pop',.1,.3),('pop',.45,.3),('stamp',1.1,.5),('scrib',2.1,.16),('whoosh',3.72,.22),('scrib',5.6,.16),('whoosh',7.08,.25),('whoosh',15.5,.22),('whoosh',24.25,.22),('stamp',25.4,.55),('whoosh',26.72,.25),('pop',27.3,.3),('thud',29.14,.55),('whoosh',31.55,.25),('stamp',32.2,.55),('whoosh',34.58,.22),('clank',35.77,.3),('stamp',36.7,.5),('whoosh',37.35,.25),('pop',38.05,.3),('pop',38.9,.25),('pop',39.05,.25),('ding',41.1,.2),('whoosh',44.0,.22),('pop',44.55,.3),('scrib',46.05,.18),('whoosh',50.3,.28),('pop',50.8,.32),('scrib',51.5,.2)]+[('pop',17.0+i*.18,.25) for i in range(3)]
-    for s,n,c in[(4.3,18,20),(15.75,14,30),(16.45,6,30),(24.45,30,34),(29.55,26,28),(33.35,16,30),(41.8,13,18)]: E+=[('key',s+i/c,.13) for i in range(1,n+1,1 if c<25 else 2)]
+    E=[('pop',.1,.3),('pop',.45,.3),('stamp',1.1,.5),('scrib',2.1,.16),('whoosh',3.72,.22),('scrib',5.6,.16),('whoosh',7.08,.25),('whoosh',15.5,.22),('whoosh',24.25,.22),('stamp',25.4,.55),('whoosh',26.72,.25),('pop',27.75,.3),('whoosh',31.55,.25),('ding',33.2,.16),('pop',33.4,.3),('whoosh',34.58,.22),('clank',35.77,.3),('stamp',36.7,.5),('whoosh',37.35,.25),('pop',38.05,.3),('pop',38.9,.25),('pop',39.05,.25),('ding',41.1,.2),('whoosh',44.0,.22),('pop',44.55,.3),('scrib',46.05,.18),('whoosh',50.3,.28),('pop',50.8,.32),('scrib',51.5,.2)]+[('pop',17.0+i*.18,.25) for i in range(3)]
+    for s,n,c in[(4.3,18,20),(15.75,14,30),(16.45,6,30),(24.45,30,34),(41.8,13,18)]: E+=[('key',s+i/c,.13) for i in range(1,n+1,1 if c<25 else 2)]
     for i,(k,t,g) in enumerate(E): add(sfx(k,i),t,g)
     m=m[:int(R*DUR)]; m*=.8/np.abs(m).max(); raw=S+'work/mix.f32'; m.astype(np.float32).tofile(raw)
     I=['-f','f32le','-ar',str(R),'-ac','1','-i',raw]
