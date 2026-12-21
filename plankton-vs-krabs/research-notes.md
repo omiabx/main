@@ -38,3 +38,10 @@ Dates: infobox on each episode's wiki page. Still to be cross-checked with Wikip
 ## Scoring model (draft)
 Severity 1 to 5, multiplied by outcome: failed 0.25, worked then undone 0.5, worked 0.75, worked and never punished 1.
 Totals are not final until every case is AV-checked.
+
+## Added for script v1 (all T, none AV yet)
+- Extra cases used: Life of Crime (stolen goods), Enemy In-Law, One Coarse Meal (16 days).
+- Dropped: Blood is Thicker Than Grease. The bribe is by Plankton's relatives, against his interest.
+- Scores: Plankton 1, 2, 4, 3, 1.5, 5 = 16.5. Krabs 2, 3, 3, 4, 1, 7, 4, 9 = 33, plus 2.5 = 35.5.
+- Averages before the last charge: 2.75 and 4.125. Severity: 6.3 and 5.5.
+- Krabby Road (2008) and Nasty Patty (2002) are six years apart.

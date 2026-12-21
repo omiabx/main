@@ -5,6 +5,8 @@ Plankton has the longer rap sheet, but it is mostly failed attempts. Krabs has f
 Each case gets three stamps: the charge, how bad it was, and whether he got away with it.
 
 ## Outline (about 13 minutes)
+
+Superseded by script-v1.md.
 | Time | Section |
 |---|---|
 | 0:00 | Cold open: the police call one of them their number one inmate. The other passed a health inspection the night he buried the inspector |
