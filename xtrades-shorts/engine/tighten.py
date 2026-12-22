@@ -1,7 +1,8 @@
 # Shorten silences longer than MAX to KEEP seconds, with tiny fades at the cut.
 import subprocess,numpy as np,soundfile as sf
 SR=48000; MAX=.36; KEEP=.26
-for n in range(1,6):
+import sys
+for n in map(int,sys.argv[1:] or range(1,11)):
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'vo/v{n}.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).copy()
     h=480; r=np.array([np.sqrt(np.mean(x[i:i+h]**2)) for i in range(0,len(x)-h,h)]); q=r<np.max(r)*10**(-38/20)
     out=[];pos=0;i=0

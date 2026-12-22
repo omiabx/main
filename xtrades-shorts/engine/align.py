@@ -1,6 +1,9 @@
 # Align whisper word times to the exact script; report every wording difference.
 import json,re,glob,difflib
-for n,f in enumerate(sorted(glob.glob('../scripts/0*.txt')),1):
+import sys
+for f in sorted(glob.glob('../scripts/*.txt')):
+    n=int(f.split('/')[-1][:2])
+    if len(sys.argv)>1 and str(n) not in sys.argv[1:]: continue
     script=open(f).read().split(); wh=json.load(open(f'vo/t{n}.wav.json'))
     ch,ct=[],[]
     for w,s,e,p in wh:

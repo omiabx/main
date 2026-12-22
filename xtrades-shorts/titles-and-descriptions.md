@@ -1,76 +1,83 @@
-# Titles and descriptions
+# Titles and descriptions: the 5 new Shorts
 
-## 1. 01-what-is-an-option
-**YouTube title:** What Is a Stock Option? (Simplest Explanation)
+## 6. 06-wash-sale-30-day-rule
+**YouTube title:** The 30-Day Rule That Blocks Your Tax Loss
 
 **YouTube description:**
-A stock option locks in a price today, and you decide later if you want to use it. This video explains it with a $100 concert ticket, then shows how the premium, the 100 shares and the end date work.
+If you sell a stock at a loss and buy it back within 30 days, the IRS won't let you claim that loss yet. This video shows how the wash sale rule works with a $1,000 stock, and why so many people get caught in January.
 
 Join the free Xtrades server: https://discord.gg/2NYJE3Uq6N
 
-#xtrades #options #optionstrading #stocks #tradingforbeginners
+#xtrades #washsale #taxes #stocks #tradingforbeginners
 
 Not financial advice.
 
 **TikTok caption:**
-A stock option locks in a price today, and you decide later if you want to use it. Here it is with a $100 concert ticket. Join the free Xtrades server, link in bio. #xtrades #options #optionstrading #stocks #tradingforbeginners Not financial advice.
+Selling a stock at a loss and buying it back too soon can block your tax loss. See how the 30-day rule works before the year ends. Join the free Xtrades server, link in bio. #xtrades #washsale #taxes #stocks #tradingforbeginners Not financial advice.
 
-## 2. 02-calls-vs-puts
-**YouTube title:** Calls vs Puts: Which One Do You Buy?
+## 7. 07-when-a-company-goes-bankrupt
+**YouTube title:** What Happens to Your Stock If the Company Goes Bankrupt?
 
 **YouTube description:**
-A call is for when you think a stock will go up, and a put is for when you think it will go down. See what happens to both on a $100 stock, including the exact price each one needs to make money.
+When a company goes bankrupt, shareholders get paid last. This video shows who gets paid first, and what happened to people who kept buying Bed Bath and Beyond for pennies.
 
 Join the free Xtrades server: https://discord.gg/2NYJE3Uq6N
 
-#xtrades #options #callsandputs #optionstrading #tradingforbeginners
+#xtrades #bankruptcy #stocks #investing #tradingforbeginners
 
 Not financial advice.
 
 **TikTok caption:**
-Calls and puts on the same $100 stock, with the exact price each one needs to make money. Join the free Xtrades server, link in bio. #xtrades #options #callsandputs #optionstrading #tradingforbeginners Not financial advice.
+Shareholders get paid last when a company goes bankrupt. See who gets paid first, and what happened to Bed Bath and Beyond stock. Join the free Xtrades server, link in bio. #xtrades #bankruptcy #stocks #investing #tradingforbeginners Not financial advice.
 
-## 3. 03-why-a-2-dollar-option-costs-200
-**YouTube title:** Why a $2 Option Costs You $200
+## 8. 08-when-the-market-shuts-off
+**YouTube title:** What Shuts Down the Stock Market in a Crash?
 
 **YouTube description:**
-The option price on your screen is for one share, but one contract usually covers 100 shares. See what a $2, a $0.50 and a $7.50 option really cost, and how small price moves change your money.
+The US stock market has a switch that stops all trading when prices fall too fast. See what happens at 7%, 13% and 20%, and what happens to a sell order that is still waiting.
 
 Join the free Xtrades server: https://discord.gg/2NYJE3Uq6N
 
-#xtrades #options #optionstrading #stocks #tradingforbeginners
+#xtrades #stockmarket #marketcrash #stocks #tradingforbeginners
 
 Not financial advice.
 
 **TikTok caption:**
-The price says $2 and your account pays $200. Here is the math every new options trader needs before pressing buy. Join the free Xtrades server, link in bio. #xtrades #options #optionstrading #stocks #tradingforbeginners Not financial advice.
+The US stock market has a switch that stops all trading in a crash. It was used four times in March 2020. Join the free Xtrades server, link in bio. #xtrades #stockmarket #marketcrash #stocks #tradingforbeginners Not financial advice.
 
-## 4. 04-day-trading-vs-swing-trading
-**YouTube title:** Day Trading vs Swing Trading: Which Fits You?
+## 9. 09-if-your-trading-app-closes
+**YouTube title:** What If Your Trading App Goes Out of Business?
 
 **YouTube description:**
-Day traders sell everything before the market closes, and swing traders hold for days or weeks. This video compares the time each one takes, the size of the moves, and the risk of holding a stock overnight.
+US brokers have to keep your shares separate from their own money. This video explains what happens when a broker closes, what SIPC covers, what it doesn't cover, and how to check your own app.
 
 Join the free Xtrades server: https://discord.gg/2NYJE3Uq6N
 
-#xtrades #daytrading #swingtrading #stocks #tradingforbeginners
+#xtrades #sipc #tradingapp #stocks #tradingforbeginners
 
 Not financial advice.
 
 **TikTok caption:**
-One trader is done in an hour and the other holds for 10 days. See the time, the moves and the risks of each. Join the free Xtrades server, link in bio. #xtrades #daytrading #swingtrading #stocks #tradingforbeginners Not financial advice.
+Here is what happens to your stocks if your trading app closes, and how to check that your app is covered. Join the free Xtrades server, link in bio. #xtrades #sipc #tradingapp #stocks #tradingforbeginners Not financial advice.
 
-## 5. 05-where-your-money-goes-in-a-crash
-**YouTube title:** Who Gets Your Money When a Stock Crashes?
+## 10. 10-cash-after-you-sell
+**YouTube title:** Why Can't You Withdraw Right After You Sell?
 
 **YouTube description:**
-When a stock falls from $100 to $60, nobody receives the missing $40. This video shows what the price on your screen means, how $40 million of value can disappear, and when a loss becomes real.
+Your app shows the cash, but it won't let you send it to your bank yet. This video explains why a stock sale takes one business day to finish, and the mistake that can limit a cash account for 90 days.
 
 Join the free Xtrades server: https://discord.gg/2NYJE3Uq6N
 
-#xtrades #stocks #stockmarket #investing #tradingforbeginners
+#xtrades #settlement #cashaccount #stocks #tradingforbeginners
 
 Not financial advice.
 
 **TikTok caption:**
-A stock falls from $100 to $60 and nobody receives the missing $40. See where the money went. Join the free Xtrades server, link in bio. #xtrades #stocks #stockmarket #investing #tradingforbeginners Not financial advice.
+Your app shows the cash and still won't let you withdraw it. Here is why, and the mistake that can limit your account for 90 days. Join the free Xtrades server, link in bio. #xtrades #settlement #cashaccount #stocks #tradingforbeginners Not financial advice.
+
+## Where the facts come from
+- 6: IRS and investor.gov on wash sales (30 days before or after the sale, blocked loss is added to the new cost).
+- 7: FINRA on bankruptcy payout order; Bed Bath & Beyond filed April 23, 2023 and canceled its shares at the end of September 2023. The $10M store example is made up.
+- 8: Exchange circuit breaker rules (7%, 13%, 20%). Halts on March 9, 12, 16 and 18, 2020. The 7% and 13% pauses only apply before 3:25 PM New York time, which the video leaves out.
+- 9: SIPC on coverage limits and the Lehman Brothers result ($106 billion, 111,000 customer claims).
+- 10: SEC on one-day settlement since May 28, 2024; Fidelity on good faith violations.

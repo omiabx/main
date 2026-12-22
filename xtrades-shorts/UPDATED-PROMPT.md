@@ -7,18 +7,22 @@ Copy everything below the line for the next batch. Lines marked **(new)** were a
 Act as a YouTube Shorts producer and scriptwriter for the Xtrades channel (@XtradesApp). Make [NUMBER] separate Shorts about: [TOPICS, for example questions every beginner trader asks].
 
 ## Before writing
-- **(new)** Look at past Shorts first. The published videos can be downloaded from the posts in my Buffer account, so I do not need to attach references.
-- **(new)** List past titles and skip topics already covered. Also check the example used inside each video: "What Are Options" already used a bike with a reserved price, and "What Is a Stock Option" used a concert ticket.
+- **(new)** Pull the full list of titles from https://www.youtube.com/@XtradesApp first, Shorts and long videos. The posts in Buffer are only part of the channel. The first batch checked Buffer only, and all 5 videos had to be redone because the topics were already made.
+- **(new)** Search that list for each new topic before writing the script, including other names for it (wash sale, tax loss, 30-day rule). If the channel has it, pick another topic.
+- **(new)** Send me the 5 topics in one short message before making voiceovers if there is any doubt that one is new.
+- **(new)** Titles do not show everything a video covers, and YouTube blocks bulk caption downloads. Say so if a topic could only be checked by title.
+- **(new)** Topics already used, on top of what is on the channel: what an option is, calls vs puts, why a $2 option costs $200, day vs swing trading, where money goes in a crash, wash sales, company bankruptcy, circuit breakers, a trading app closing, settlement after a sale.
 
 ## Each Short needs
 - MP4, 1080x1920, 30fps, H.264, AAC, about -15 LUFS **(new)** measured on the finished stereo file. A mono reading is 3 LU too low.
 - A 1080x1920 PNG thumbnail, a title, a YouTube description and a TikTok caption, both ending with "Not financial advice."
-- 45 to 55 seconds. **(new)** Keep scripts under about 145 words. Number-heavy scripts run long.
+- 45 to 55 seconds. **(new)** Keep scripts under about 160 words. Number-heavy scripts run long.
 
 ## Script
 - Simple English a 12-year-old understands. The topic is clear in the first 3 seconds. Every sentence is a complete thought. No fragments and no questions the script answers itself.
 - No em dashes, "it's not X, it's Y", neat groups of three, "here's the thing", "here's the kicker", "let's dive in", "delve", "landscape", "game-changer", "only time will tell", or closing moral.
 - **(new)** Say "Xtrades Discord server" in the narration. "Xtrades server" came out as "X trade server" in all 10 first takes. Phonetic spelling did not fix it.
+- **(new)** Check every fact against an official source (IRS, SEC, SIPC, FINRA) before recording, and list the sources with the descriptions.
 
 ## Voice
 - ElevenLabs, voice ID snODv2VnG1inLn1Ba0dk (Jeremy), stability 60, similarity 60, v4.
@@ -42,7 +46,7 @@ Act as a YouTube Shorts producer and scriptwriter for the Xtrades channel (@Xtra
 - Energy between 150 Hz and 5 kHz, 8 to 10 LU under the voice. **(new)** When an element is removed, remove its sound too.
 
 ## Thumbnail
-- Very high click-through: 2 to 5 huge words, one clear subject, bright flat color. **(new)** View all of them side by side at small size. The first pass had clipped words and hidden arrows.
+- Very high click-through: 2 to 5 huge words, one clear subject, bright flat color. **(new)** View all of them side by side at small size. The first pass had words touching the edges, and an X that covered the "30".
 - **(new)** Buffer cannot upload a custom Shorts thumbnail. The thumbnail is the last 3 frames of the video so it can be picked as the cover.
 
 ## Delivery
