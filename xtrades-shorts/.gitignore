@@ -1,0 +1,6 @@
+node_modules/
+# Rebuilt by engine/render_all.sh
+out/*.mp4
+engine/vo/t*.wav
+engine/vo/*.wav.json
+engine/vo/*.mp3.json

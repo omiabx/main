@@ -1,0 +1,5 @@
+// node render.js <n> <from> <to> <out.mp4>  : draws frames [from,to) and pipes raw pixels to ffmpeg
+const L = require('./lib'), { spawn } = require('child_process'); (async () => { await L.init(); const [n, a, b, o] = [+process.argv[2], +process.argv[3], +process.argv[4], process.argv[5]], V = require('./timeline')(n), th = require('./thumbs')(n);
+  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '1080x1920', '-r', '30', '-i', '-', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-threads', '1', '-pix_fmt', 'yuv420p', o], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const c = L.createCanvas(L.W, L.H), x = c.getContext('2d'); for (let f = a; f < Math.min(b, V.frames); f++) { if (f >= V.cover) x.drawImage(th, 0, 0); else V.draw(x, f); const buf = Buffer.from(x.getImageData(0, 0, L.W, L.H).data.buffer); if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); }
+  ff.stdin.end(); await new Promise(r => ff.on('close', r)); })();
