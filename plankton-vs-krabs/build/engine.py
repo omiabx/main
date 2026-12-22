@@ -150,11 +150,11 @@ def frames(x):
 def key(x):
     src=''.join(open(os.path.dirname(os.path.abspath(__file__))+'/'+f).read() for f in(['gfx.py'] if x['k']=='g' else []))
     return hashlib.md5((json.dumps({k:v for k,v in x.items() if k not in('s','e','f0','f1','_n')},default=str,sort_keys=True)+str(x['f1']-x['f0'])+src+VER+(repr([(GEO[k],FILT.get(k)) for k in ('runs','whale') if repr(k) in repr((x.get('src'),x.get('clips')))]) if x['k']!='g' and any(repr(k) in repr((x.get('src'),x.get('clips'))) for k in ('runs','whale')) else '')+('push' if x['k']=='g' else '')).encode()).hexdigest()[:14]
-VER='3'
+VER='4'
 def render1(a):
     i,x=a; out=O+'v/'+key(x)+'.mp4'
     if os.path.exists(out): return i,out,0
-    p=sp.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-threads','1','-x264-params','keyint=60','-video_track_timescale','15360',out+'.t.mp4'],stdin=sp.PIPE)
+    p=sp.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-threads','1','-x264-params','keyint=60','-video_track_timescale','15360',out+'.t.mp4'],stdin=sp.PIPE)
     n=0
     for im in frames(x): p.stdin.write(im.tobytes()); n+=1
     p.stdin.close(); p.wait()
