@@ -81,3 +81,6 @@ Your app shows the cash and still won't let you withdraw it. Here is why, and th
 - 8: Exchange circuit breaker rules (7%, 13%, 20%). Halts on March 9, 12, 16 and 18, 2020. The 7% and 13% pauses only apply before 3:25 PM New York time, which the video leaves out.
 - 9: SIPC on coverage limits and the Lehman Brothers result ($106 billion, 111,000 customer claims).
 - 10: SEC on one-day settlement since May 28, 2024; Fidelity on good faith violations.
+
+## Schedule in Buffer (Cairo time)
+YouTube at 5 PM and TikTok at 7 PM each day: Dec 23 tax rule (6), Dec 24 bankruptcy (7), Dec 25 market shuts off (8), Dec 26 cash after you sell (10), Dec 27 trading app closes (9).

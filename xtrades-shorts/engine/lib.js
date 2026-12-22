@@ -128,7 +128,7 @@ function chrome(left, step, stepT) { // countdown timer, corner logo, step label
   if (step) { const n = Math.floor(clamp((S.t - stepT) / .55) * step.length); text(step.slice(0, n), 268, 287, 30, { font: 'CourierP', align: 'left' }); line([[268, 312], [468, 312]], { w: 2.5, dash: [8, 6], amp: 0, k: P(stepT, .4) }); } }
 function endcard(T) { // T = {logo, server, link}
   logo(540, 640, 430, pop(T.logo, .35)); const b = 1 + .012 * Math.sin((S.t - T.server) * 5);
-  card('FREE XTRADES SERVER', 540, 1000, 104, { s: pop(T.server, .3) * b, r: -1.5, id: 'fx' }); hero('LINK IN DESCRIPTION', 505, 1180, 68, C.red, { s: pop(T.link, .26), r: 0 });
-  const y = Math.max(0, Math.sin((S.t - T.link) * 6)) * 14; arrow(800, 1145 + y, 800, 1232 + y, { k: P(T.link + .12, .3), id: 'ea', w: 8, head: 26 }); text('NOT FINANCIAL ADVICE', 540, 1365, 21, { font: 'CourierP', col: '#5c584f', a: P(T.server + .3, .3) }); }
+  card('FREE XTRADES SERVER', 540, 1000, 104, { s: pop(T.server, .3) * b, r: -1.5, id: 'fx' }); hero('LINK IN BIO', 505, 1185, 92, C.red, { s: pop(T.link, .26), r: 0 });
+  const y = Math.max(0, Math.sin((S.t - T.link) * 6)) * 14; arrow(748, 1145 + y, 748, 1232 + y, { k: P(T.link + .12, .3), id: 'ea', w: 8, head: 26 }); text('NOT FINANCIAL ADVICE', 540, 1365, 21, { font: 'CourierP', col: '#5c584f', a: P(T.server + .3, .3) }); }
 
 module.exports = { W, H, FPS, C, S, clamp, lerp, ease, out, back, rng, use, P, pop, at, line, shape, rect, circle, arrow, cross, text, tw, hero, card, stick, coin, bill, paper, lock, calendar, ticket, clock, phone, moon, bed, news, magnifier, init, bg, logo, chrome, endcard, createCanvas, ctx: () => g };
